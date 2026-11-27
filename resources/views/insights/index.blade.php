@@ -23,8 +23,8 @@
         Notes from the <span class="text-sun-500">field</span>
     </x-page-hero>
 
-    <section class="relative pb-24" aria-label="Articles">
-        <div class="container-x grid gap-6 md:grid-cols-2">
+    <section class="relative pb-12" aria-label="Articles">
+        <div class="container-x grid gap-4 md:grid-cols-2">
             @foreach ($posts as $post)
                 <x-post-card :post="$post" :index="$loop->index" />
             @endforeach

@@ -20,24 +20,24 @@
         </x-slot:actions>
     </x-page-hero>
 
-    <section id="all-services" class="relative pb-24" aria-label="All services">
-        <div class="container-x space-y-6">
+    <section id="all-services" class="relative pb-12" aria-label="All services">
+        <div class="container-x space-y-4">
             @foreach ($services as $service)
                 <article class="group card card-hover" data-reveal data-spotlight>
-                    <a href="{{ $service->url() }}" class="grid gap-8 p-7 sm:p-10 lg:grid-cols-[auto_1fr_1fr] lg:items-start lg:gap-12">
+                    <a href="{{ $service->url() }}" class="grid gap-5 p-5 sm:p-7 lg:grid-cols-[auto_1fr_1fr] lg:items-start lg:gap-8">
                         <div class="flex items-center gap-5 lg:block">
-                            <span class="icon-badge size-16"><x-icon :name="$service->icon" class="size-7" /></span>
-                            <span class="text-stroke text-6xl font-black leading-none lg:mt-6 lg:block">{{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
+                            <span @class(['icon-badge size-12', 'icon-badge-leaf' => $loop->even])><x-icon :name="$service->icon" class="size-6" /></span>
+                            <span class="text-stroke text-4xl font-black leading-none lg:mt-4 lg:block">{{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
                         </div>
                         <div>
-                            <h2 class="text-2xl font-extrabold transition-colors group-hover:text-sun-500 sm:text-3xl">{{ $service->title }}</h2>
-                            <p class="mt-2 font-bold text-sun-500">{{ $service->tagline }}</p>
-                            <p class="mt-4 leading-relaxed text-ink-300">{{ $service->summary }}</p>
-                            <span class="link-arrow mt-6">Explore {{ $service->short_title }} <x-icon name="arrow-right" /></span>
+                            <h2 class="text-lg font-extrabold transition-colors group-hover:text-sun-500 sm:text-2xl">{{ $service->title }}</h2>
+                            <p @class(['mt-1 text-sm font-bold', 'text-leaf-300' => $loop->even, 'text-sun-500' => $loop->odd])>{{ $service->tagline }}</p>
+                            <p class="mt-3 text-sm leading-relaxed text-ink-300">{{ $service->summary }}</p>
+                            <span class="link-arrow mt-4">Explore {{ $service->short_title }} <x-icon name="arrow-right" /></span>
                         </div>
                         <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
                             @foreach (array_slice($service->deliverables ?? [], 0, 4) as $item)
-                                <li class="flex gap-3 text-[0.95rem] text-ink-200"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-sun-500" stroke="2.6" /> {{ $item }}</li>
+                                <li class="flex gap-2.5 text-sm text-ink-200"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-400" stroke="2.6" /> {{ $item }}</li>
                             @endforeach
                         </ul>
                     </a>

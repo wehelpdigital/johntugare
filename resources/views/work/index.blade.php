@@ -16,8 +16,8 @@
         Proof over <span class="text-sun-500">promises</span>
     </x-page-hero>
 
-    <section class="relative pb-24" aria-label="Case studies">
-        <div class="container-x grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+    <section class="relative pb-12" aria-label="Case studies">
+        <div class="container-x grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             @foreach ($projects as $project)
                 <x-project-card :project="$project" :index="$loop->index" />
             @endforeach

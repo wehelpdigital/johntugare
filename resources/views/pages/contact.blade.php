@@ -18,9 +18,9 @@
         DM me, <span class="text-sun-500">let’s talk</span>
     </x-page-hero>
 
-    <section class="relative pb-24" aria-label="Contact form">
-        <div class="container-x grid gap-12 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16">
-            <form method="POST" action="{{ route('contact.store') }}" class="card space-y-6 p-6 sm:p-10" data-contact-form data-reveal novalidate>
+    <section class="relative pb-12" aria-label="Contact form">
+        <div class="container-x grid gap-8 lg:grid-cols-[1.25fr_0.75fr] lg:gap-10">
+            <form method="POST" action="{{ route('contact.store') }}" class="card space-y-4 p-6 sm:p-7" data-contact-form data-reveal novalidate>
                 @csrf
 
                 @if (session('contact_success'))
@@ -31,7 +31,7 @@
                 @endif
                 <div data-form-status role="status" aria-live="polite" hidden></div>
 
-                <div class="grid gap-6 sm:grid-cols-2">
+                <div class="grid gap-4 sm:grid-cols-2">
                     <div class="field">
                         <label for="name">Your name *</label>
                         <input id="name" name="name" type="text" class="input" autocomplete="name" required maxlength="120" value="{{ old('name') }}" placeholder="Juan dela Cruz">
@@ -98,21 +98,21 @@
                 </div>
             </form>
 
-            <aside class="space-y-6">
-                <div class="card p-7" data-reveal="right" data-spotlight>
+            <aside class="space-y-4">
+                <div class="card p-5" data-reveal="right" data-spotlight>
                     <span class="icon-badge"><x-icon name="linkedin" class="size-6" /></span>
-                    <h2 class="mt-5 text-xl font-extrabold">Prefer LinkedIn?</h2>
+                    <h2 class="mt-3 text-lg font-extrabold">Prefer LinkedIn?</h2>
                     <p class="mt-2 leading-relaxed text-ink-300">Send me a direct message — it’s where most of my conversations start.</p>
-                    <a href="{{ config('profile.social.linkedin') }}" class="link-arrow mt-5" target="_blank" rel="noopener me">linkedin.com/in/johntugare <x-icon name="external" /></a>
+                    <a href="{{ config('profile.social.linkedin') }}" class="link-arrow mt-3" target="_blank" rel="noopener me">linkedin.com/in/johntugare <x-icon name="external" /></a>
                 </div>
-                <div class="card p-7" data-reveal="right" style="--d: 100ms">
+                <div class="card p-5" data-reveal="right" style="--d: 100ms">
                     <span class="icon-badge"><x-icon name="clock" class="size-6" /></span>
-                    <h2 class="mt-5 text-xl font-extrabold">Working hours</h2>
+                    <h2 class="mt-3 text-lg font-extrabold">Working hours</h2>
                     <p class="mt-2 leading-relaxed text-ink-300">Based in Pangasinan, Philippines (GMT+8). It’s currently <strong class="text-white" data-clock>GMT+8</strong> here — aligned with Singapore, Kuala Lumpur and Hong Kong.</p>
                 </div>
-                <div class="card p-7" data-reveal="right" style="--d: 200ms">
+                <div class="card p-5" data-reveal="right" style="--d: 200ms">
                     <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-500">What happens next</h2>
-                    <ol class="mt-5 space-y-4">
+                    <ol class="mt-3 space-y-4">
                         @foreach (['I read your message and reply personally.', 'We book a short discovery call about your goals.', 'You get a clear recommendation and a scoped first step.'] as $step)
                             <li class="flex gap-4 text-ink-200"><span class="grid size-7 shrink-0 place-items-center rounded-full bg-sun-500 text-xs font-black text-ink-950">{{ $loop->iteration }}</span> {{ $step }}</li>
                         @endforeach
@@ -123,8 +123,8 @@
     </section>
 
     @if ($faqs->isNotEmpty())
-        <section class="relative border-t border-white/[0.06] py-24" aria-labelledby="contact-faq-title">
-            <div class="container-x grid gap-14 lg:grid-cols-[0.8fr_1.2fr]">
+        <section class="relative border-t border-white/[0.06] py-12" aria-labelledby="contact-faq-title">
+            <div class="container-x grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
                 <x-section-heading id="contact-faq-title" eyebrow="Before you write">Working together</x-section-heading>
                 <x-faq-list :faqs="$faqs" />
             </div>

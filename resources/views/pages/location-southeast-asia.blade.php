@@ -36,8 +36,8 @@
         </x-slot:actions>
     </x-page-hero>
 
-    <section class="relative pb-24" aria-labelledby="sea-why-title">
-        <div class="container-x grid items-start gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+    <section class="relative pb-12" aria-labelledby="sea-why-title">
+        <div class="container-x grid items-start gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10">
             <div class="prose-jt" data-reveal>
                 <h2 id="sea-why-title">AI built for how Southeast Asia does business</h2>
                 <p>Southeast Asia is one of the world’s fastest-growing digital economies, but it is not one market. Customers switch between English and local languages mid-conversation, prefer chat apps to email, pay with e-wallets and expect replies in minutes. AI products designed for the US or Europe routinely miss these details.</p>
@@ -54,20 +54,20 @@
                 <p>The Philippines combines strong English proficiency, a deep pool of full-stack engineering talent and long experience serving international clients. For Southeast Asian companies it offers real-time collaboration and cultural familiarity with regional customers — at a cost that makes ambitious AI experiments affordable.</p>
             </div>
 
-            <div class="lg:sticky lg:top-28">
+            <div class="lg:sticky lg:top-24">
                 <x-sea-map data-reveal="scale" />
             </div>
         </div>
     </section>
 
-    <section class="relative border-y border-white/[0.06] bg-ink-950/60 py-24" aria-labelledby="sea-markets-title">
+    <section class="relative border-y border-white/[0.06] bg-ink-950/60 py-12" aria-labelledby="sea-markets-title">
         <div class="container-x">
             <x-section-heading id="sea-markets-title" eyebrow="Markets" lead="Custom AI development for businesses across ASEAN.">
                 Serving the <span class="hl-bar">region</span>
             </x-section-heading>
-            <div class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div class="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
                 @foreach ($markets as [$country, $text])
-                    <article class="group card card-hover p-7" data-reveal style="--d: {{ ($loop->index % 3) * 90 }}ms" data-spotlight>
+                    <article class="group card card-hover p-5" data-reveal style="--d: {{ ($loop->index % 3) * 90 }}ms" data-spotlight>
                         <div class="flex items-center gap-3">
                             <span class="icon-badge size-11"><x-icon name="map-pin" class="size-5" /></span>
                             <h3 class="h-card">{{ $country }}</h3>
@@ -79,10 +79,10 @@
         </div>
     </section>
 
-    <section class="relative py-24" aria-labelledby="sea-services-title">
+    <section class="relative py-12" aria-labelledby="sea-services-title">
         <div class="container-x">
             <x-section-heading id="sea-services-title" eyebrow="Services">AI services for Southeast Asian businesses</x-section-heading>
-            <div class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div class="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
                 @foreach ($services as $service)
                     <x-service-card :service="$service" :index="$loop->index" />
                 @endforeach
@@ -90,8 +90,8 @@
         </div>
     </section>
 
-    <section class="relative border-t border-white/[0.06] py-24" aria-labelledby="sea-faq-title">
-        <div class="container-x grid gap-14 lg:grid-cols-[0.8fr_1.2fr]">
+    <section class="relative border-t border-white/[0.06] py-12" aria-labelledby="sea-faq-title">
+        <div class="container-x grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
             <x-section-heading id="sea-faq-title" eyebrow="FAQ">AI development across <span class="hl-bar">Southeast Asia</span></x-section-heading>
             <x-faq-list :faqs="$faqs" />
         </div>

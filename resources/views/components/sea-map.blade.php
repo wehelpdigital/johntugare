@@ -47,7 +47,7 @@
             <mask id="sea-mask"><rect width="620" height="580" fill="url(#sea-fade)" /></mask>
             <linearGradient id="arc-grad" x1="0" x2="1">
                 <stop offset="0" stop-color="#f1c40f" />
-                <stop offset="1" stop-color="#ee8a1c" stop-opacity=".55" />
+                <stop offset="1" stop-color="#86b556" stop-opacity=".75" />
             </linearGradient>
         </defs>
 
@@ -61,8 +61,8 @@
 
         @foreach ($nodes as $node)
             <g class="map-node">
-                <circle class="ring" cx="{{ $node['x'] }}" cy="{{ $node['y'] }}" r="5" fill="none" stroke="#f1c40f" stroke-opacity=".5" style="--d: {{ $loop->index * 0.19 }}s" />
-                <circle cx="{{ $node['x'] }}" cy="{{ $node['y'] }}" r="3.4" fill="#f1c40f" />
+                <circle class="ring" cx="{{ $node['x'] }}" cy="{{ $node['y'] }}" r="5" fill="none" stroke="#86b556" stroke-opacity=".6" style="--d: {{ $loop->index * 0.19 }}s" />
+                <circle cx="{{ $node['x'] }}" cy="{{ $node['y'] }}" r="3.4" fill="#86b556" />
                 <text x="{{ $node['side'] === 'left' ? $node['x'] - 9 : $node['x'] + 9 }}" y="{{ $node['y'] + 4 }}" text-anchor="{{ $node['side'] === 'left' ? 'end' : 'start' }}" fill="#b3b7cf" font-size="11.5" font-weight="700" font-family="inherit">{{ $node['name'] }}</text>
             </g>
         @endforeach

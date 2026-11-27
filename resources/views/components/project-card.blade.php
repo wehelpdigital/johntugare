@@ -1,17 +1,17 @@
 @props(['project', 'index' => 0])
-<article class="group card card-hover flex h-full flex-col" data-spotlight data-reveal style="--d: {{ ($index % 3) * 90 }}ms">
+<article class="group card card-hover flex h-full flex-col" data-spotlight data-reveal style="--d: {{ ($index % 3) * 70 }}ms">
     <a href="{{ $project->url() }}" class="flex h-full flex-col">
-        <x-project-visual :project="$project" class="aspect-[16/10]" />
-        <div class="flex flex-1 flex-col p-7">
-            <p class="text-xs font-extrabold uppercase tracking-[0.18em] text-ink-400">{{ $project->client_type }} · {{ $project->year }}</p>
-            <h3 class="h-card mt-3 transition-colors group-hover:text-sun-500">{{ $project->title }}</h3>
-            <p class="mt-3 flex-1 leading-relaxed text-ink-300">{{ $project->summary }}</p>
-            <div class="mt-6 flex flex-wrap gap-2">
+        <x-project-visual :project="$project" :index="$index" class="aspect-[16/9]" />
+        <div class="flex flex-1 flex-col p-5">
+            <p class="text-[0.65rem] font-extrabold uppercase tracking-[0.16em] text-ink-400">{{ $project->client_type }} · {{ $project->year }}</p>
+            <h3 class="h-card mt-2 transition-colors group-hover:text-sun-500">{{ $project->title }}</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-300">{{ $project->summary }}</p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
                 @foreach (array_slice($project->stack ?? [], 0, 4) as $tech)
                     <span class="chip">{{ $tech }}</span>
                 @endforeach
             </div>
-            <span class="link-arrow mt-7">Read case study <x-icon name="arrow-right" /></span>
+            <span class="link-arrow mt-4">Case study <x-icon name="arrow-right" /></span>
         </div>
     </a>
 </article>

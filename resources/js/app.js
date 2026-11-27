@@ -152,7 +152,7 @@ function initNeuralCanvas() {
     let frame = null;
     let visible = true;
 
-    const palette = ['241,196,15', '238,138,28', '255,255,255'];
+    const palette = ['241,196,15', '134,181,86', '255,255,255'];
 
     const resize = () => {
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -170,7 +170,7 @@ function initNeuralCanvas() {
             vx: (Math.random() - 0.5) * 0.32,
             vy: (Math.random() - 0.5) * 0.32,
             r: Math.random() * 1.6 + 0.6,
-            c: palette[i % 7 === 0 ? 1 : i % 3 === 0 ? 0 : 2],
+            c: palette[i % 4 === 0 ? 1 : i % 3 === 0 ? 0 : 2],
         }));
     };
 
