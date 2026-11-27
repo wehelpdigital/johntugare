@@ -9,7 +9,7 @@ use Illuminate\Database\Eloquent\Model;
 
 #[Fillable([
     'slug', 'title', 'category', 'client_type', 'icon', 'summary', 'challenge', 'solution',
-    'results', 'features', 'stack', 'image', 'year', 'is_featured', 'sort_order', 'is_published',
+    'results', 'features', 'stack', 'image', 'external_url', 'year', 'is_featured', 'sort_order', 'is_published',
 ])]
 class Project extends Model
 {

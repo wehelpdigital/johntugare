@@ -1,6 +1,7 @@
 @props(['project', 'eager' => false, 'index' => 0])
 {{-- Brand-styled visual for a project: its photo when one exists, otherwise an abstract "product" composition. --}}
-@php($isLeaf = $index % 2 === 0)
+@php($tone = match ($project->icon) { 'gamepad' => 'ember', 'leaf' => 'leaf', default => 'sun' })
+@php($isLeaf = $tone === 'leaf')
 <div {{ $attributes->class(['relative overflow-hidden bg-ink-800']) }}>
     @if ($project->image)
         @php($base = preg_replace('/-\d+\.webp$/', '', basename($project->image)))
@@ -34,5 +35,5 @@
             </div>
         </div>
     @endif
-    <span class="chip {{ $isLeaf ? 'chip-leaf' : 'chip-sun' }} absolute left-3 top-3 backdrop-blur">{{ $project->category }}</span>
+    <span class="chip chip-{{ $tone }} absolute left-3 top-3 backdrop-blur">{{ $project->category }}</span>
 </div>

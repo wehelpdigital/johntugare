@@ -16,13 +16,31 @@ return [
         'sort_order' => 1,
     ],
     [
+        'key' => 'dragon-scale-games',
+        'type' => 'work',
+        'period' => 'Present',
+        'title' => 'Game Developer & Founder',
+        'organization' => 'Dragon Scale Games',
+        'description' => 'An indie game studio making bright, friendly games to play together. Its first game, Salpakan Tactics!, rebuilds the Filipino battlefield classic as a free 3D board game in the browser, with Android and Steam versions on the way.',
+        'sort_order' => 2,
+    ],
+    [
         'key' => 'anee-io',
         'type' => 'work',
         'period' => 'Present',
-        'title' => 'AgTech Builder',
+        'title' => 'Creator',
         'organization' => 'Anee.io',
-        'description' => 'Combining agronomy, experimentation and technology: cropping-schedule SaaS, farm operations systems and field trials with farmers in Pangasinan.',
-        'sort_order' => 2,
+        'description' => 'Built Anee.io, the smart farm management app for Filipino farmers — season planning by day count, money and worker tracking, and Anee, an AI farm technician — out of his own work in agriculture.',
+        'sort_order' => 3,
+    ],
+    [
+        'key' => 'farmer',
+        'type' => 'agriculture',
+        'period' => 'Present',
+        'title' => 'Farmer & Field Experimenter',
+        'organization' => 'Pangasinan, Philippines',
+        'description' => 'Hands-on farming in Pangasinan, combining agronomy, experimentation and technology — field trials comparing technology-supported protocols with traditional practice, including rice plots that stayed standing while neighbouring fields lodged.',
+        'sort_order' => 4,
     ],
     [
         'key' => 'pangasinan-tech-talks',
@@ -31,7 +49,7 @@ return [
         'title' => 'Co-host, Pangasinan Friday Tech Talks',
         'organization' => 'with the BetterGov.ph community',
         'description' => 'Weekly online conversations for technologists from Pangasinan on AI, agriculture and open-source civic technology — every Friday at 10:00 PM Philippine time.',
-        'sort_order' => 3,
+        'sort_order' => 5,
     ],
     [
         'key' => 'wehelp-digital',
@@ -40,7 +58,7 @@ return [
         'title' => 'Digital Marketing Professional',
         'organization' => 'WeHelp Digital',
         'description' => 'Helping businesses reach more, convert faster and get more bookings through funnels, paid media, SEO and automation — contributing to more than $6M in client results.',
-        'sort_order' => 4,
+        'sort_order' => 6,
     ],
     [
         'key' => 'adslevelup',
@@ -49,7 +67,7 @@ return [
         'title' => 'Certified Meta Ads Specialist & Media Buyer',
         'organization' => 'AdsLevelUp',
         'description' => 'Strategy, creative testing and media buying for Meta (Facebook and Instagram) advertising campaigns.',
-        'sort_order' => 5,
+        'sort_order' => 7,
     ],
     [
         'key' => 'veterinary-dentistry',
@@ -58,7 +76,7 @@ return [
         'title' => 'Full-Stack Web Developer, Infusionsoft Developer & Data Analytics',
         'organization' => 'Veterinary Dentistry practice',
         'description' => 'Web development, Infusionsoft (Keap) funnels, email technology and data analytics for a specialist veterinary dentistry practice.',
-        'sort_order' => 6,
+        'sort_order' => 8,
     ],
     [
         'key' => 'hackthenorth-tcon4',
@@ -67,7 +85,7 @@ return [
         'title' => 'Speaker — “Web Optimization Essentials”',
         'organization' => 'HackTheNorth.PH TCON4, Tuguegarao City',
         'description' => 'Invited speaker at TCON4 (November 30 – December 2, 2018), HackTheNorth.PH’s IT conference for Northern Philippines, presenting on website performance and optimization.',
-        'sort_order' => 7,
+        'sort_order' => 9,
     ],
     [
         'key' => 'st-paul-university',
@@ -76,7 +94,7 @@ return [
         'title' => 'Resource Speaker',
         'organization' => 'St. Paul University Philippines, Tuguegarao City',
         'description' => 'Invited resource speaker at the university’s mother campus, sharing practical web development and digital strategy with students.',
-        'sort_order' => 8,
+        'sort_order' => 10,
     ],
     [
         'key' => 'dragon-scale',
@@ -84,8 +102,8 @@ return [
         'period' => 'Founder',
         'title' => 'Founder & CEO, Full-Stack Web Developer',
         'organization' => 'Dragon Scale Web Development Services',
-        'description' => 'Founded and led a web development studio delivering full-stack websites, applications and performance optimization for clients.',
-        'sort_order' => 9,
+        'description' => 'Founded and led Dragon Scale as a web development studio delivering full-stack websites, applications and performance optimization — the brand that now also makes games.',
+        'sort_order' => 11,
     ],
     [
         'key' => 'nebesci',
@@ -94,7 +112,7 @@ return [
         'title' => 'I.T. Consultant',
         'organization' => 'NeBeSci, Inc.',
         'description' => 'Technology consulting covering systems, infrastructure and web strategy.',
-        'sort_order' => 10,
+        'sort_order' => 12,
     ],
     [
         'key' => 'it-masters-guild',
@@ -103,7 +121,7 @@ return [
         'title' => 'Founder',
         'organization' => 'I.T. Master’s Guild',
         'description' => 'Founded a united I.T. advocacy organization to connect and uplift technology professionals.',
-        'sort_order' => 11,
+        'sort_order' => 13,
     ],
     [
         'key' => 'freelance-developer',
@@ -112,7 +130,7 @@ return [
         'title' => 'Website Developer & Strategist',
         'organization' => 'Freelance',
         'description' => 'Building, securing and maintaining websites and web applications for clients worldwide, including server and cyber-security maintenance and conversion-focused strategy.',
-        'sort_order' => 12,
+        'sort_order' => 14,
     ],
     [
         'key' => 'google-partner',
@@ -121,7 +139,7 @@ return [
         'title' => 'Google Certified Partner & Professional',
         'organization' => 'Google',
         'description' => 'Certified across Google’s advertising and measurement products.',
-        'sort_order' => 13,
+        'sort_order' => 15,
     ],
     [
         'key' => 'digitalmarketer',
@@ -130,7 +148,7 @@ return [
         'title' => 'DigitalMarketer Certified Partner',
         'organization' => 'DigitalMarketer',
         'description' => 'Certified in DigitalMarketer’s customer-value journey, funnel and growth frameworks.',
-        'sort_order' => 14,
+        'sort_order' => 16,
     ],
     [
         'key' => 'psu',
@@ -139,7 +157,7 @@ return [
         'title' => 'Studied at Pangasinan State University',
         'organization' => 'Pangasinan State University',
         'description' => 'Home-province university in Pangasinan, Philippines.',
-        'sort_order' => 15,
+        'sort_order' => 17,
     ],
 
 ];

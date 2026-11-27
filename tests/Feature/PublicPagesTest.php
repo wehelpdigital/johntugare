@@ -23,7 +23,9 @@ class PublicPagesTest extends TestCase
     public static function pages(): array
     {
         return [
-            'home' => ['/', 'Top AI Business Developer &amp; Custom AI Developer in the Philippines'],
+            'home' => ['/', 'Top AI Developer in the Philippines'],
+            'games' => ['/games', 'Salpakan Tactics!'],
+            'agriculture' => ['/agriculture', 'Anee.io'],
             'about' => ['/about', 'About John Tugare'],
             'services' => ['/services', 'Custom AI services built for'],
             'service' => ['/services/custom-ai-development', 'Custom AI Developer in the Philippines'],
@@ -59,6 +61,9 @@ class PublicPagesTest extends TestCase
         $response->assertSee('John Tugare</strong> is a Filipino AI solutions architect', false);
         $response->assertSee('"@type":"FAQPage"', false);
         $response->assertSee('"@type":"ProfilePage"', false);
+        $response->assertSee('"@type":"VideoGame"', false);
+        $response->assertSee('Dragon Scale Games');
+        $response->assertSee('Anee.io');
         $response->assertSee('Pangasinan, Philippines');
     }
 

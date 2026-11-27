@@ -8,25 +8,50 @@ return [
 
     [
         'slug' => 'anee-io-agtech-cropping-schedule-saas',
-        'title' => 'Anee.io — Cropping Schedule SaaS for Filipino Farmers',
-        'category' => 'AgTech SaaS',
+        'title' => 'Anee.io — The AI Farm App for Filipino Farmers',
+        'category' => 'AgTech · AI',
         'client_type' => 'Own product · Agriculture',
         'icon' => 'leaf',
-        'summary' => 'A mobile-first SaaS that turns proven cropping protocols into day-by-day schedules farm teams can follow — with workers, materials, irrigation and labour costs in one place.',
-        'challenge' => 'Farm schedules lived in notebooks, chat threads and memory. Protocols that worked in one field were hard to repeat in the next, labour costs were guessed rather than tracked, and most farm software was built for large Western farms, not Filipino growers paying through GCash.',
-        'solution' => 'I designed and built a client-facing SaaS on top of an internal agri operations system. Farmers sign up, subscribe with GCash, and manage their own cropping schedules: lots, workers with off-day rules, materials, services, an activity timeline by days after sowing (DAS), irrigation plans and printable worker presentations. An admin command center verifies payments and manages subscriptions.',
+        'summary' => 'A smart farm management app I built because I farm too: plan palay, mais and gulay by day count, track every peso and worker, and ask Anee — an AI farm technician — what to do next.',
+        'challenge' => 'Working my own fields in Pangasinan, I saw how farm schedules lived in notebooks, chat threads and memory. Protocols that worked in one field were hard to repeat in the next, costs were guessed rather than tracked, and most farm software was built for large Western farms — not Filipino growers facing typhoons, lodging and tight margins.',
+        'solution' => 'Anee.io turns a proven cropping protocol into a day-by-day plan any farm team can follow, by days after sowing. Farmers manage lots, workers, materials, services, irrigation and money in one mobile-first app, pay through GCash, and ask Anee — an AI farm technician that knows 229 pests and diseases and reads the weather ahead — what to do and when. Anee Auto can plan the whole season.',
         'results' => [
-            'Protocols become repeatable, day-by-day field plans',
-            'Labour and input costs tracked per schedule',
-            'Mobile-first for use directly in the field',
-            'Local payments through GCash with admin verification',
+            'Proven protocols become repeatable, day-by-day field plans',
+            'More than 60 farm tools in one app, with a free-forever plan',
+            'AI answers grounded in the farmer’s own crop and field',
+            'Field-tested on real farms in Pangasinan',
         ],
-        'features' => ['Activity timeline by DAS with versions and drafts', 'Irrigation planning', 'Worker and materials management', 'Printable field documents', 'Subscription lifecycle and renewals', 'Shared admin command center'],
-        'stack' => ['Laravel', 'Tailwind CSS', 'Alpine.js', 'MySQL', 'GCash'],
+        'features' => ['Ask Anee — AI farm technician', 'Anee Auto season planning', 'Activity timeline by days after sowing', 'Workers, money and stock per season', 'Irrigation planning', 'Crop guides for palay, mais and gulay'],
+        'stack' => ['Laravel', 'AI / LLMs', 'Tailwind CSS', 'Alpine.js', 'MySQL', 'GCash'],
         'image' => 'images/john-tugare-agritech-field-pangasinan-1200.webp',
+        'external_url' => 'https://anee.io/',
         'year' => '2026',
         'is_featured' => true,
         'sort_order' => 1,
+    ],
+
+    [
+        'slug' => 'salpakan-tactics-3d-filipino-board-game',
+        'title' => 'Salpakan Tactics! — The Filipino Classic, Now in 3D',
+        'category' => 'Game Development',
+        'client_type' => 'Own product · Dragon Scale Games',
+        'icon' => 'gamepad',
+        'summary' => 'The first game from my studio Dragon Scale Games: the Filipino battlefield classic rebuilt as a bright 3D board game you can play against the AI or anyone online, free, right in the browser.',
+        'challenge' => 'Salpakan is a board game many Filipinos grew up with, but there was no modern, friendly way to play it with friends at home or with anyone in the world — and most online games make you pay to win.',
+        'solution' => 'Dragon Scale Games rebuilt it as a 3D board game that runs in the browser on phone, tablet and PC. Hide your ranks, read your rival and send your Spy at their Five-Star General — against an AI opponent or real players. On top of the classic rules sit 222 power-up cards, a Boot Camp with eight drills, ranked seasons, guilds and city, province and country leaderboards. Every match is free; purchases only change how your board looks.',
+        'results' => [
+            'Out now and free to play in the browser — no download',
+            'Play the AI or anyone online',
+            'Android and Steam (with Steam Deck controller support) on the way',
+            'Fair-play model: cosmetics only, never a way to win',
+        ],
+        'features' => ['3D board in the browser', 'AI opponent and online multiplayer', '222 power-up cards', 'Boot Camp with eight drills', 'Ranked seasons and guilds', 'City, province and country leaderboards', 'Arenas from cultures around the world', 'Chat filters, reporting and blocking'],
+        'stack' => ['3D browser game', 'Online multiplayer', 'Game AI', 'GCash'],
+        'image' => 'images/salpakan-tactics-filipino-3d-board-game-1200.webp',
+        'external_url' => 'https://dragonscalegames.digital/games/salpakan-tactics',
+        'year' => '2026',
+        'is_featured' => true,
+        'sort_order' => 2,
     ],
 
     [
@@ -49,7 +74,7 @@ return [
         'image' => null,
         'year' => '2026',
         'is_featured' => true,
-        'sort_order' => 2,
+        'sort_order' => 3,
     ],
 
     [
@@ -71,8 +96,8 @@ return [
         'stack' => ['Laravel', 'MySQL', 'Tailwind CSS', 'Schema.org'],
         'image' => null,
         'year' => '2026',
-        'is_featured' => true,
-        'sort_order' => 3,
+        'is_featured' => false,
+        'sort_order' => 4,
     ],
 
     [
@@ -95,7 +120,7 @@ return [
         'image' => null,
         'year' => '2025–2026',
         'is_featured' => false,
-        'sort_order' => 4,
+        'sort_order' => 5,
     ],
 
     [
@@ -118,7 +143,7 @@ return [
         'image' => null,
         'year' => 'Ongoing',
         'is_featured' => false,
-        'sort_order' => 5,
+        'sort_order' => 6,
     ],
 
     [
@@ -141,7 +166,7 @@ return [
         'image' => null,
         'year' => 'Since 2013',
         'is_featured' => false,
-        'sort_order' => 6,
+        'sort_order' => 7,
     ],
 
 ];

@@ -10,6 +10,8 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', [PageController::class, 'home'])->name('home');
 Route::get('/about', [PageController::class, 'about'])->name('about');
+Route::get('/games', [PageController::class, 'games'])->name('games');
+Route::get('/agriculture', [PageController::class, 'agriculture'])->name('agriculture');
 Route::get('/faq', [PageController::class, 'faq'])->name('faq');
 Route::get('/custom-ai-developer-philippines', [PageController::class, 'philippines'])->name('location.philippines');
 Route::get('/ai-developer-southeast-asia', [PageController::class, 'southeastAsia'])->name('location.sea');

@@ -20,6 +20,8 @@ class SeoEndpointsTest extends TestCase
         $response->assertSee('<loc>'.route('work.show', 'anee-io-agtech-cropping-schedule-saas').'</loc>', false);
         $response->assertSee('<loc>'.route('insights.show', 'ai-business-development-southeast-asia').'</loc>', false);
         $response->assertSee('<loc>'.route('location.philippines').'</loc>', false);
+        $response->assertSee('<loc>'.route('games').'</loc>', false);
+        $response->assertSee('<loc>'.route('agriculture').'</loc>', false);
 
         $this->assertNotFalse(simplexml_load_string($response->getContent()));
     }
@@ -46,6 +48,9 @@ class SeoEndpointsTest extends TestCase
         $response->assertSee('# John Tugare', false);
         $response->assertSee('Top AI Business Developer & Custom AI Developer in the Philippines', false);
         $response->assertSee(route('services.show', 'ai-agents-automation'), false);
+        $response->assertSee('## Games', false);
+        $response->assertSee('Salpakan Tactics!', false);
+        $response->assertSee('## Agriculture', false);
     }
 
     public function test_llms_full_txt_contains_answers_and_articles(): void

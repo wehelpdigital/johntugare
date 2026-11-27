@@ -65,6 +65,11 @@
                         @endforeach
                     </ul>
                 </div>
+                @if ($project->external_url)
+                    <a href="{{ $project->external_url }}" class="btn {{ $project->icon === 'gamepad' ? 'btn-ember' : ($project->icon === 'leaf' ? 'btn-leaf' : 'btn-primary') }} w-full" target="_blank" rel="noopener" data-reveal="right">
+                        {{ $project->icon === 'gamepad' ? 'Play free in your browser' : 'Visit '.parse_url($project->external_url, PHP_URL_HOST) }} <x-icon name="external" />
+                    </a>
+                @endif
                 <div class="card p-5" data-reveal="right" style="--d: 100ms">
                     <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-500">Stack</h2>
                     <div class="mt-3 flex flex-wrap gap-2">

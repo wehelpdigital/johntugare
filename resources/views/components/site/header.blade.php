@@ -1,10 +1,11 @@
 @php
     $links = [
         ['About', route('about'), 'about'],
-        ['Services', route('services.index'), 'services.*'],
+        ['AI Services', route('services.index'), 'services.*'],
+        ['Games', route('games'), 'games'],
+        ['Agriculture', route('agriculture'), 'agriculture'],
         ['Work', route('work.index'), 'work.*'],
         ['Insights', route('insights.index'), 'insights.*'],
-        ['FAQ', route('faq'), 'faq'],
     ];
 @endphp
 <header class="site-header" data-header>
@@ -35,14 +36,14 @@
 
     <div id="mobile-menu" class="mobile-menu lg:hidden" data-mobile-menu hidden>
         <nav aria-label="Mobile">
-            @foreach (array_merge([['Home', route('home'), 'home']], $links, [['Contact', route('contact'), 'contact']]) as [$label, $url, $pattern])
+            @foreach (array_merge([['Home', route('home'), 'home']], $links, [['FAQ', route('faq'), 'faq'], ['Contact', route('contact'), 'contact']]) as [$label, $url, $pattern])
                 <a href="{{ $url }}" class="mobile-link" style="--i: {{ $loop->index }}" @if (request()->routeIs($pattern)) aria-current="page" @endif>
                     {{ $label }} <x-icon name="arrow-right" class="size-6 text-sun-500" />
                 </a>
             @endforeach
         </nav>
         <div class="mt-auto pt-10">
-            <p class="text-sm font-semibold text-ink-400">AI Solutions Architect · Pangasinan, Philippines</p>
+            <p class="text-sm font-semibold text-ink-400">AI · Games · Agriculture — Pangasinan, Philippines</p>
             <div class="mt-5 flex flex-wrap gap-3">
                 <a href="{{ route('contact') }}" class="btn btn-primary">DM me, let’s talk <x-icon name="arrow-up-right" /></a>
                 <a href="{{ config('profile.social.linkedin') }}" class="btn btn-ghost" target="_blank" rel="noopener me"><x-icon name="linkedin" /> LinkedIn</a>

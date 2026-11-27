@@ -14,12 +14,12 @@
         $schema[] = Schema::faqPage($faqs, route('about'));
     }
 
-    $timeline = $work->concat($community)->sortBy('sort_order')->values();
+    $timeline = $work->concat($agriculture)->concat($community)->sortBy('sort_order')->values();
 @endphp
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" type="profile" :schema="$schema">
-    <x-page-hero eyebrow="About John Tugare" :crumbs="[['About', null]]" lead="Coach, speaker, AI solutions architect and digital marketer from Pangasinan, Philippines — helping businesses build custom AI that is faster, better and drives higher revenue.">
-        The developer who <span class="text-sun-500">speaks business</span>
+    <x-page-hero eyebrow="About John Tugare" :crumbs="[['About', null]]" lead="AI developer, game developer and farmer from Pangasinan, Philippines — building custom AI for businesses, games for players and Anee.io for Filipino farmers.">
+        I build <span class="text-sun-500">AI</span>, <span class="text-ember-400">games</span> &amp; <span class="text-leaf-400">farm tech</span>
     </x-page-hero>
 
     {{-- Bio --}}
@@ -33,8 +33,8 @@
                         <x-picture name="john-tugare-ai-developer-philippines" :widths="[480, 760, 1080]" sizes="(min-width: 1024px) 38vw, 92vw" alt="Portrait of John Tugare in a Pangasinan rice field, where he runs AgTech field trials" width="1080" height="1080" img-class="w-full" />
                     </figure>
                     <div class="card mt-4 p-6">
-                        <p class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-500">In one sentence</p>
-                        <p class="mt-3 text-lg font-semibold leading-relaxed text-white">“{{ $profile['tagline'] }} {{ $profile['promise'] }}.”</p>
+                        <p class="text-xs font-extrabold uppercase tracking-[0.22em] text-leaf-400">In one sentence</p>
+                        <p class="mt-3 text-lg font-semibold leading-relaxed text-white">“I build custom AI, games and farm technology — for businesses, players and Filipino farmers.”</p>
                     </div>
                 </div>
             </div>
@@ -42,11 +42,12 @@
             <div>
                 <h2 id="bio-title" class="h-section" data-reveal>Hi, I’m <span class="hl-bar">John</span>.</h2>
                 <div class="prose-jt mt-5" data-reveal style="--d: 120ms">
-                    <p><strong>John Tugare</strong> is a Filipino <strong>AI solutions architect, custom AI developer and AI business developer</strong> based in Pangasinan, Philippines. He helps businesses across the Philippines and Southeast Asia design, build and launch custom AI — from AI strategy and private knowledge assistants to autonomous AI agents and complete AI-powered SaaS platforms.</p>
+                    <p><strong>John Tugare</strong> is a Filipino <strong>AI solutions architect, custom AI developer and AI business developer</strong> from Pangasinan, Philippines — and also an <strong>indie game developer</strong> and a <strong>hands-on farmer</strong>. He helps businesses across the Philippines and Southeast Asia design, build and launch custom AI, makes games at <strong>Dragon Scale Games</strong>, and built <strong>Anee.io</strong>, an AI farm app for Filipino farmers.</p>
                     <p>My story started with websites. Since 2013 I’ve worked as a freelance website developer and strategist, founded <strong>Dragon Scale Web Development Services</strong>, consulted as an I.T. specialist, and built and maintained full-stack systems, Infusionsoft (Keap) funnels and data analytics for a specialist veterinary dentistry practice.</p>
                     <p>Along the way I fell in love with the business side. As a Google Certified Partner, DigitalMarketer Certified Partner and certified Meta Ads specialist and media buyer, I helped clients <strong>reach more people, convert faster and get more bookings</strong> — contributing to more than <strong>$6M in client results</strong> through funnels, paid media, SEO and automation.</p>
-                    <p>Today those two worlds meet in AI. I build custom AI that is grounded in real business numbers: AI agents that follow up leads in seconds, assistants that answer from your own documents, automations that remove hours of manual work, and AI-powered products that open new revenue lines.</p>
-                    <p>I’m also deeply rooted in my home province. I combine <strong>agronomy, experimentation and technology</strong> in AgTech field trials with farmers in Pangasinan, build cropping-schedule software for Filipino growers through <strong>Anee.io</strong>, and co-host the weekly <strong>Pangasinan Friday Tech Talks</strong> with the BetterGov.ph community.</p>
+                    <p>Today those worlds meet in AI. I build custom AI that is grounded in real business numbers: AI agents that follow up leads in seconds, assistants that answer from your own documents, automations that remove hours of manual work, and AI-powered products that open new revenue lines.</p>
+                    <p><strong>I also make games.</strong> Dragon Scale began as my web studio and is now also an indie game studio — “games made to be played together.” Our first game, <strong>Salpakan Tactics!</strong>, rebuilds the Filipino battlefield classic as a free 3D board game you can play in the browser against the AI or anyone online, with Android and Steam versions on the way.</p>
+                    <p><strong>And I farm.</strong> I combine <strong>agronomy, experimentation and technology</strong> in field trials in Pangasinan. Seeing how farms really run — schedules in notebooks, costs guessed, decisions made without data — is why I built <strong>Anee.io</strong>: plan the season by day count, track every peso and worker, and ask Anee, an AI farm technician, what to do next. I also co-host the weekly <strong>Pangasinan Friday Tech Talks</strong> with the BetterGov.ph community.</p>
                     <p>I studied at <strong>Pangasinan State University</strong>, I’ve spoken at <strong>HackTheNorth.PH TCON4</strong> and <strong>St. Paul University Philippines</strong>, and I founded the <strong>I.T. Master’s Guild</strong>, a united I.T. advocacy organization.</p>
                 </div>
 

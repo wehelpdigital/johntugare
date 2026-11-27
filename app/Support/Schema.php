@@ -26,7 +26,81 @@ class Schema
      */
     public static function base(): array
     {
-        return [static::person(), static::website(), static::business()];
+        return [static::person(), static::website(), static::business(), static::gameStudio(), static::aneeApp()];
+    }
+
+    /**
+     * Dragon Scale Games, John's indie game studio.
+     *
+     * @return array<string, mixed>
+     */
+    public static function gameStudio(): array
+    {
+        $studio = config('profile.ventures.games');
+
+        return [
+            '@type' => 'Organization',
+            '@id' => static::id('dragon-scale-games'),
+            'name' => $studio['name'],
+            'alternateName' => 'DragonScaleGames',
+            'url' => $studio['url'],
+            'slogan' => 'Games made to be played together.',
+            'description' => 'An indie game studio from the Philippines making bright, friendly games to play together.',
+            'founder' => ['@id' => static::id('person')],
+            'location' => ['@type' => 'Country', 'name' => 'Philippines'],
+        ];
+    }
+
+    /**
+     * Salpakan Tactics!, the first Dragon Scale Games title.
+     *
+     * @return array<string, mixed>
+     */
+    public static function videoGame(): array
+    {
+        $game = config('profile.game');
+
+        return [
+            '@type' => 'VideoGame',
+            '@id' => static::id('salpakan-tactics'),
+            'name' => $game['name'],
+            'url' => $game['url'],
+            'description' => $game['description'],
+            'image' => asset('images/salpakan-tactics-filipino-3d-board-game-1200.jpg'),
+            'genre' => ['Strategy', 'Board game'],
+            'gamePlatform' => ['Web browser'],
+            'applicationCategory' => 'Game',
+            'operatingSystem' => 'Any (web browser)',
+            'playMode' => ['SinglePlayer', 'MultiPlayer'],
+            'numberOfPlayers' => ['@type' => 'QuantitativeValue', 'minValue' => 1, 'maxValue' => 2],
+            'author' => ['@id' => static::id('person')],
+            'creator' => ['@id' => static::id('person')],
+            'publisher' => ['@id' => static::id('dragon-scale-games')],
+            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'PHP', 'availability' => 'https://schema.org/InStock', 'url' => $game['play_url']],
+        ];
+    }
+
+    /**
+     * Anee.io, the farm management app John built.
+     *
+     * @return array<string, mixed>
+     */
+    public static function aneeApp(): array
+    {
+        return [
+            '@type' => 'SoftwareApplication',
+            '@id' => static::id('anee-io'),
+            'name' => 'Anee.io',
+            'url' => config('profile.ventures.anee.url'),
+            'description' => config('profile.anee.description'),
+            'applicationCategory' => 'BusinessApplication',
+            'operatingSystem' => 'Web, Android, iOS (browser)',
+            'audience' => ['@type' => 'Audience', 'audienceType' => 'Filipino farmers growing palay, mais and gulay'],
+            'featureList' => config('profile.anee.features'),
+            'creator' => ['@id' => static::id('person')],
+            'author' => ['@id' => static::id('person')],
+            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'PHP', 'description' => 'Libre plan, free forever'],
+        ];
     }
 
     /**
@@ -49,11 +123,11 @@ class Schema
                 'url' => asset('images/john-tugare-ai-developer-philippines-1080.jpg'),
                 'width' => 1080,
                 'height' => 1080,
-                'caption' => 'John Tugare, AI solutions architect and custom AI developer from Pangasinan, Philippines',
+                'caption' => 'John Tugare, AI developer, game developer and farmer, in a rice field in Pangasinan, Philippines',
             ],
             'jobTitle' => $profile['job_titles'],
             'description' => $profile['entity_summary'],
-            'disambiguatingDescription' => $profile['positioning'],
+            'disambiguatingDescription' => 'Filipino '.$profile['identity'],
             'knowsAbout' => $profile['knows_about'],
             'knowsLanguage' => ['English', 'Filipino'],
             'nationality' => ['@type' => 'Country', 'name' => 'Philippines'],
@@ -61,11 +135,26 @@ class Schema
             'workLocation' => static::place(),
             'alumniOf' => ['@type' => 'CollegeOrUniversity', 'name' => $profile['alumni_of'], 'address' => ['@type' => 'PostalAddress', 'addressRegion' => 'Pangasinan', 'addressCountry' => 'PH']],
             'hasOccupation' => [
-                '@type' => 'Occupation',
-                'name' => 'AI Solutions Architect',
-                'alternateName' => ['Custom AI Developer', 'AI Business Developer'],
-                'occupationLocation' => ['@type' => 'Country', 'name' => 'Philippines'],
-                'skills' => implode(', ', array_slice($profile['knows_about'], 0, 12)),
+                [
+                    '@type' => 'Occupation',
+                    'name' => 'AI Solutions Architect',
+                    'alternateName' => ['Custom AI Developer', 'AI Business Developer'],
+                    'occupationLocation' => ['@type' => 'Country', 'name' => 'Philippines'],
+                    'skills' => 'Custom AI development, AI agents, LLM integration, RAG, workflow automation, full-stack web development',
+                ],
+                [
+                    '@type' => 'Occupation',
+                    'name' => 'Game Developer',
+                    'occupationLocation' => ['@type' => 'Country', 'name' => 'Philippines'],
+                    'skills' => '3D browser games, online multiplayer, game AI',
+                ],
+                [
+                    '@type' => 'Occupation',
+                    'name' => 'Farmer',
+                    'alternateName' => ['AgTech Builder'],
+                    'occupationLocation' => ['@type' => 'Place', 'name' => 'Pangasinan, Philippines'],
+                    'skills' => 'Rice farming, field trials, agronomy, farm management software',
+                ],
             ],
             'hasCredential' => array_map(fn (string $credential) => [
                 '@type' => 'EducationalOccupationalCredential',

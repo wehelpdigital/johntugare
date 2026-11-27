@@ -35,6 +35,8 @@ class SeoController extends Controller
             ['loc' => route('home'), 'priority' => '1.0', 'changefreq' => 'weekly'],
             ['loc' => route('about'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('services.index'), 'priority' => '0.9', 'changefreq' => 'monthly'],
+            ['loc' => route('games'), 'priority' => '0.9', 'changefreq' => 'monthly'],
+            ['loc' => route('agriculture'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('location.philippines'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('location.sea'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('work.index'), 'priority' => '0.8', 'changefreq' => 'monthly'],
@@ -83,7 +85,7 @@ class SeoController extends Controller
 
         $md = "# {$profile['name']}\n\n";
         $md .= "> {$profile['entity_summary']}\n\n";
-        $md .= "{$profile['name']} positions himself as a {$profile['positioning']}, serving clients across Southeast Asia (".implode(', ', $profile['areas_served']).") from {$profile['location']['region']}, {$profile['location']['country']} ({$profile['location']['timezone']}).\n\n";
+        $md .= "{$profile['name']} is a {$profile['identity']}. For businesses he positions himself as a {$profile['positioning']}, serving clients across Southeast Asia (".implode(', ', $profile['areas_served']).") from {$profile['location']['region']}, {$profile['location']['country']} ({$profile['location']['timezone']}).\n\n";
         $md .= "## Key facts\n\n";
         $md .= "- Name: {$profile['name']}\n";
         $md .= '- Roles: '.implode(', ', $profile['job_titles'])."\n";
@@ -93,18 +95,34 @@ class SeoController extends Controller
         $md .= '- Credentials: '.implode('; ', $profile['credentials'])."\n";
         $md .= "- Speaking: HackTheNorth.PH TCON4, Tuguegarao City (2018) — \"Web Optimization Essentials\"; St. Paul University Philippines (2018)\n";
         $md .= "- Community: Co-host of the weekly Pangasinan Friday Tech Talks with the BetterGov.ph community\n";
+        $md .= "- Game studio: {$profile['ventures']['games']['name']} ({$profile['ventures']['games']['url']}) — first game {$profile['game']['name']}, a free 3D Filipino strategy board game playable in the browser ({$profile['game']['url']})\n";
+        $md .= "- Agriculture: hands-on farmer and field experimenter in Pangasinan; creator of Anee.io ({$profile['ventures']['anee']['url']}), {$profile['anee']['tagline']}\n";
         $md .= "- Education: {$profile['alumni_of']}\n";
-        $md .= "- LinkedIn: {$profile['social']['linkedin']}\n\n";
+        $md .= "- LinkedIn: {$profile['social']['linkedin']}\n";
+        $md .= "- Facebook: {$profile['social']['facebook']}\n\n";
+
+        $md .= "## Games\n\n{$profile['game']['description']}\n\n";
+        foreach ($profile['game']['features'] as $feature) {
+            $md .= "- {$feature}\n";
+        }
+
+        $md .= "\n## Agriculture\n\n{$profile['anee']['description']}\n\n";
+        foreach ($profile['anee']['features'] as $feature) {
+            $md .= "- {$feature}\n";
+        }
+        $md .= "\n";
 
         $md .= "## Pages\n\n";
         $md .= '- ['.$profile['name'].' — Home]('.route('home')."): Overview, services, work and FAQs\n";
         $md .= '- [About John Tugare]('.route('about')."): Biography, career timeline, speaking and credentials\n";
+        $md .= '- [Games — Dragon Scale Games]('.route('games')."): John Tugare as a game developer and Salpakan Tactics!\n";
+        $md .= '- [Agriculture — Farming & Anee.io]('.route('agriculture')."): John Tugare as a farmer and AgTech builder\n";
         $md .= '- [Custom AI Developer in the Philippines]('.route('location.philippines')."): Working with a Philippine-based AI developer\n";
         $md .= '- [AI Developer for Southeast Asia]('.route('location.sea')."): Serving Singapore, Malaysia, Indonesia, Thailand, Vietnam and the region\n";
         $md .= '- [FAQ]('.route('faq')."): Direct answers about John Tugare and custom AI development\n";
         $md .= '- [Contact]('.route('contact')."): Start a project\n\n";
 
-        $md .= "## Services\n\n";
+        $md .= "## AI services\n\n";
         foreach (Content::services() as $service) {
             $md .= "- [{$service->title}]({$service->url()}): {$service->summary}\n";
         }
