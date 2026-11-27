@@ -1,0 +1,14 @@
+{
+    "name": "John Tugare — AI Solutions Architect & Custom AI Developer",
+    "short_name": "John Tugare",
+    "description": "Custom AI development and AI business development for businesses in the Philippines and Southeast Asia.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#141629",
+    "theme_color": "#141629",
+    "icons": [
+        { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+        { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}

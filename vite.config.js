@@ -9,8 +9,12 @@ export default defineConfig({
             input: ['resources/css/app.css', 'resources/js/app.js'],
             refresh: true,
             fonts: [
-                bunny('Instrument Sans', {
-                    weights: [400, 500, 600],
+                // Raleway is the John Tugare brand typeface (LinkedIn banners, decks).
+                bunny('Raleway', {
+                    weights: [400, 500, 600, 700, 800, 900],
+                    styles: ['normal', 'italic'],
+                    preload: [{ weight: 900 }, { weight: 500 }],
+                    fallbacks: ['ui-sans-serif', 'system-ui', 'Segoe UI', 'sans-serif'],
                 }),
             ],
         }),
