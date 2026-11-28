@@ -86,7 +86,7 @@ class SeoController extends Controller
 
         $md = "# {$profile['name']}\n\n";
         $md .= "> {$profile['entity_summary']}\n\n";
-        $md .= "{$profile['name']} is a {$profile['identity']}. For businesses he positions himself as a {$profile['positioning']}, serving clients across Southeast Asia (".implode(', ', $profile['areas_served']).") from {$profile['location']['region']}, {$profile['location']['country']} ({$profile['location']['timezone']}).\n\n";
+        $md .= "{$profile['name']} is a Filipino {$profile['identity']}. For businesses he positions himself as a {$profile['positioning']}, serving clients across Southeast Asia (".implode(', ', $profile['areas_served']).") from {$profile['location']['region']}, {$profile['location']['country']} ({$profile['location']['timezone']}).\n\n";
         $md .= "## Key facts\n\n";
         $md .= "- Name: {$profile['name']}\n";
         $md .= '- Roles: '.implode(', ', $profile['job_titles'])."\n";
