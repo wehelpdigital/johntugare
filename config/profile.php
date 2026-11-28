@@ -96,6 +96,53 @@ return [
         ['name' => 'Infusionsoft (Keap) Developer & Specialist', 'issuer' => 'Keap', 'icon' => 'bot', 'description' => 'CRM, funnels and email marketing automation.'],
     ],
 
+    /*
+    | Websites John designed and developed. Shown as a showcase only — they are deliberately
+    | not linked from this site.
+    */
+    'websites' => [
+        [
+            'name' => 'The Snapped Cam PH',
+            'domain' => 'thesnappedcam.ph',
+            'industry' => 'Events · Photo booth rental',
+            'summary' => 'A bold, video-led website for a Metro Manila photo booth rental brand, built to show off the experience and turn visitors into event inquiries.',
+            'image' => 'website-the-snapped-cam-ph',
+            'tags' => ['WordPress', 'Elementor', 'Lead generation'],
+        ],
+        [
+            'name' => 'Beach Camp by LOC',
+            'domain' => 'beachcampbylocresortlaunion.com',
+            'industry' => 'Hospitality · Beach resort',
+            'summary' => 'A booking-focused website for a budget-friendly beach resort, hotel and team-building venue in Caba, La Union.',
+            'image' => 'website-beach-camp-by-loc-la-union',
+            'tags' => ['WordPress', 'Elementor', 'Bookings'],
+        ],
+        [
+            'name' => 'Oops, Mine Co.',
+            'domain' => 'oopsmineco.com',
+            'industry' => 'E-commerce · Korean fashion',
+            'summary' => 'An online store for an independent Korean fashion brand — dresses, skirts, denim and accessories, with swipe-to-shop and a style finder.',
+            'image' => 'website-oops-mine-co',
+            'tags' => ['WooCommerce', 'Elementor', 'E-commerce'],
+        ],
+        [
+            'name' => 'Veterinary Dentistry',
+            'domain' => 'veterinarydentistry.net',
+            'industry' => 'Healthcare · Veterinary dentistry',
+            'summary' => 'The website of a specialist veterinary dentistry practice, part of a long-running engagement covering web development, Keap funnels, email and analytics.',
+            'image' => 'website-veterinary-dentistry',
+            'tags' => ['Web development', 'Keap', 'Analytics'],
+        ],
+        [
+            'name' => 'Dr. Brett’s Pets',
+            'domain' => 'drbrettspets.com',
+            'industry' => 'E-commerce · Veterinary dental supplies',
+            'summary' => 'An online store for veterinary dental instruments and equipment, with dentistry courses and a programme that supports animal shelters.',
+            'image' => 'website-dr-bretts-pets',
+            'tags' => ['E-commerce', 'Courses', 'Shelter programme'],
+        ],
+    ],
+
     'knows_about' => [
         'Artificial intelligence',
         'Custom AI development',
@@ -120,6 +167,9 @@ return [
         'Agricultural technology (AgTech)',
         'Farm management software',
         'Full-stack web development',
+        'Website design',
+        'WordPress and WooCommerce development',
+        'E-commerce development',
         'Laravel',
         'React',
         'SaaS development',

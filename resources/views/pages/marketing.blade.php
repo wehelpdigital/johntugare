@@ -171,8 +171,18 @@
             </div>
         </section>
 
+        {{-- =============================================== WEB DEVELOPMENT --}}
+        <section id="websites" class="section section-alt" aria-labelledby="mk-web-title">
+            <div class="container-x">
+                <x-section-heading id="mk-web-title" eyebrow="Web development" lead="A few of the websites and online stores I’ve designed and developed — from a La Union beach resort to a veterinary dental supply store.">
+                    Websites built to <span class="hl-bar">sell</span>
+                </x-section-heading>
+                <x-web-showcase class="mt-7" />
+            </div>
+        </section>
+
         {{-- ================================================ CERTIFICATIONS --}}
-        <section class="section section-alt" aria-labelledby="mk-certs-title">
+        <section class="section" aria-labelledby="mk-certs-title">
             <div class="container-x">
                 <x-section-heading id="mk-certs-title" eyebrow="Certifications" lead="Certified across the platforms that drive most of the region’s online growth.">
                     Certified by <span class="hl-bar">Google, Meta, DigitalMarketer &amp; Keap</span>
@@ -182,7 +192,7 @@
         </section>
 
         {{-- ======================================================= RESULTS --}}
-        <section id="mk-results" class="section" aria-labelledby="mk-results-title">
+        <section id="mk-results" class="section section-alt" aria-labelledby="mk-results-title">
             <div class="container-x">
                 <div class="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
                     <div>
@@ -200,7 +210,7 @@
         </section>
 
         {{-- =========================================================== FAQ --}}
-        <section class="section section-alt" aria-labelledby="mk-faq-title">
+        <section class="section" aria-labelledby="mk-faq-title">
             <div class="container-x grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:gap-12">
                 <div>
                     <x-section-heading id="mk-faq-title" eyebrow="FAQ" lead="Digital marketing, SEO, GEO and AIO — answered.">

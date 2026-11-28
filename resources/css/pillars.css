@@ -440,6 +440,133 @@
     .funnel-drop, .serp-win, .type-line, .dsg-piece-in, .anee-alert { animation: none !important; clip-path: none !important; opacity: 1 !important; }
 }
 
+/* Web development showcase: browser frames whose screenshots scroll on hover / when in view. */
+@layer components {
+    .web-card { outline: none; }
+
+    .web-frame {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        border-radius: 1.1rem;
+        background: var(--color-ink-900);
+        border: 1px solid rgb(255 255 255 / 0.08);
+        transition: transform 0.5s var(--ease-out-expo), border-color 0.3s, box-shadow 0.5s;
+    }
+
+    .web-card:hover .web-frame,
+    .web-card:focus-visible .web-frame {
+        transform: translateY(-4px);
+        border-color: rgb(238 138 28 / 0.45);
+        box-shadow: 0 24px 50px -24px rgb(238 138 28 / 0.35);
+    }
+
+    .web-bar {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0.55rem 0.8rem;
+        background: #1b1e38;
+        border-bottom: 1px solid rgb(255 255 255 / 0.07);
+    }
+
+    .web-dots { display: flex; gap: 0.3rem; flex-shrink: 0; }
+    .web-dots i { width: 0.5rem; height: 0.5rem; border-radius: 999px; background: var(--color-ember-500); }
+    .web-dots i:nth-child(2) { background: var(--color-sun-500); }
+    .web-dots i:nth-child(3) { background: var(--color-leaf-400); }
+
+    .web-url {
+        display: flex;
+        align-items: center;
+        gap: 0.35rem;
+        min-width: 0;
+        flex: 1;
+        overflow: hidden;
+        padding: 0.2rem 0.6rem;
+        border-radius: 999px;
+        background: rgb(255 255 255 / 0.06);
+        color: var(--color-ink-300);
+        font-size: 0.68rem;
+        font-weight: 600;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    .web-shot {
+        position: relative;
+        aspect-ratio: 16 / 10;
+        overflow: hidden;
+        background: #0e1022;
+    }
+
+    .web-shot::after {
+        content: '';
+        position: absolute;
+        inset: auto 0 0;
+        height: 30%;
+        background: linear-gradient(to top, rgb(14 16 34 / 0.55), transparent);
+        pointer-events: none;
+        transition: opacity 0.5s;
+    }
+
+    .web-card:hover .web-shot::after { opacity: 0; }
+
+    .web-shot-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 50% 0%;
+        transition: object-position 1.2s var(--ease-out-expo);
+    }
+
+    @media (hover: hover) {
+        .web-card:hover .web-shot-img,
+        .web-card:focus-visible .web-shot-img {
+            object-position: 50% 100%;
+            transition: object-position 7s cubic-bezier(0.45, 0, 0.55, 1);
+        }
+    }
+
+    @media (hover: none) {
+        .web-card.is-visible .web-shot-img { animation: web-pan 14s cubic-bezier(0.45, 0, 0.55, 1) 1.2s infinite alternate; }
+    }
+
+    .web-placeholder {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background:
+            radial-gradient(circle at 70% 20%, rgb(238 138 28 / 0.25), transparent 55%),
+            radial-gradient(circle at 20% 90%, rgb(241 196 15 / 0.18), transparent 50%),
+            #14172e;
+        color: #fff;
+        font-weight: 900;
+        font-size: 1.15rem;
+        letter-spacing: 0.02em;
+    }
+
+    .web-tag {
+        padding: 0.15rem 0.55rem;
+        border-radius: 999px;
+        font-size: 0.66rem;
+        font-weight: 700;
+        color: var(--color-ink-200);
+        background: rgb(255 255 255 / 0.05);
+        border: 1px solid rgb(255 255 255 / 0.09);
+    }
+}
+
+@keyframes web-pan {
+    0%, 12% { object-position: 50% 0%; }
+    88%, 100% { object-position: 50% 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .web-shot-img { animation: none !important; transition: none !important; }
+}
+
 /* Theme overrides for shared components. Unlayered so they win over utilities. */
 .theme-games .faq-item { border-color: #ebe6f7; }
 .theme-games .faq-item summary { color: #1d1640; }

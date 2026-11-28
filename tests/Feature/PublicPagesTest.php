@@ -85,6 +85,19 @@ class PublicPagesTest extends TestCase
         $this->get('/agricultural-technology')->assertOk()->assertSee('theme-agri', false)->assertSee('anee-shimmer', false);
     }
 
+    public function test_web_development_showcase_lists_sites_without_linking_to_them(): void
+    {
+        foreach (['/digital-marketing', '/work'] as $uri) {
+            $response = $this->get($uri)->assertOk()->assertSee('web-showcase-list', false);
+
+            foreach (config('profile.websites') as $site) {
+                $response->assertSee($site['domain']);
+                $response->assertDontSee('href="https://'.$site['domain'], false);
+                $response->assertDontSee('href="http://'.$site['domain'], false);
+            }
+        }
+    }
+
     public function test_unknown_content_returns_not_found(): void
     {
         $this->get('/services/does-not-exist')->assertNotFound();

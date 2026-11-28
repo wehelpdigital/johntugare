@@ -1,19 +1,27 @@
-{{-- The John Tugare "JT" mark: a J and a T capped by three slanted stripes (sun, ember, leaf). --}}
-@php($gradientId = 'jt-tile-'.\Illuminate\Support\Str::random(6))
+{{-- The John Tugare "JT" mark: bold italic JT on a gold tile, cut by the ember and leaf brand stripes. --}}
+@php($id = 'jt-'.\Illuminate\Support\Str::random(6))
 <svg {{ $attributes->merge(['class' => 'size-9', 'viewBox' => '0 0 64 64', 'aria-hidden' => 'true', 'focusable' => 'false']) }} xmlns="http://www.w3.org/2000/svg">
     <defs>
-        <linearGradient id="{{ $gradientId }}" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#2a2f55"/>
-            <stop offset="1" stop-color="#101225"/>
+        <linearGradient id="{{ $id }}-gold" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffe680"/>
+            <stop offset=".45" stop-color="#f5c518"/>
+            <stop offset="1" stop-color="#e08600"/>
         </linearGradient>
+        <linearGradient id="{{ $id }}-shine" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <clipPath id="{{ $id }}-tile"><rect width="64" height="64" rx="15"/></clipPath>
     </defs>
-    <rect width="64" height="64" rx="16" fill="url(#{{ $gradientId }})"/>
-    <rect x=".75" y=".75" width="62.5" height="62.5" rx="15.25" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1.5"/>
-    <path d="M10.5 12h15.5l-2.2 8.5H8.3Z" fill="#f1c40f"/>
-    <path d="M28.6 12h14.6L41 20.5H26.4Z" fill="#ee8a1c"/>
-    <path d="M45.8 12h11.7l-2.2 8.5H43.6Z" fill="#86b556"/>
-    <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M19 24V39.5a8.5 8.5 0 0 1-8.5 8.5H10"/>
-        <path d="M42 24V51"/>
+    <g clip-path="url(#{{ $id }}-tile)">
+        <rect width="64" height="64" fill="url(#{{ $id }}-gold)"/>
+        <path d="M52 0H60L44 64H36Z" fill="#ee8a1c"/>
+        <path d="M62.5 0H67L51 64H46.5Z" fill="#5f9334"/>
+        <path d="M0 0H64V22C42 28 20 28 0 22Z" fill="url(#{{ $id }}-shine)" opacity=".35"/>
     </g>
+    <g transform="translate(32 32) scale(.94) translate(-32.6 -31.5)">
+        <g transform="translate(6.2 1.8) skewX(-9)" fill="#7a3d00" opacity=".38"><path d="M19 13H30V41L21 50H8V41H14L19 36Z"/><path d="M33 13H58V22H50.5V50H40.5V22H33Z"/></g>
+        <g transform="translate(4.6 0) skewX(-9)" fill="#141629"><path d="M19 13H30V41L21 50H8V41H14L19 36Z"/><path d="M33 13H58V22H50.5V50H40.5V22H33Z"/></g>
+    </g>
+    <rect x=".75" y=".75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
 </svg>

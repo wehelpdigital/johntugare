@@ -24,5 +24,14 @@
         </div>
     </section>
 
+    <section id="websites" class="section section-alt" aria-labelledby="work-web-title">
+        <div class="container-x">
+            <x-section-heading id="work-web-title" eyebrow="Web development" lead="Websites and online stores I’ve designed and developed for brands in hospitality, events, fashion and veterinary care.">
+                Websites I’ve <span class="hl-bar">built</span>
+            </x-section-heading>
+            <x-web-showcase class="mt-7" tone="sun" />
+        </div>
+    </section>
+
     <x-cta-band title="Want results like these?" />
 </x-layouts.app>

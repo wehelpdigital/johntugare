@@ -134,6 +134,11 @@ class SeoController extends Controller
             $md .= "- [{$project->title}]({$project->url()}): {$project->summary}\n";
         }
 
+        $md .= "\n## Websites designed and developed\n\n";
+        foreach ($profile['websites'] as $site) {
+            $md .= "- {$site['name']} ({$site['domain']}) — {$site['industry']}: {$site['summary']}\n";
+        }
+
         $md .= "\n## Insights\n\n";
         foreach (Content::posts() as $post) {
             $md .= "- [{$post->title}]({$post->url()}): {$post->excerpt}\n";
