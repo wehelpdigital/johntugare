@@ -15,7 +15,7 @@
     <x-page-hero eyebrow="Services" :crumbs="[['Services', null]]" lead="Six focused services that take your business from “we should do something with AI” to AI that is live, trusted and paying for itself.">
         Custom AI services built for <span class="text-sun-500">revenue</span>
         <x-slot:actions>
-            <a href="{{ route('contact') }}" class="btn btn-primary btn-lg" data-magnetic>Start a project <x-icon name="arrow-up-right" /></a>
+            <a href="{{ route('contact') }}" class="btn btn-primary btn-lg">Start a project <x-icon name="arrow-up-right" /></a>
             <a href="#all-services" class="btn btn-ghost btn-lg">Browse services</a>
         </x-slot:actions>
     </x-page-hero>
@@ -27,7 +27,7 @@
                     <a href="{{ $service->url() }}" class="grid gap-5 p-5 sm:p-7 lg:grid-cols-[auto_1fr_1fr] lg:items-start lg:gap-8">
                         <div class="flex items-center gap-5 lg:block">
                             <span @class(['icon-badge size-12', 'icon-badge-leaf' => $loop->even])><x-icon :name="$service->icon" class="size-6" /></span>
-                            <span class="text-stroke text-4xl font-black leading-none lg:mt-4 lg:block">{{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
+                            <span class="text-3xl font-extrabold leading-none text-ink-600 lg:mt-4 lg:block">{{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
                         </div>
                         <div>
                             <h2 class="text-lg font-extrabold transition-colors group-hover:text-sun-500 sm:text-2xl">{{ $service->title }}</h2>

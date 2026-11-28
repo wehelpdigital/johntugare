@@ -18,6 +18,12 @@
         ['rocket', 'Scale', 'Train your team, track results, expand to the next workflow.'],
     ];
 
+    $facts = [
+        ['2013', 'Building for the web since'],
+        ['$<span data-count="6">6</span>M+', 'Client results driven'],
+        ['4', 'Professional certifications'],
+    ];
+
     $schema = [
         Schema::page('ProfilePage', $pageTitle, $pageDescription, route('home')),
         Schema::faqPage($faqs, route('home')),
@@ -28,60 +34,34 @@
     <x-pillar-tabs active="ai" />
 
     {{-- ============================================================ HERO --}}
-    <section class="relative isolate overflow-hidden py-10 sm:py-12 lg:py-16" aria-labelledby="hero-title">
-        <div class="absolute inset-0 -z-10" aria-hidden="true">
-            <canvas class="hero-canvas" data-neural></canvas>
-            <div class="glow -right-24 -top-10 size-[30rem] bg-sun-500/[0.08]"></div>
-            <div class="glow -left-40 bottom-0 size-[24rem] bg-sun-500/[0.05]"></div>
-        </div>
+    <x-pillar-hero
+        id="hero-title"
+        kicker="John Tugare · Top AI Developer in the Philippines"
+        badge="AI Development for Business"
+        badge-icon="cpu"
+        lead="Custom AI systems, AI agents and automation that make businesses across the Philippines and Southeast Asia faster, better and more profitable."
+        :facts="$facts"
+    >
+        I help build <span class="hl-bar">custom AI innovation</span> for your business.
 
-        <div class="container-x relative grid items-center gap-10 lg:grid-cols-[1.3fr_0.7fr] lg:gap-12">
-            <div>
-                <p class="hero-fade inline-flex items-center gap-2.5 rounded-full border border-sun-500/25 bg-sun-500/10 px-3 py-1.5 text-xs font-bold text-sun-300" style="--d: .05s">
-                    <span class="dot-live"></span> AI Development for Business
-                </p>
+        <x-slot:actions>
+            <a href="{{ route('contact', ['service' => 'Custom AI Development']) }}" class="btn btn-primary btn-lg">Start a project <x-icon name="arrow-right" /></a>
+            <a href="#ai-services" class="btn btn-ghost btn-lg">View AI services</a>
+        </x-slot:actions>
 
-                <h1 id="hero-title" class="mt-5">
-                    <span class="hero-fade block text-[0.68rem] font-extrabold uppercase tracking-[0.22em] text-ink-300 sm:text-xs" style="--d: .1s">John Tugare · Top AI Developer in the Philippines</span>
-                    <span class="h-display mt-4 block">
-                        <span class="hero-line text-[0.4em] tracking-[0.02em]"><span style="--i: 0">I help build</span></span>
-                        <span class="hero-line text-sun-500"><span style="--i: 1">Custom AI</span></span>
-                        <span class="hero-line"><span style="--i: 2"><span class="hl-bar" style="--bar-delay: 1s">Innovation</span><span class="bang ml-1">!</span></span></span>
-                        <span class="hero-line mt-[0.35em] text-[0.4em] tracking-[0.02em]"><span style="--i: 3">For your business</span></span>
+        <x-slot:media>
+            <figure class="hero-media">
+                <x-picture name="john-tugare-ai-developer-philippines" :widths="[480, 760]" sizes="(min-width: 1024px) 28rem, 92vw" alt="John Tugare, AI developer and AI solutions architect from Pangasinan, Philippines" width="760" height="760" :eager="true" img-class="aspect-square w-full object-cover" />
+                <figcaption class="hero-caption">
+                    <span>
+                        <span class="block text-sm font-bold text-white">John Tugare</span>
+                        <span class="block text-xs text-ink-400">AI Solutions Architect · Pangasinan, Philippines</span>
                     </span>
-                </h1>
-
-                <p class="text-lead hero-fade mt-5 max-w-xl" style="--d: .6s">Custom AI systems, AI agents and automation that make businesses across the Philippines and Southeast Asia <strong class="text-white">faster, better and more profitable.</strong></p>
-
-                <div class="hero-fade mt-6 flex flex-wrap items-center gap-3" style="--d: .75s">
-                    <a href="{{ route('contact', ['service' => 'Custom AI Development']) }}" class="btn btn-primary btn-lg" data-magnetic>DM me, let’s talk <x-icon name="arrow-up-right" /></a>
-                    <a href="#ai-services" class="btn btn-ghost btn-lg">AI services</a>
-                </div>
-            </div>
-
-            <div class="relative mx-auto w-full max-w-[17rem] px-4 sm:max-w-[21rem] lg:mr-0 lg:max-w-[23rem] lg:px-0" data-tilt="7">
-                <span class="stripe left-[62%] w-[16%] bg-sun-500" style="animation-delay: .15s" aria-hidden="true"></span>
-                <span class="stripe left-[82%] w-[6%] bg-white/90" style="animation-delay: .25s" aria-hidden="true"></span>
-                <span class="stripe left-[92%] w-[4%] bg-sun-600" style="animation-delay: .35s" aria-hidden="true"></span>
-                <div class="relative transition-transform duration-500 ease-out" data-tilt-target>
-                    <div class="portrait-frame">
-                        <x-picture name="john-tugare-ai-developer-philippines" :widths="[480, 760]" sizes="(min-width: 1024px) 23rem, (min-width: 640px) 21rem, 17rem" alt="John Tugare, AI developer and AI solutions architect from Pangasinan, Philippines" width="760" height="760" :eager="true" class="block size-full" img-class="size-full object-cover" />
-                        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink-950/95 via-ink-950/50 to-transparent p-4 pt-14">
-                            <p class="text-[0.65rem] font-black uppercase tracking-[0.22em] text-sun-500">John Tugare</p>
-                            <p class="mt-1 text-xs font-semibold text-white">AI Solutions Architect · Custom AI Developer</p>
-                        </div>
-                    </div>
-                    <div class="float-chip -left-8 top-6 max-sm:hidden" style="--d: 1s" data-depth="16">
-                        <span class="grid size-7 place-items-center rounded-lg bg-sun-500 text-ink-950"><x-icon name="bot" class="size-3.5" /></span>
-                        <span><strong>AI</strong> agents &amp; automation</span>
-                    </div>
-                    <div class="float-chip -right-10 top-[44%] max-sm:hidden" style="--d: 1.2s" data-depth="-12">
-                        <x-icon name="calendar" class="size-4 text-sun-500" /> Building since <strong>2013</strong>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                    <a href="{{ config('profile.social.linkedin') }}" class="btn btn-ghost btn-sm" target="_blank" rel="noopener me" aria-label="John Tugare on LinkedIn"><x-icon name="linkedin" /></a>
+                </figcaption>
+            </figure>
+        </x-slot:media>
+    </x-pillar-hero>
 
     {{-- ================================================= WHY AI MATTERS --}}
     <section class="section section-alt" aria-labelledby="why-ai-title">
@@ -145,7 +125,7 @@
                     <li class="group card relative flex gap-4 p-5 lg:flex-col lg:items-center lg:text-center" data-reveal style="--d: {{ $loop->index * 90 }}ms">
                         <span class="step-dot relative z-10 shrink-0">{{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
                         <span>
-                            <span class="flex items-center gap-2 lg:justify-center"><x-icon :name="$icon" class="size-4 text-sun-500" /><span class="font-black uppercase tracking-wide text-white">{{ $name }}</span></span>
+                            <span class="flex items-center gap-2 lg:justify-center"><x-icon :name="$icon" class="size-4 text-sun-500" /><span class="font-bold text-white">{{ $name }}</span></span>
                             <span class="mt-1.5 block text-sm leading-relaxed text-ink-300">{{ $text }}</span>
                         </span>
                     </li>
@@ -184,7 +164,7 @@
                 </div>
             </div>
             <div class="lg:col-span-5">
-                <p class="mb-3 text-[0.7rem] font-extrabold uppercase tracking-[0.2em] text-ember-300" data-reveal>Certified</p>
+                <p class="eyebrow mb-3" data-reveal>Certifications</p>
                 <x-certifications :compact="true" :cols="1" />
             </div>
         </div>
@@ -199,7 +179,7 @@
                 </x-section-heading>
                 @if ($posts->isNotEmpty())
                     <div class="mt-6 max-sm:hidden" data-reveal style="--d: 160ms">
-                        <p class="text-[0.68rem] font-extrabold uppercase tracking-[0.2em] text-ink-400">AI insights</p>
+                        <p class="text-xs font-bold uppercase tracking-[0.14em] text-ink-400">AI insights</p>
                         <ul class="mt-3 space-y-2">
                             @foreach ($posts as $post)
                                 <li><a href="{{ $post->url() }}" class="group flex gap-2 text-sm font-semibold text-ink-200 transition-colors hover:text-sun-500"><x-icon name="arrow-right" class="mt-0.5 size-4 shrink-0 text-sun-500 transition-transform group-hover:translate-x-1" /> {{ $post->title }}</a></li>

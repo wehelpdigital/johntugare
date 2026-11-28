@@ -19,7 +19,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" type="profile" :schema="$schema">
     <x-page-hero eyebrow="About John Tugare" :crumbs="[['About', null]]" lead="AI developer, game developer and farmer from Pangasinan, Philippines — building custom AI for businesses, games for players and Anee.io for Filipino farmers.">
-        I build <span class="text-sun-500">AI</span>, <span class="text-ember-400">games</span> &amp; <span class="text-leaf-400">farm tech</span>
+        I build <span class="text-sun-500">AI, games &amp; farm tech</span>
     </x-page-hero>
 
     {{-- Bio --}}
@@ -27,13 +27,11 @@
         <div class="container-x grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-10">
             <div class="relative" data-reveal="left">
                 <div class="relative lg:sticky lg:top-24">
-                    <span class="stripe left-[62%] w-[18%] bg-sun-500" aria-hidden="true"></span>
-                    <span class="stripe left-[85%] w-[5%] bg-white/90" aria-hidden="true"></span>
-                    <figure class="relative overflow-hidden rounded-2xl border-[3px] border-sun-500 shadow-2xl">
+                    <figure class="hero-media">
                         <x-picture name="john-tugare-ai-developer-philippines" :widths="[480, 760, 1080]" sizes="(min-width: 1024px) 38vw, 92vw" alt="Portrait of John Tugare in a Pangasinan rice field, where he runs AgTech field trials" width="1080" height="1080" img-class="w-full" />
                     </figure>
                     <div class="card mt-4 p-6">
-                        <p class="text-xs font-extrabold uppercase tracking-[0.22em] text-leaf-400">In one sentence</p>
+                        <p class="eyebrow">In one sentence</p>
                         <p class="mt-3 text-lg font-semibold leading-relaxed text-white">“I build custom AI, games and farm technology — for businesses, players and Filipino farmers.”</p>
                     </div>
                 </div>
@@ -54,7 +52,7 @@
                 <div class="mt-8 grid gap-4 sm:grid-cols-2" data-reveal style="--d: 200ms">
                     @foreach ($profile['job_titles'] as $role)
                         <div class="flex items-center gap-3 rounded-xl border border-white/[0.08] bg-white/[0.03] px-4 py-3.5 font-bold text-white">
-                            <x-icon name="check" class="size-4 text-leaf-400" stroke="2.6" /> {{ $role }}
+                            <x-icon name="check" class="size-4 text-sun-500" stroke="2.6" /> {{ $role }}
                         </div>
                     @endforeach
                 </div>

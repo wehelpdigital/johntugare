@@ -18,6 +18,12 @@
         ['bot', 'Automation & CRM', 'Infusionsoft (Keap) and email automation that nurtures every lead.', route('contact', ['service' => 'AI Marketing, Funnels & Performance Ads'])],
     ];
 
+    $facts = [
+        ['$<span data-count="6">6</span>M+', 'Client results driven'],
+        ['4', 'Marketing certifications'],
+        ['2013', 'In digital since'],
+    ];
+
     $schema = [
         Schema::page('WebPage', $pageTitle, $pageDescription, route('marketing'), ['about' => ['@id' => Schema::id('person')]]),
         Schema::breadcrumbs([['Digital Marketing', route('marketing')]]),
@@ -31,66 +37,36 @@
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" :schema="$schema">
     <x-pillar-tabs active="marketing" />
 
-    <div class="theme-marketing">
+    <div class="theme-marketing accent-ember">
         {{-- ======================================================== HERO --}}
-        <section class="relative isolate overflow-hidden py-10 sm:py-12 lg:py-16" aria-labelledby="mk-title">
-            <div class="absolute inset-0 -z-10" aria-hidden="true">
-                <div class="absolute inset-0 bg-dots opacity-60"></div>
-                <div class="glow -right-24 top-0 size-[28rem] bg-ember-500/[0.1]"></div>
-                <svg class="absolute -left-24 top-4 hidden w-[24rem] sm:block" viewBox="0 0 520 220" fill="none">
-                    <path class="brush-stroke" style="--len: 520; --d: .2s" d="M20 200C90 150 150 120 240 60" stroke="#ee8a1c" stroke-width="18" stroke-linecap="round"/>
-                    <path class="brush-stroke" style="--len: 460; --d: .35s" d="M60 214C130 170 190 140 270 92" stroke="#c9721a" stroke-opacity=".7" stroke-width="8" stroke-linecap="round"/>
-                </svg>
-                <span class="shape right-[6%] top-10 hidden size-16 rounded-full border-[5px] border-white/[0.1] lg:block"></span>
-                <svg class="shape bottom-[16%] left-[46%] hidden w-7 text-white/25 lg:block" style="--r: 12deg; animation-duration: 11s" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3 21 19H3L12 3Z"/></svg>
-                <svg class="absolute bottom-6 left-0 hidden w-[46vw] max-w-[620px] lg:block" viewBox="0 0 720 260" fill="none" data-smil>
-                    <path id="mk-route" class="plane-path" d="M-10 250C140 245 250 170 380 140S600 70 730 18" stroke="#fff" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
-                    <g>
-                        <path d="M-13 -9 15 0-13 9-7 0Z" fill="#f1c40f"/>
-                        <path d="M-7 0 15 0-13 9Z" fill="#d4a90a"/>
-                        <animateMotion dur="8s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".6 0 .4 1"><mpath href="#mk-route"/></animateMotion>
-                    </g>
-                </svg>
-            </div>
+        <x-pillar-hero
+            id="mk-title"
+            kicker="John Tugare · Digital Marketing Professional"
+            badge="Certified digital marketer · SEO, GEO & AIO"
+            badge-icon="award"
+            lead="SEO, GEO and AIO, funnels, Meta and Google ads and marketing automation — from a certified marketer who also builds the technology behind it."
+            :facts="$facts"
+        >
+            Helping you reach more, convert faster and <span class="hl-bar">get more bookings.</span>
 
-            <div class="container-x relative grid items-center gap-10 lg:grid-cols-[1.25fr_0.75fr] lg:gap-12">
-                <div>
-                    <p class="hero-fade inline-flex items-center gap-2.5 rounded-full border border-ember-400/30 bg-ember-500/10 px-3 py-1.5 text-xs font-bold text-ember-300" style="--d: .05s">
-                        <x-icon name="award" class="size-3.5" /> Certified digital marketer · $6M+ results
-                    </p>
-                    <h1 id="mk-title" class="mt-5">
-                        <span class="hero-fade block text-[0.68rem] font-extrabold uppercase tracking-[0.22em] text-ink-300 sm:text-xs" style="--d: .1s">John Tugare · Digital Marketing Professional</span>
-                        <span class="mt-4 block text-[clamp(1.9rem,4.6vw,3.5rem)] font-black uppercase leading-[1.08] tracking-tight">
-                            <span class="hero-line text-[0.55em]"><span style="--i: 0">Helping you</span></span>
-                            <span class="hero-line"><span style="--i: 1"><span class="mk-line" style="--bar-delay: .8s">Reach more,</span></span></span>
-                            <span class="hero-line"><span style="--i: 2"><span class="mk-line" style="--bar-delay: 1s">Convert fast,</span></span></span>
-                            <span class="hero-line"><span style="--i: 3"><span class="mk-line" style="--bar-delay: 1.2s">and get more bookings</span></span></span>
+            <x-slot:actions>
+                <a href="{{ route('contact', ['service' => 'AI Marketing, Funnels & Performance Ads']) }}" class="btn btn-accent btn-lg">Start a project <x-icon name="arrow-right" /></a>
+                <a href="#mk-results" class="btn btn-ghost btn-lg">See results</a>
+            </x-slot:actions>
+
+            <x-slot:media>
+                <figure class="hero-media">
+                    <x-picture name="john-tugare-pangasinan-tech-talks" :widths="[480, 760]" sizes="(min-width: 1024px) 28rem, 92vw" alt="John Tugare, certified digital marketer and SEO, GEO and AIO specialist" width="760" height="978" :eager="true" img-class="aspect-square w-full object-cover object-[50%_45%]" />
+                    <figcaption class="hero-caption">
+                        <span>
+                            <span class="block text-sm font-bold text-white">John Tugare</span>
+                            <span class="block text-xs text-ink-400">Google, Meta, DigitalMarketer &amp; Keap certified</span>
                         </span>
-                    </h1>
-                    <p class="hero-fade mk-results mt-4 text-sm text-white" style="--d: .55s"><span class="text-2xl text-sun-500">$6M+</span> results for clients</p>
-                    <p class="text-lead hero-fade mt-4 max-w-xl" style="--d: .65s">SEO, GEO and AIO, funnels, Meta and Google ads and marketing automation — from a certified marketer who also builds the technology behind it.</p>
-                    <div class="hero-fade mt-6 flex flex-wrap items-center gap-3" style="--d: .8s">
-                        <a href="{{ route('contact', ['service' => 'AI Marketing, Funnels & Performance Ads']) }}" class="btn btn-primary btn-lg" data-magnetic>DM me, let’s talk <x-icon name="arrow-up-right" /></a>
-                        <a href="#mk-results" class="btn btn-ghost btn-lg">See results</a>
-                    </div>
-                </div>
-
-                <div class="relative mx-auto w-full max-w-[17rem] px-4 sm:max-w-[20rem] lg:mr-0 lg:px-0">
-                    <span class="stripe left-[58%] w-[18%] bg-sun-500" style="animation-delay: .15s" aria-hidden="true"></span>
-                    <span class="stripe left-[80%] w-[6%] bg-white/90" style="animation-delay: .25s" aria-hidden="true"></span>
-                    <span class="stripe left-[90%] w-[5%] bg-ember-500" style="animation-delay: .35s" aria-hidden="true"></span>
-                    <div class="portrait-frame !aspect-[4/5] !border-ember-500">
-                        <x-picture name="john-tugare-pangasinan-tech-talks" :widths="[480, 760]" sizes="(min-width: 1024px) 20rem, 17rem" alt="John Tugare, certified digital marketer and SEO, GEO and AIO specialist" width="760" height="978" :eager="true" class="block size-full" img-class="size-full object-cover object-[50%_55%]" />
-                        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink-950/95 via-ink-950/50 to-transparent p-4 pt-14">
-                            <p class="text-[0.65rem] font-black uppercase tracking-[0.22em] text-sun-500">John Tugare</p>
-                            <p class="mt-1 text-xs font-semibold text-white">Digital Marketing Professional</p>
-                        </div>
-                    </div>
-                    <div class="float-chip -left-10 top-8 max-sm:hidden" style="--d: 1s"><x-icon name="search" class="size-4 text-sun-500" /> Google <strong>Partner</strong></div>
-                    <div class="float-chip -right-8 top-[48%] max-sm:hidden" style="--d: 1.2s"><x-icon name="megaphone" class="size-4 text-ember-400" /> Meta Ads <strong>certified</strong></div>
-                </div>
-            </div>
-        </section>
+                        <span class="icon-badge size-9"><x-icon name="award" class="size-4" /></span>
+                    </figcaption>
+                </figure>
+            </x-slot:media>
+        </x-pillar-hero>
 
         {{-- ============================================== WHY IT MATTERS --}}
         <section class="section section-alt" aria-labelledby="mk-why-title">

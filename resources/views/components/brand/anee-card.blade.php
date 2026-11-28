@@ -25,7 +25,9 @@
                     Try Anee.io free
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg>
                 </a>
-                <a href="{{ route('agriculture') }}" class="anee-btn anee-btn-outline">Why I built it</a>
+                @unless (request()->routeIs('agriculture'))
+                    <a href="{{ route('agriculture') }}" class="anee-btn anee-btn-outline">Why I built it</a>
+                @endunless
             </div>
             <ul class="anee-trust mt-5">
                 @foreach (['Free forever on Libre', 'No card needed', 'Built by a farmer'] as $item)

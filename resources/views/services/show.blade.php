@@ -19,7 +19,7 @@
     <x-page-hero :eyebrow="$service->short_title" :crumbs="[['Services', route('services.index')], [$service->title, null]]" :lead="$service->summary">
         {{ $service->title }}
         <x-slot:actions>
-            <a href="{{ route('contact', ['service' => $service->title]) }}" class="btn btn-primary btn-lg" data-magnetic>Talk about {{ $service->short_title }} <x-icon name="arrow-up-right" /></a>
+            <a href="{{ route('contact', ['service' => $service->title]) }}" class="btn btn-primary btn-lg">Talk about {{ $service->short_title }} <x-icon name="arrow-up-right" /></a>
             <a href="{{ route('work.index') }}" class="btn btn-ghost btn-lg">See related work</a>
         </x-slot:actions>
     </x-page-hero>
@@ -59,9 +59,9 @@
                     </div>
                 @endif
                 <div class="rounded-2xl bg-sun-500 p-5 text-ink-950" data-reveal="right" style="--d: 300ms">
-                    <p class="text-lg font-black uppercase leading-tight">Serving the Philippines &amp; Southeast Asia</p>
+                    <p class="text-lg font-extrabold leading-tight">Serving the Philippines &amp; Southeast Asia</p>
                     <p class="mt-2 text-sm font-semibold text-ink-950/75">Based in Pangasinan · GMT+8 · English &amp; Filipino</p>
-                    <a href="{{ route('contact', ['service' => $service->title]) }}" class="btn btn-dark btn-sm mt-3">DM me, let’s talk <x-icon name="arrow-up-right" /></a>
+                    <a href="{{ route('contact', ['service' => $service->title]) }}" class="btn btn-dark btn-sm mt-3">Start a project <x-icon name="arrow-right" /></a>
                 </div>
             </aside>
         </div>

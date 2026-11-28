@@ -15,7 +15,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" :schema="$schema">
     <x-page-hero eyebrow="Contact" :crumbs="[['Contact', null]]" lead="Tell me what you want AI to do for your business. I’ll reply personally with honest next steps — including when custom AI isn’t the right move.">
-        DM me, <span class="text-sun-500">let’s talk</span>
+        Let’s talk about <span class="text-sun-500">your project</span>
     </x-page-hero>
 
     <section class="relative pb-12" aria-label="Contact form">
@@ -94,7 +94,7 @@
 
                 <div class="flex flex-col gap-4 pt-2 sm:flex-row sm:items-center sm:justify-between">
                     <p class="text-xs leading-relaxed text-ink-500">Your details are only used to reply to your inquiry.</p>
-                    <button type="submit" class="btn btn-primary btn-lg" data-magnetic="0.15">Send message <x-icon name="send" /></button>
+                    <button type="submit" class="btn btn-primary btn-lg">Send message <x-icon name="send" /></button>
                 </div>
             </form>
 

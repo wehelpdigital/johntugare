@@ -35,7 +35,7 @@
             <div class="space-y-10">
                 @foreach ($groups as $group => $items)
                     <div id="{{ $group }}">
-                        <h2 class="text-lg font-black uppercase tracking-wide sm:text-2xl" data-reveal>{{ $labels[$group] ?? \Illuminate\Support\Str::headline($group) }}</h2>
+                        <h2 class="text-lg font-extrabold sm:text-2xl" data-reveal>{{ $labels[$group] ?? \Illuminate\Support\Str::headline($group) }}</h2>
                         <x-faq-list :faqs="$items" :open-first="$loop->first" class="mt-4" />
                     </div>
                 @endforeach

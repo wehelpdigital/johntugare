@@ -4,17 +4,15 @@
     $game = config('profile.game');
 @endphp
 <footer class="relative overflow-hidden border-t border-white/6 bg-ink-950 pt-12">
-    <div class="glow -left-32 top-10 size-80 bg-leaf-500/[0.08]" aria-hidden="true"></div>
-    <div class="glow -right-32 bottom-10 size-72 bg-ember-500/[0.06]" aria-hidden="true"></div>
 
     <div class="container-x relative">
         <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.35fr_0.8fr_1fr_1fr]">
             <div>
                 <a href="{{ route('home') }}" class="logo group" aria-label="John Tugare — home">
-                    <x-logo-mark class="size-11 transition-transform duration-500 group-hover:-rotate-6" />
+                    <x-logo-mark class="size-11" />
                     <span class="leading-none">
-                        <span class="logo-word block">JOHN <b>TUGARE</b></span>
-                        <span class="mt-1.5 block text-[0.58rem] font-extrabold uppercase tracking-[0.28em] text-ink-400">AI · Marketing · Games · AgTech</span>
+                        <span class="logo-word block">John Tugare</span>
+                        <span class="mt-1.5 block text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-ink-400">AI · Marketing · Games · AgTech</span>
                     </span>
                 </a>
                 <p class="mt-4 max-w-sm text-sm leading-relaxed text-ink-400">{{ config('profile.short_bio') }}</p>
@@ -73,7 +71,6 @@
             </nav>
         </div>
 
-        <p class="pointer-events-none mt-10 select-none whitespace-nowrap text-center text-[clamp(2rem,9vw,7.5rem)] font-black uppercase leading-[0.8] tracking-tight text-stroke" aria-hidden="true">John Tugare</p>
 
         <div class="flex flex-col gap-4 border-t border-white/6 py-6 text-xs text-ink-500 sm:flex-row sm:items-center sm:justify-between">
             <p>© {{ now()->year }} John Tugare. AI, games and farm tech from Pangasinan, Philippines.</p>

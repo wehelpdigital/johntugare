@@ -37,7 +37,7 @@ class PublicPagesTest extends TestCase
             'insights' => ['/insights', 'Notes from the'],
             'insight' => ['/insights/how-to-choose-a-custom-ai-developer-in-the-philippines', 'How to Choose a Custom AI Developer'],
             'faq' => ['/faq', 'Who is John Tugare?'],
-            'contact' => ['/contact', 'DM me,'],
+            'contact' => ['/contact', 'Let’s talk about'],
             'philippines' => ['/custom-ai-developer-philippines', 'Top Custom AI Developer in the Philippines'],
             'southeast asia' => ['/ai-developer-southeast-asia', 'Top AI Developer in Southeast Asia'],
         ];
@@ -78,11 +78,12 @@ class PublicPagesTest extends TestCase
         $this->get('/agriculture')->assertRedirect('/agricultural-technology')->assertStatus(301);
     }
 
-    public function test_pillar_pages_use_their_own_themes(): void
+    public function test_pillar_pages_share_one_layout_with_their_own_accent(): void
     {
-        $this->get('/digital-marketing')->assertOk()->assertSee('theme-marketing', false)->assertSee('Certified by');
-        $this->get('/game-development')->assertOk()->assertSee('theme-games', false)->assertSee('dsg-card', false);
-        $this->get('/agricultural-technology')->assertOk()->assertSee('theme-agri', false)->assertSee('anee-shimmer', false);
+        $this->get('/')->assertOk()->assertSee('fact-strip', false);
+        $this->get('/digital-marketing')->assertOk()->assertSee('accent-ember', false)->assertSee('fact-strip', false)->assertSee('Certified by');
+        $this->get('/game-development')->assertOk()->assertSee('accent-pink', false)->assertSee('fact-strip', false)->assertSee('dsg-card', false);
+        $this->get('/agricultural-technology')->assertOk()->assertSee('accent-leaf', false)->assertSee('fact-strip', false)->assertSee('anee-card', false);
     }
 
     public function test_web_development_showcase_lists_sites_without_linking_to_them(): void

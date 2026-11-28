@@ -59,7 +59,7 @@
                     <p class="mt-3 font-extrabold text-white">John Tugare</p>
                     <p class="mt-1 text-sm font-bold text-sun-500">AI Solutions Architect · Philippines</p>
                     <p class="mt-4 text-sm leading-relaxed text-ink-300">{{ config('profile.short_bio') }}</p>
-                    <a href="{{ route('contact') }}" class="btn btn-primary btn-sm mt-4">DM me, let’s talk <x-icon name="arrow-up-right" /></a>
+                    <a href="{{ route('contact') }}" class="btn btn-primary btn-sm mt-4">Start a project <x-icon name="arrow-right" /></a>
                 </div>
                 @if ($more->isNotEmpty())
                     <div class="card p-5" data-reveal="right" style="--d: 100ms">

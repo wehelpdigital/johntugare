@@ -5,9 +5,10 @@
 @source '../../storage/framework/views/*.php';
 
 /*
- | John Tugare brand system
- | Deep navy canvas, sunflower yellow highlights, Anee.io field green as the second
- | accent, amber brush strokes and Raleway display type (from the LinkedIn banners).
+ | John Tugare brand system — semi-formal.
+ | Deep navy canvas, sunflower yellow as the main accent and Raleway type.
+ | Flat surfaces, quiet borders and purposeful motion: interactive, never flashy.
+ | Pillar pages set --accent (see pillars.css) to tint eyebrows, icons and links.
  */
 @theme {
     --font-sans: var(--font-raleway, 'Raleway'), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -128,7 +129,7 @@
     @media (min-width: 1024px) { .section { padding-block: 4.5rem; } }
 
     .section-alt {
-        background: linear-gradient(180deg, rgb(11 13 26 / 0.55), rgb(11 13 26 / 0.35));
+        background: rgb(11 13 26 / 0.45);
         border-block: 1px solid rgb(255 255 255 / 0.05);
     }
 
@@ -151,38 +152,37 @@
     .eyebrow {
         display: inline-flex;
         align-items: center;
-        gap: 0.6rem;
+        gap: 0.55rem;
         font-size: 0.7rem;
-        font-weight: 800;
-        letter-spacing: 0.2em;
+        font-weight: 700;
+        letter-spacing: 0.16em;
         text-transform: uppercase;
-        color: var(--color-sun-500);
+        color: var(--accent, var(--color-sun-500));
     }
 
     .eyebrow::before {
         content: '';
-        width: 22px;
-        height: 3px;
+        width: 16px;
+        height: 2px;
         border-radius: 2px;
-        background: var(--brand-gradient);
+        background: currentColor;
     }
 
     .eyebrow-leaf { color: var(--color-leaf-400); }
     .eyebrow-ember { color: var(--color-ember-400); }
 
     .h-display {
-        font-weight: 900;
-        text-transform: uppercase;
-        line-height: 0.98;
-        letter-spacing: -0.015em;
-        font-size: clamp(2.15rem, 5.2vw, 4.25rem);
+        font-weight: 800;
+        line-height: 1.08;
+        letter-spacing: -0.02em;
+        font-size: clamp(2rem, 4.2vw, 3.3rem);
     }
 
     .h-section {
         font-weight: 800;
-        line-height: 1.1;
-        letter-spacing: -0.01em;
-        font-size: clamp(1.6rem, 2.9vw, 2.4rem);
+        line-height: 1.15;
+        letter-spacing: -0.015em;
+        font-size: clamp(1.5rem, 2.6vw, 2.15rem);
     }
 
     .h-card {
@@ -201,18 +201,8 @@
     .hl-leaf { color: var(--color-leaf-400); }
     .hl-ember { color: var(--color-ember-400); }
 
-    /* Banner-style underline highlight that draws in (yellow → field green). */
-    .hl-bar {
-        color: var(--color-sun-500);
-        background-image: var(--brand-gradient);
-        background-repeat: no-repeat;
-        background-position: 0 100%;
-        background-size: 0% 0.09em;
-        padding-bottom: 0.06em;
-        transition: background-size 1.2s var(--ease-out-expo) var(--bar-delay, 0.3s);
-    }
-
-    .is-visible .hl-bar, .hl-bar.is-visible, .hero-ready .hl-bar { background-size: 100% 0.09em; }
+    /* Accent word in a heading (class name kept for existing markup). */
+    .hl-bar { color: var(--accent, var(--color-sun-500)); }
 
     .text-stroke {
         color: transparent;
@@ -226,184 +216,115 @@
         align-items: center;
         justify-content: center;
         gap: 0.5rem;
-        padding: 0.75rem 1.15rem;
-        border-radius: 0.5rem;
-        font-weight: 800;
-        font-size: 0.78rem;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
+        padding: 0.72rem 1.1rem;
+        border-radius: 0.55rem;
+        border: 1px solid transparent;
+        font-weight: 700;
+        font-size: 0.875rem;
         line-height: 1;
         white-space: nowrap;
-        overflow: hidden;
-        isolation: isolate;
-        transition: transform 0.35s var(--ease-out-expo), background-color 0.3s, color 0.3s, border-color 0.3s, box-shadow 0.35s;
-        will-change: transform;
+        transition: background-color 0.2s, color 0.2s, border-color 0.2s, transform 0.2s, filter 0.2s;
     }
 
-    .btn svg { width: 1em; height: 1em; transition: transform 0.35s var(--ease-out-expo); }
-    .btn:hover svg { transform: translate(2px, -2px); }
+    .btn svg { width: 1em; height: 1em; transition: transform 0.25s var(--ease-out-expo); }
+    .btn:hover svg { transform: translateX(3px); }
+    .btn:active { transform: translateY(1px); }
 
-    .btn-primary {
-        background: var(--color-sun-500);
-        color: var(--color-ink-950);
-        box-shadow: 0 8px 24px -10px rgb(241 196 15 / 0.55);
-    }
+    .btn-primary { background: var(--color-sun-500); color: var(--color-ink-950); }
+    .btn-primary:hover { background: var(--color-sun-400); }
 
-    .btn-primary:hover {
-        background: var(--color-sun-400);
-        box-shadow: 0 12px 30px -12px rgb(241 196 15 / 0.75);
-    }
+    .btn-accent { background: var(--accent, var(--color-sun-500)); color: var(--accent-ink, var(--color-ink-950)); }
+    .btn-accent:hover { filter: brightness(1.08); }
 
-    .btn-primary::after {
-        content: '';
-        position: absolute;
-        inset: 0;
-        z-index: -1;
-        background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.55) 50%, transparent 70%);
-        transform: translateX(-120%);
-        transition: transform 0.9s var(--ease-out-expo);
-    }
-
-    .btn-primary:hover::after { transform: translateX(120%); }
-
-    .btn-leaf {
-        background: var(--color-leaf-600);
-        color: #fff;
-        box-shadow: 0 8px 24px -12px rgb(74 124 42 / 0.8);
-    }
-
+    .btn-leaf { background: var(--color-leaf-600); color: #fff; }
     .btn-leaf:hover { background: var(--color-leaf-500); }
 
-    .btn-ember {
-        background: var(--color-ember-500);
-        color: var(--color-ink-950);
-        box-shadow: 0 8px 24px -12px rgb(238 138 28 / 0.8);
-    }
-
+    .btn-ember { background: var(--color-ember-500); color: var(--color-ink-950); }
     .btn-ember:hover { background: var(--color-ember-400); }
 
     .btn-ghost {
         color: #fff;
-        border: 1px solid rgb(255 255 255 / 0.16);
-        background: rgb(255 255 255 / 0.03);
+        border-color: rgb(255 255 255 / 0.18);
+        background: transparent;
     }
 
     .btn-ghost:hover {
-        color: var(--color-leaf-300);
-        border-color: var(--color-leaf-400);
-        background: rgb(134 181 86 / 0.08);
+        border-color: rgb(255 255 255 / 0.4);
+        background: rgb(255 255 255 / 0.05);
     }
 
-    .btn-dark {
-        background: var(--color-ink-950);
-        color: var(--color-sun-500);
-    }
-
+    .btn-dark { background: var(--color-ink-950); color: #fff; }
     .btn-dark:hover { background: var(--color-ink-800); }
 
-    .btn-sm { padding: 0.6rem 0.95rem; font-size: 0.7rem; }
-    .btn-lg { padding: 0.9rem 1.35rem; font-size: 0.82rem; }
+    .btn-sm { padding: 0.58rem 0.9rem; font-size: 0.8rem; }
+    .btn-lg { padding: 0.85rem 1.3rem; font-size: 0.92rem; }
 
     .link-arrow {
         display: inline-flex;
         align-items: center;
-        gap: 0.4rem;
-        font-weight: 800;
-        font-size: 0.72rem;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        color: var(--color-sun-500);
+        gap: 0.35rem;
+        font-weight: 700;
+        font-size: 0.85rem;
+        color: var(--accent, var(--color-sun-500));
     }
 
-    .link-arrow svg { width: 0.95rem; height: 0.95rem; transition: transform 0.35s var(--ease-out-expo); }
-    .link-arrow:hover svg, .group:hover .link-arrow svg { transform: translateX(4px); }
+    .link-arrow svg { width: 0.95rem; height: 0.95rem; transition: transform 0.25s var(--ease-out-expo); }
+    .link-arrow:hover svg, .group:hover .link-arrow svg { transform: translateX(3px); }
 
     /* Cards ------------------------------------------------------------- */
     .card {
         position: relative;
-        border-radius: 1rem;
-        border: 1px solid rgb(255 255 255 / 0.07);
-        background: linear-gradient(180deg, rgb(30 33 56 / 0.85), rgb(23 26 47 / 0.85));
+        border-radius: 0.9rem;
+        border: 1px solid rgb(255 255 255 / 0.08);
+        background: var(--color-ink-850);
         overflow: hidden;
         isolation: isolate;
-        transition: transform 0.5s var(--ease-out-expo), border-color 0.4s, box-shadow 0.5s;
+        transition: transform 0.3s var(--ease-out-expo), border-color 0.25s, box-shadow 0.3s;
     }
 
     .card-hover:hover {
-        transform: translateY(-4px);
-        border-color: rgb(241 196 15 / 0.32);
-        box-shadow: 0 24px 50px -28px rgb(0 0 0 / 0.75), 0 0 0 1px rgb(134 181 86 / 0.08);
+        transform: translateY(-3px);
+        border-color: color-mix(in srgb, var(--accent, var(--color-sun-500)) 45%, transparent);
+        box-shadow: 0 16px 32px -24px rgb(0 0 0 / 0.8);
     }
 
-    .card-leaf {
-        background: linear-gradient(160deg, rgb(45 80 22 / 0.55), rgb(28 36 22 / 0.7) 60%, rgb(23 26 47 / 0.85));
-        border-color: rgb(134 181 86 / 0.22);
-    }
+    .card-leaf { border-color: rgb(134 181 86 / 0.25); }
+    .card-ember { border-color: rgb(238 138 28 / 0.25); }
+    .card-sun { border-color: rgb(241 196 15 / 0.25); }
 
-    .card-ember {
-        background: linear-gradient(160deg, rgb(120 60 15 / 0.45), rgb(42 26 16 / 0.7) 60%, rgb(23 26 47 / 0.85));
-        border-color: rgb(238 138 28 / 0.25);
-    }
-
-    .card-sun {
-        background: linear-gradient(160deg, rgb(110 90 10 / 0.4), rgb(40 34 14 / 0.65) 60%, rgb(23 26 47 / 0.85));
-        border-color: rgb(241 196 15 / 0.25);
-    }
-
-    /* Cursor-following spotlight (coordinates set by JS). */
+    /* Subtle cursor-following highlight (coordinates set by JS). */
     [data-spotlight]::before {
         content: '';
         position: absolute;
         inset: 0;
         z-index: -1;
         opacity: 0;
-        background:
-            radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgb(241 196 15 / 0.11), transparent 45%),
-            radial-gradient(520px circle at var(--mx, 50%) var(--my, 50%), rgb(134 181 86 / 0.08), transparent 55%);
-        transition: opacity 0.4s;
+        background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgb(255 255 255 / 0.035), transparent 60%);
+        transition: opacity 0.3s;
         pointer-events: none;
     }
 
     [data-spotlight]:hover::before { opacity: 1; }
 
     .icon-badge {
+        --badge-c: var(--accent, var(--color-sun-500));
         display: grid;
         place-items: center;
         flex-shrink: 0;
-        width: 2.6rem;
-        height: 2.6rem;
-        border-radius: 0.7rem;
-        background: rgb(241 196 15 / 0.1);
-        color: var(--color-sun-500);
-        border: 1px solid rgb(241 196 15 / 0.22);
-        transition: transform 0.5s var(--ease-out-back), background-color 0.3s, color 0.3s;
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 0.6rem;
+        background: color-mix(in srgb, var(--badge-c) 12%, transparent);
+        color: var(--badge-c);
+        border: 1px solid color-mix(in srgb, var(--badge-c) 25%, transparent);
+        transition: background-color 0.25s, color 0.25s;
     }
 
-    .icon-badge-leaf {
-        background: rgb(134 181 86 / 0.12);
-        color: var(--color-leaf-300);
-        border-color: rgb(134 181 86 / 0.3);
-    }
+    .icon-badge-leaf { --badge-c: var(--color-leaf-400); }
+    .icon-badge-ember { --badge-c: var(--color-ember-400); }
 
     .group:hover .icon-badge {
-        transform: rotate(-8deg) scale(1.06);
-        background: var(--color-sun-500);
-        color: var(--color-ink-950);
-    }
-
-    .group:hover .icon-badge-leaf {
-        background: var(--color-leaf-500);
-        color: #fff;
-    }
-
-    .icon-badge-ember {
-        background: rgb(238 138 28 / 0.12);
-        color: var(--color-ember-400);
-        border-color: rgb(238 138 28 / 0.3);
-    }
-
-    .group:hover .icon-badge-ember {
-        background: var(--color-ember-500);
+        background: var(--badge-c);
         color: var(--color-ink-950);
     }
 
@@ -458,18 +379,14 @@
 
     /* Backgrounds ------------------------------------------------------- */
     .bg-dots {
-        background-image: radial-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1.2px);
+        background-image: radial-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1.2px);
         background-size: 22px 22px;
     }
 
     .bg-dots-fade { mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%); }
 
-    .glow {
-        position: absolute;
-        border-radius: 999px;
-        filter: blur(90px);
-        pointer-events: none;
-    }
+    /* Decorative glows, stripes and floating shapes are retired in the semi-formal design. */
+    .glow, .stripe, .shape, .brush-stroke, .hero-canvas, .bang { display: none !important; }
 
     /* Header ------------------------------------------------------------ */
     .site-header {
@@ -482,7 +399,7 @@
     }
 
     .site-header.is-scrolled {
-        background: rgb(18 20 39 / 0.8);
+        background: rgb(18 20 39 / 0.92);
         backdrop-filter: saturate(160%) blur(14px);
         -webkit-backdrop-filter: saturate(160%) blur(14px);
         border-color: rgb(255 255 255 / 0.06);
@@ -524,12 +441,10 @@
 
     .logo-word {
         font-weight: 800;
-        letter-spacing: 0.18em;
-        font-size: 0.78rem;
+        letter-spacing: -0.005em;
+        font-size: 1rem;
         color: #fff;
     }
-
-    .logo-word b { color: var(--color-sun-500); font-weight: 900; }
 
     .nav-link {
         position: relative;
@@ -549,7 +464,7 @@
         bottom: 0.2rem;
         height: 2px;
         border-radius: 2px;
-        background: var(--brand-gradient);
+        background: var(--color-sun-500);
         transform: scaleX(0);
         transform-origin: right;
         transition: transform 0.45s var(--ease-out-expo);
@@ -607,8 +522,8 @@
         justify-content: space-between;
         padding: 0.8rem 0;
         border-bottom: 1px solid rgb(255 255 255 / 0.07);
-        font-size: clamp(1.35rem, 6vw, 1.9rem);
-        font-weight: 800;
+        font-size: clamp(1.15rem, 5vw, 1.5rem);
+        font-weight: 700;
         color: #fff;
         opacity: 0;
         transform: translateY(16px);
@@ -623,68 +538,39 @@
         position: fixed;
         inset: 0 0 auto;
         z-index: 60;
-        height: 3px;
+        height: 2px;
         transform-origin: 0 50%;
         transform: scaleX(var(--progress, 0));
-        background: linear-gradient(90deg, var(--color-sun-500), var(--color-leaf-400));
+        background: var(--color-sun-500);
         pointer-events: none;
     }
 
     /* Hero -------------------------------------------------------------- */
-    .hero-canvas {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        opacity: 0.8;
-        mask-image: linear-gradient(180deg, #000 55%, transparent);
-    }
-
-    .hero-line {
-        display: block;
-        overflow: hidden;
-        padding-bottom: 0.06em;
-        margin-bottom: -0.06em;
-    }
+    .hero-line { display: block; }
 
     .hero-line > span {
         display: inline-block;
-        transform: translate3d(0, 108%, 0);
-        animation: line-up 1.1s var(--ease-out-expo) forwards;
-        animation-delay: calc(var(--i, 0) * 100ms + 100ms);
+        opacity: 0;
+        transform: translate3d(0, 12px, 0);
+        animation: fade-up 0.8s var(--ease-out-expo) forwards;
+        animation-delay: calc(var(--i, 0) * 80ms + 80ms);
     }
 
     .hero-fade {
         opacity: 0;
-        transform: translate3d(0, 16px, 0);
-        animation: fade-up 0.9s var(--ease-out-expo) forwards;
+        transform: translate3d(0, 12px, 0);
+        animation: fade-up 0.8s var(--ease-out-expo) forwards;
         animation-delay: var(--d, 0.45s);
-    }
-
-    .bang {
-        display: inline-block;
-        color: var(--color-leaf-400);
-        transform-origin: 50% 100%;
-        animation: bang 1.4s var(--ease-out-back) 0.9s both;
     }
 
     .portrait-frame {
         position: relative;
         aspect-ratio: 1 / 1;
-        border-radius: 1.25rem;
+        border-radius: 1rem;
         overflow: hidden;
-        border: 3px solid var(--color-sun-500);
-        box-shadow: 0 30px 70px -30px rgb(0 0 0 / 0.8), 0 0 0 8px rgb(134 181 86 / 0.1);
-        animation: portrait-in 1.2s var(--ease-out-expo) 0.2s both;
-    }
-
-    .stripe {
-        position: absolute;
-        top: -10%;
-        height: 120%;
-        transform: skewX(-16deg);
-        border-radius: 4px;
-        animation: stripe-in 1.2s var(--ease-out-expo) both;
+        border: 1px solid rgb(255 255 255 / 0.12);
+        box-shadow: 0 24px 50px -30px rgb(0 0 0 / 0.8);
+        animation: fade-up 0.9s var(--ease-out-expo) 0.15s both;
     }
 
     .float-chip {
@@ -702,16 +588,14 @@
         font-weight: 700;
         color: #fff;
         white-space: nowrap;
-        animation: chip-in 0.9s var(--ease-out-back) both, float 8s ease-in-out infinite;
-        animation-delay: var(--d, 1s), calc(var(--d, 1s) + 0.9s);
+        animation: chip-in 0.7s var(--ease-out-expo) both;
+        animation-delay: var(--d, 0.6s);
     }
 
     .float-chip strong { color: var(--color-sun-500); font-weight: 900; }
     .float-chip .leaf { color: var(--color-leaf-300); }
 
-    .shape { position: absolute; pointer-events: none; animation: var(--animate-float); }
-
-    .plane-path { stroke-dasharray: 6 9; animation: dash-flow 2.4s linear infinite; }
+    .plane-path { stroke-dasharray: 6 9; }
 
     .brush-stroke {
         stroke-dasharray: var(--len, 900);
@@ -732,9 +616,9 @@
 
     /* Stats ------------------------------------------------------------- */
     .stat-value {
-        font-weight: 900;
+        font-weight: 800;
         line-height: 1;
-        letter-spacing: -0.03em;
+        letter-spacing: -0.02em;
         font-size: clamp(2rem, 3.6vw, 2.9rem);
         color: var(--color-sun-500);
         font-variant-numeric: lining-nums tabular-nums;
@@ -757,7 +641,7 @@
         inset: 0;
         transform-origin: 0 50%;
         transform: scaleX(var(--p, 0));
-        background: linear-gradient(90deg, var(--color-sun-500), var(--color-leaf-400));
+        background: var(--accent, var(--color-sun-500));
     }
 
     .step-dot {
@@ -768,14 +652,14 @@
         border-radius: 999px;
         background: var(--color-ink-850);
         border: 2px solid rgb(255 255 255 / 0.12);
-        color: var(--color-sun-500);
+        color: var(--accent, var(--color-sun-500));
         font-size: 0.85rem;
-        font-weight: 900;
-        transition: border-color 0.5s, background-color 0.5s, color 0.5s, transform 0.6s var(--ease-out-back);
+        font-weight: 800;
+        transition: border-color 0.4s, background-color 0.25s, color 0.25s;
     }
 
-    .is-visible .step-dot { border-color: var(--color-leaf-400); }
-    .group:hover .step-dot { background: var(--color-sun-500); color: var(--color-ink-950); transform: scale(1.08); }
+    .is-visible .step-dot { border-color: color-mix(in srgb, var(--accent, var(--color-sun-500)) 55%, transparent); }
+    .group:hover .step-dot { background: var(--accent, var(--color-sun-500)); color: var(--color-ink-950); }
 
     /* Southeast Asia map ------------------------------------------------ */
     .map-arc { stroke-dasharray: 4 6; animation: dash-flow 1.6s linear infinite; }
@@ -798,14 +682,14 @@
         padding: 0.95rem 0;
         cursor: pointer;
         list-style: none;
-        font-weight: 800;
-        font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+        font-weight: 700;
+        font-size: clamp(0.95rem, 1.2vw, 1.04rem);
         color: #fff;
-        transition: color 0.25s;
+        transition: color 0.2s;
     }
 
     .faq-item summary::-webkit-details-marker { display: none; }
-    .faq-item summary:hover { color: var(--color-sun-500); }
+    .faq-item summary:hover { color: var(--accent, var(--color-sun-500)); }
 
     .faq-icon {
         flex-shrink: 0;
@@ -815,11 +699,11 @@
         height: 1.75rem;
         border-radius: 999px;
         border: 1px solid rgb(255 255 255 / 0.15);
-        color: var(--color-leaf-300);
-        transition: transform 0.5s var(--ease-out-expo), background-color 0.3s, color 0.3s;
+        color: var(--accent, var(--color-sun-500));
+        transition: transform 0.35s var(--ease-out-expo), background-color 0.25s, color 0.25s;
     }
 
-    .faq-item[open] .faq-icon { transform: rotate(135deg); background: var(--color-leaf-500); color: #fff; border-color: transparent; }
+    .faq-item[open] .faq-icon { transform: rotate(45deg); background: var(--accent, var(--color-sun-500)); color: var(--color-ink-950); border-color: transparent; }
 
     .faq-item::details-content {
         block-size: 0;
@@ -833,34 +717,14 @@
     .cta-band {
         position: relative;
         overflow: hidden;
-        border-radius: 1.25rem;
-        background: var(--color-sun-500);
-        color: var(--color-ink-950);
-        isolation: isolate;
+        border-radius: 1rem;
+        background: var(--color-ink-850);
+        border: 1px solid rgb(255 255 255 / 0.08);
+        border-left: 4px solid var(--accent, var(--color-sun-500));
+        color: var(--color-ink-200);
     }
 
-    .cta-band::before {
-        content: '';
-        position: absolute;
-        inset: -50%;
-        z-index: -1;
-        background: repeating-linear-gradient(-55deg, transparent 0 40px, rgb(0 0 0 / 0.045) 40px 80px);
-        animation: stripes-move 18s linear infinite;
-    }
-
-    .cta-band::after {
-        content: '';
-        position: absolute;
-        right: -6rem;
-        bottom: -6rem;
-        z-index: -1;
-        width: 22rem;
-        height: 22rem;
-        border-radius: 999px;
-        background: radial-gradient(circle, rgb(74 124 42 / 0.55), transparent 65%);
-    }
-
-    .cta-band h2 { color: var(--color-ink-950); }
+    .cta-band h2 { color: #fff; }
 
     /* Article prose ----------------------------------------------------- */
     .prose-jt {
@@ -878,11 +742,11 @@
     .prose-jt ul, .prose-jt ol { padding-left: 0; list-style: none; }
     .prose-jt li { position: relative; padding-left: 1.6rem; }
     .prose-jt li + li { margin-top: 0.45em; }
-    .prose-jt ul li::before { content: ''; position: absolute; left: 0.2rem; top: 0.68em; width: 0.5rem; height: 0.5rem; border-radius: 2px; background: var(--color-leaf-400); transform: rotate(45deg); }
+    .prose-jt ul li::before { content: ''; position: absolute; left: 0.3rem; top: 0.7em; width: 0.4rem; height: 0.4rem; border-radius: 999px; background: var(--color-sun-500); }
     .prose-jt ol { counter-reset: step; }
     .prose-jt ol li { counter-increment: step; }
     .prose-jt ol li::before { content: counter(step); position: absolute; left: 0; top: 0.2em; width: 1.25rem; height: 1.25rem; display: grid; place-items: center; border-radius: 999px; background: rgb(134 181 86 / 0.15); color: var(--color-leaf-300); font-size: 0.7rem; font-weight: 900; line-height: 1; }
-    .prose-jt blockquote { border-left: 3px solid var(--color-leaf-400); padding-left: 1rem; color: #fff; font-style: italic; }
+    .prose-jt blockquote { border-left: 3px solid var(--color-sun-500); padding-left: 1rem; color: #fff; font-style: italic; }
 
     /* Venture cards ------------------------------------------------------
      | Each card mirrors its own website: Dragon Scale Games (dragonscalegames.digital)
@@ -1185,8 +1049,8 @@
 
     .input:focus {
         outline: none;
-        border-color: var(--color-leaf-400);
-        box-shadow: 0 0 0 4px rgb(134 181 86 / 0.15);
+        border-color: var(--color-sun-500);
+        box-shadow: 0 0 0 3px rgb(241 196 15 / 0.15);
         background: rgb(11 13 26 / 0.85);
     }
 
@@ -1199,14 +1063,14 @@
 /* ------------------------------------------------------- scroll reveals */
 html.js [data-reveal] {
     opacity: 0;
-    transform: translate3d(0, 26px, 0);
-    transition: opacity 0.9s var(--ease-out-expo), transform 1s var(--ease-out-expo), filter 0.9s var(--ease-out-expo);
+    transform: translate3d(0, 14px, 0);
+    transition: opacity 0.7s var(--ease-out-expo), transform 0.8s var(--ease-out-expo);
     transition-delay: var(--d, 0ms);
 }
 
-html.js [data-reveal='left'] { transform: translate3d(-36px, 0, 0); }
-html.js [data-reveal='right'] { transform: translate3d(36px, 0, 0); }
-html.js [data-reveal='scale'] { transform: scale(0.94); }
+html.js [data-reveal='left'] { transform: translate3d(-18px, 0, 0); }
+html.js [data-reveal='right'] { transform: translate3d(18px, 0, 0); }
+html.js [data-reveal='scale'] { transform: translate3d(0, 14px, 0); }
 
 html.js [data-reveal].is-visible {
     opacity: 1;
@@ -1256,6 +1120,6 @@ html.js [data-reveal].is-visible {
 
     html.js [data-reveal] { opacity: 1; transform: none; filter: none; }
     .hero-line > span, .hero-fade { transform: none; opacity: 1; }
-    .shape, .float-chip, .dsg-logo, .anee-bg, .anee-phone { animation: none !important; }
+    .float-chip, .dsg-logo, .anee-bg, .anee-phone { animation: none !important; }
     @view-transition { navigation: none; }
 }
