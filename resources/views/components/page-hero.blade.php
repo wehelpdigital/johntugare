@@ -5,15 +5,15 @@
     <div class="container-x relative">
         @if (count($crumbs))
             <nav aria-label="Breadcrumb" class="hero-fade mb-5" style="--d: .05s">
-                <ol class="flex flex-wrap items-center gap-2 text-xs font-semibold text-ink-400">
-                    <li><a href="{{ route('home') }}" class="transition-colors hover:text-sun-500">Home</a></li>
+                <ol class="flex flex-wrap items-center gap-2 text-xs font-semibold text-ink-500">
+                    <li><a href="{{ route('home') }}" class="transition-colors hover:text-sun-700">Home</a></li>
                     @foreach ($crumbs as [$label, $url])
-                        <li aria-hidden="true" class="text-ink-600">/</li>
+                        <li aria-hidden="true" class="text-ink-300">/</li>
                         <li>
                             @if ($url && ! $loop->last)
-                                <a href="{{ $url }}" class="transition-colors hover:text-sun-500">{{ $label }}</a>
+                                <a href="{{ $url }}" class="transition-colors hover:text-sun-700">{{ $label }}</a>
                             @else
-                                <span class="text-ink-200" aria-current="page">{{ $label }}</span>
+                                <span class="text-ink-800" aria-current="page">{{ $label }}</span>
                             @endif
                         </li>
                     @endforeach

@@ -2,8 +2,8 @@
     <section class="relative flex min-h-[80svh] items-center overflow-hidden pt-32 pb-10">
         <div class="absolute inset-0 bg-dots bg-dots-fade opacity-60" aria-hidden="true"></div>
         <div class="container-x relative text-center">
-            <p class="text-[clamp(5rem,18vw,10rem)] font-extrabold leading-none text-ink-700" aria-hidden="true">404</p>
-            <h1 class="hero-fade mt-2 text-[clamp(1.8rem,4vw,2.8rem)] font-extrabold leading-tight" style="--d: .1s">This page took a <span class="text-sun-500">wrong turn</span></h1>
+            <p class="text-[clamp(5rem,18vw,10rem)] font-extrabold leading-none text-ink-200" aria-hidden="true">404</p>
+            <h1 class="hero-fade mt-2 text-[clamp(1.8rem,4vw,2.8rem)] font-extrabold leading-tight" style="--d: .1s">This page took a <span class="text-sun-700">wrong turn</span></h1>
             <p class="text-lead hero-fade mx-auto mt-3 max-w-xl" style="--d: .25s">The link may be old or mistyped. Let’s get you back to building custom AI innovation.</p>
             <div class="hero-fade mt-6 flex flex-wrap justify-center gap-4" style="--d: .4s">
                 <a href="{{ route('home') }}" class="btn btn-primary btn-lg">Back home <x-icon name="arrow-right" /></a>

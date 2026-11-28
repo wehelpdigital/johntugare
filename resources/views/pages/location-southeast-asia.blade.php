@@ -29,7 +29,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" :schema="$schema">
     <x-page-hero eyebrow="Southeast Asia" :crumbs="[['AI Developer Southeast Asia', null]]" lead="One time zone, one fast-growing region, millions of businesses ready for AI. I build custom AI for companies across ASEAN — from the Philippines.">
-        Custom AI developer for <span class="text-sun-500">Southeast Asia</span>
+        Custom AI developer for <span class="text-sun-700">Southeast Asia</span>
         <x-slot:actions>
             <a href="{{ route('contact') }}" class="btn btn-primary btn-lg">Start a project <x-icon name="arrow-up-right" /></a>
             <a href="{{ route('work.index') }}" class="btn btn-ghost btn-lg">See my work</a>
@@ -60,7 +60,7 @@
         </div>
     </section>
 
-    <section class="relative border-y border-white/[0.06] bg-ink-950/60 py-12" aria-labelledby="sea-markets-title">
+    <section class="relative border-y border-ink-950/[0.06] bg-mist py-12" aria-labelledby="sea-markets-title">
         <div class="container-x">
             <x-section-heading id="sea-markets-title" eyebrow="Markets" lead="Custom AI development for businesses across ASEAN.">
                 Serving the <span class="hl-bar">region</span>
@@ -72,7 +72,7 @@
                             <span class="icon-badge size-11"><x-icon name="map-pin" class="size-5" /></span>
                             <h3 class="h-card">{{ $country }}</h3>
                         </div>
-                        <p class="mt-4 leading-relaxed text-ink-300">{{ $text }}</p>
+                        <p class="mt-4 leading-relaxed text-ink-600">{{ $text }}</p>
                     </article>
                 @endforeach
             </div>
@@ -90,7 +90,7 @@
         </div>
     </section>
 
-    <section class="relative border-t border-white/[0.06] py-12" aria-labelledby="sea-faq-title">
+    <section class="relative border-t border-ink-950/[0.06] py-12" aria-labelledby="sea-faq-title">
         <div class="container-x grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
             <x-section-heading id="sea-faq-title" eyebrow="FAQ">AI development across <span class="hl-bar">Southeast Asia</span></x-section-heading>
             <x-faq-list :faqs="$faqs" />

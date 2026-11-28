@@ -54,8 +54,8 @@
                 <x-picture name="john-tugare-ai-developer-philippines" :widths="[480, 760]" sizes="(min-width: 1024px) 28rem, 92vw" alt="John Tugare, AI developer and AI solutions architect from Pangasinan, Philippines" width="760" height="760" :eager="true" img-class="aspect-square w-full object-cover" />
                 <figcaption class="hero-caption">
                     <span>
-                        <span class="block text-sm font-bold text-white">John Tugare</span>
-                        <span class="block text-xs text-ink-400">AI Solutions Architect · Pangasinan, Philippines</span>
+                        <span class="block text-sm font-bold text-ink-950">John Tugare</span>
+                        <span class="block text-xs text-ink-500">AI Solutions Architect · Pangasinan, Philippines</span>
                     </span>
                     <a href="{{ config('profile.social.linkedin') }}" class="btn btn-ghost btn-sm" target="_blank" rel="noopener me" aria-label="John Tugare on LinkedIn"><x-icon name="linkedin" /></a>
                 </figcaption>
@@ -74,15 +74,15 @@
                 <figure class="viz viz-ai p-4 sm:p-6" data-reveal>
                     <x-viz.ai-lanes class="hidden sm:block" data-smil />
                     <x-viz.ai-lanes :compact="true" class="sm:hidden" data-smil />
-                    <figcaption class="mt-2 text-center text-xs text-ink-400">The same inquiry, handled two ways.</figcaption>
+                    <figcaption class="mt-2 text-center text-xs text-ink-500">The same inquiry, handled two ways.</figcaption>
                 </figure>
                 <ul class="grid gap-3">
                     @foreach ($benefits as [$icon, $title, $text])
                         <li class="group card card-hover flex gap-3 p-4" data-reveal style="--d: {{ $loop->index * 80 }}ms" data-spotlight>
                             <span class="icon-badge size-10"><x-icon :name="$icon" class="size-[1.1rem]" /></span>
                             <span>
-                                <span class="block font-extrabold text-white">{{ $title }}</span>
-                                <span class="mt-0.5 block text-sm leading-relaxed text-ink-300">{{ $text }}</span>
+                                <span class="block font-extrabold text-ink-950">{{ $title }}</span>
+                                <span class="mt-0.5 block text-sm leading-relaxed text-ink-600">{{ $text }}</span>
                             </span>
                         </li>
                     @endforeach
@@ -105,7 +105,7 @@
                     <a href="{{ $service->url() }}" class="group card card-hover flex flex-col p-5" data-reveal style="--d: {{ $loop->index * 70 }}ms" data-spotlight>
                         <span class="icon-badge"><x-icon :name="$service->icon" class="size-5" /></span>
                         <h3 class="h-card mt-4">{{ $service->title }}</h3>
-                        <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-300">{{ $service->summary }}</p>
+                        <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-600">{{ $service->summary }}</p>
                         <span class="link-arrow mt-4">Explore <x-icon name="arrow-right" /></span>
                     </a>
                 @endforeach
@@ -125,8 +125,8 @@
                     <li class="group card relative flex gap-4 p-5 lg:flex-col lg:items-center lg:text-center" data-reveal style="--d: {{ $loop->index * 90 }}ms">
                         <span class="step-dot relative z-10 shrink-0">{{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
                         <span>
-                            <span class="flex items-center gap-2 lg:justify-center"><x-icon :name="$icon" class="size-4 text-sun-500" /><span class="font-bold text-white">{{ $name }}</span></span>
-                            <span class="mt-1.5 block text-sm leading-relaxed text-ink-300">{{ $text }}</span>
+                            <span class="flex items-center gap-2 lg:justify-center"><x-icon :name="$icon" class="size-4 text-sun-700" /><span class="font-bold text-ink-950">{{ $name }}</span></span>
+                            <span class="mt-1.5 block text-sm leading-relaxed text-ink-600">{{ $text }}</span>
                         </span>
                     </li>
                 @endforeach
@@ -157,7 +157,7 @@
             <div class="card p-6 sm:p-8 lg:col-span-7" data-reveal data-spotlight>
                 <p class="eyebrow">Who is John Tugare?</p>
                 <h2 id="who-title" class="h-section mt-3">An AI developer who <span class="hl-bar">speaks business</span>.</h2>
-                <p class="mt-4 text-[0.95rem] leading-relaxed text-ink-300"><strong class="font-extrabold text-white">John Tugare</strong> is a Filipino AI solutions architect, custom AI developer and AI business developer from Pangasinan, Philippines. He has been building for the web since 2013 and is a certified digital marketer whose campaigns drove more than $6M in client results — so the AI he builds is tied to revenue, not demos. He also runs Dragon Scale Games and built Anee.io for Filipino farmers.</p>
+                <p class="mt-4 text-[0.95rem] leading-relaxed text-ink-600"><strong class="font-extrabold text-ink-950">John Tugare</strong> is a Filipino AI solutions architect, custom AI developer and AI business developer from Pangasinan, Philippines. He has been building for the web since 2013 and is a certified digital marketer whose campaigns drove more than $6M in client results — so the AI he builds is tied to revenue, not demos. He also runs Dragon Scale Games and built Anee.io for Filipino farmers.</p>
                 <div class="mt-5 flex flex-wrap gap-3">
                     <a href="{{ route('about') }}" class="btn btn-ghost btn-sm">More about John <x-icon name="arrow-right" /></a>
                     <a href="{{ config('profile.social.linkedin') }}" class="btn btn-ghost btn-sm" target="_blank" rel="noopener me"><x-icon name="linkedin" /> LinkedIn</a>
@@ -179,10 +179,10 @@
                 </x-section-heading>
                 @if ($posts->isNotEmpty())
                     <div class="mt-6 max-sm:hidden" data-reveal style="--d: 160ms">
-                        <p class="text-xs font-bold uppercase tracking-[0.14em] text-ink-400">AI insights</p>
+                        <p class="text-xs font-bold uppercase tracking-[0.14em] text-ink-500">AI insights</p>
                         <ul class="mt-3 space-y-2">
                             @foreach ($posts as $post)
-                                <li><a href="{{ $post->url() }}" class="group flex gap-2 text-sm font-semibold text-ink-200 transition-colors hover:text-sun-500"><x-icon name="arrow-right" class="mt-0.5 size-4 shrink-0 text-sun-500 transition-transform group-hover:translate-x-1" /> {{ $post->title }}</a></li>
+                                <li><a href="{{ $post->url() }}" class="group flex gap-2 text-sm font-semibold text-ink-800 transition-colors hover:text-sun-700"><x-icon name="arrow-right" class="mt-0.5 size-4 shrink-0 text-sun-700 transition-transform group-hover:translate-x-1" /> {{ $post->title }}</a></li>
                             @endforeach
                         </ul>
                     </div>

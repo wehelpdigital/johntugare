@@ -27,30 +27,30 @@
     <section class="relative pb-12" aria-label="{{ $service->title }} details">
         <div class="container-x grid gap-8 lg:grid-cols-[1.25fr_0.75fr] lg:gap-10">
             <article>
-                <p class="text-lg font-extrabold leading-snug text-white sm:text-2xl" data-reveal>{{ $service->tagline }}</p>
+                <p class="text-lg font-extrabold leading-snug text-ink-950 sm:text-2xl" data-reveal>{{ $service->tagline }}</p>
                 <div class="prose-jt mt-5" data-reveal style="--d: 100ms">{!! $service->bodyHtml() !!}</div>
             </article>
 
             <aside class="space-y-4 lg:sticky lg:top-24 lg:self-start">
                 <div class="card p-5" data-reveal="right" data-spotlight>
-                    <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-500">What you get</h2>
+                    <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-700">What you get</h2>
                     <ul class="mt-3 space-y-3.5">
                         @foreach ($service->deliverables ?? [] as $item)
-                            <li class="flex gap-3 text-[0.95rem] font-semibold text-ink-100"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-400" stroke="2.6" /> {{ $item }}</li>
+                            <li class="flex gap-3 text-[0.95rem] font-semibold text-ink-900"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-700" stroke="2.6" /> {{ $item }}</li>
                         @endforeach
                     </ul>
                 </div>
                 <div class="card p-5" data-reveal="right" style="--d: 100ms" data-spotlight>
-                    <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-500">Outcomes</h2>
+                    <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-700">Outcomes</h2>
                     <ul class="mt-3 space-y-3.5">
                         @foreach ($service->outcomes ?? [] as $item)
-                            <li class="flex gap-3 text-[0.95rem] text-ink-200"><x-icon name="trending" class="mt-0.5 size-4 shrink-0 text-sun-500" /> {{ $item }}</li>
+                            <li class="flex gap-3 text-[0.95rem] text-ink-800"><x-icon name="trending" class="mt-0.5 size-4 shrink-0 text-sun-700" /> {{ $item }}</li>
                         @endforeach
                     </ul>
                 </div>
                 @if (! empty($service->use_cases))
                     <div class="card p-5" data-reveal="right" style="--d: 200ms">
-                        <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-500">Popular use cases</h2>
+                        <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-700">Popular use cases</h2>
                         <div class="mt-3 flex flex-wrap gap-2">
                             @foreach ($service->use_cases as $case)
                                 <span class="chip">{{ $case }}</span>
@@ -68,7 +68,7 @@
     </section>
 
     @if (! empty($service->faqs))
-        <section class="relative border-t border-white/[0.06] py-12" aria-labelledby="service-faq-title">
+        <section class="relative border-t border-ink-950/[0.06] py-12" aria-labelledby="service-faq-title">
             <div class="container-x grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
                 <x-section-heading id="service-faq-title" eyebrow="FAQ">{{ $service->short_title }} questions</x-section-heading>
                 <x-faq-list :faqs="$service->faqs" />

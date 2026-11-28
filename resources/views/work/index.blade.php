@@ -13,7 +13,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" :schema="$schema">
     <x-page-hero eyebrow="Selected work" :crumbs="[['Work', null]]" lead="Products and systems I’ve designed, built and shipped — from rice fields in Pangasinan to platforms serving customers worldwide.">
-        Proof over <span class="text-sun-500">promises</span>
+        Proof over <span class="text-sun-700">promises</span>
     </x-page-hero>
 
     <section class="relative pb-12" aria-label="Case studies">

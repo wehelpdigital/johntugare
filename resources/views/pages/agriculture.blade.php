@@ -69,8 +69,8 @@
                     <x-picture name="anee-io-farmers-planting-rice" :widths="[800, 1200]" sizes="(min-width: 1024px) 28rem, 92vw" alt="Filipino farmers planting rice" width="1200" height="896" :eager="true" img-class="aspect-[4/3] w-full object-cover" />
                     <figcaption class="hero-caption">
                         <span>
-                            <span class="block text-sm font-bold text-white">Built for Filipino farmers</span>
-                            <span class="block text-xs text-ink-400">Palay, mais and gulay · free on the Libre plan</span>
+                            <span class="block text-sm font-bold text-ink-950">Built for Filipino farmers</span>
+                            <span class="block text-xs text-ink-500">Palay, mais and gulay · free on the Libre plan</span>
                         </span>
                         <span class="icon-badge size-9"><x-icon name="sprout" class="size-4" /></span>
                     </figcaption>
@@ -91,7 +91,7 @@
                             <p class="viz-lane-label text-accent">One rice season with Anee</p>
                             <div class="flex gap-1.5" aria-hidden="true">
                                 @foreach (['sun', 'sun', 'rain', 'rain', 'sun', 'wind', 'sun'] as $w)
-                                    <span class="grid size-7 place-items-center rounded-md bg-white/[0.05] {{ $w === 'rain' ? 'text-sky-300' : ($w === 'wind' ? 'text-ink-300' : 'text-sun-500') }}"><x-icon :name="$w" class="size-4" /></span>
+                                    <span class="grid size-7 place-items-center rounded-md bg-ink-950/[0.05] {{ $w === 'rain' ? 'text-sky-600' : ($w === 'wind' ? 'text-ink-600' : 'text-sun-700') }}"><x-icon :name="$w" class="size-4" /></span>
                                 @endforeach
                             </div>
                         </div>
@@ -111,10 +111,10 @@
                             @endforeach
                         </svg>
 
-                        <div class="relative mt-3 h-1.5 rounded-full bg-white/10" aria-hidden="true">
+                        <div class="relative mt-3 h-1.5 rounded-full bg-ink-950/10" aria-hidden="true">
                             <span class="season-fill absolute inset-0 rounded-full bg-leaf-400"></span>
                         </div>
-                        <ol class="mt-2 grid grid-cols-5 text-center text-[0.62rem] font-semibold text-ink-300 sm:text-xs">
+                        <ol class="mt-2 grid grid-cols-5 text-center text-[0.62rem] font-semibold text-ink-600 sm:text-xs">
                             @foreach ($stages as $stage)
                                 <li>{{ $stage }}</li>
                             @endforeach
@@ -125,7 +125,7 @@
                                 <p class="anee-alert" style="--d: {{ $delay }}"><img src="{{ asset('images/anee-io-anee-avatar-80.webp') }}" alt="" width="80" height="80" loading="lazy"> {{ $text }}</p>
                             @endforeach
                         </div>
-                        <figcaption class="mt-3 text-center text-xs text-ink-400">Anee watches the field and the weather, then says what to do — and when.</figcaption>
+                        <figcaption class="mt-3 text-center text-xs text-ink-500">Anee watches the field and the weather, then says what to do — and when.</figcaption>
                     </figure>
 
                     <ul class="grid gap-3">
@@ -133,8 +133,8 @@
                             <li class="group card flex gap-3 p-4" data-reveal style="--d: {{ $loop->index * 70 }}ms">
                                 <span class="icon-badge"><x-icon :name="$icon" class="size-5" /></span>
                                 <span>
-                                    <span class="block font-bold text-white">{{ $title }}</span>
-                                    <span class="block text-sm text-ink-400">{{ $problem }}</span>
+                                    <span class="block font-bold text-ink-950">{{ $title }}</span>
+                                    <span class="block text-sm text-ink-500">{{ $problem }}</span>
                                     <span class="text-accent mt-1 flex gap-1.5 text-sm font-semibold"><x-icon name="check" class="mt-0.5 size-4 shrink-0" stroke="2.6" /> {{ $help }}</span>
                                 </span>
                             </li>
@@ -158,7 +158,7 @@
                 <div data-reveal style="--d: 80ms">
                     <p class="eyebrow">Field trials</p>
                     <h2 id="field-title" class="h-section mt-3">Out in the rice fields of <span class="hl-bar">Pangasinan</span></h2>
-                    <div class="mt-4 space-y-3 text-[0.98rem] leading-relaxed text-ink-300">
+                    <div class="mt-4 space-y-3 text-[0.98rem] leading-relaxed text-ink-600">
                         <p>Pangasinan is one of the Philippines’ major rice-growing provinces, and farming is close to home for me. I run field trials that compare technology-supported cropping protocols with traditional practice — the kind where a structured protocol produces denser stands and plants that stay upright when neighbouring fields lodge after strong winds.</p>
                         <p>Those seasons showed me how farms really run: schedules in notebooks, workers coordinated by text, costs guessed instead of tracked. Anee.io is my answer.</p>
                     </div>
@@ -175,7 +175,7 @@
                 <x-brand.anee-card class="mt-7" data-reveal />
                 <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                     @foreach ($anee['features'] as $feature)
-                        <li class="card flex gap-3 p-4 text-sm font-semibold text-white" data-reveal style="--d: {{ $loop->index * 50 }}ms"><x-icon name="check" class="text-accent mt-0.5 size-4 shrink-0" stroke="2.6" /> {{ $feature }}</li>
+                        <li class="card flex gap-3 p-4 text-sm font-semibold text-ink-950" data-reveal style="--d: {{ $loop->index * 50 }}ms"><x-icon name="check" class="text-accent mt-0.5 size-4 shrink-0" stroke="2.6" /> {{ $feature }}</li>
                     @endforeach
                 </ul>
                 @if ($project)
@@ -196,7 +196,7 @@
                             <span class="icon-badge"><x-icon :name="$icon" class="size-5" /></span>
                             <div>
                                 <h3 class="h-card sm:mt-4">{{ $title }}</h3>
-                                <p class="mt-1.5 text-sm leading-relaxed text-ink-300">{{ $text }}</p>
+                                <p class="mt-1.5 text-sm leading-relaxed text-ink-600">{{ $text }}</p>
                             </div>
                         </article>
                     @endforeach
@@ -205,14 +205,14 @@
                     @if ($service)
                         <a href="{{ $service->url() }}" class="group card card-hover flex items-center gap-4 p-4" data-reveal>
                             <span class="icon-badge"><x-icon name="leaf" class="size-5" /></span>
-                            <span class="flex-1"><span class="block text-xs font-bold uppercase tracking-[0.14em] text-ink-400">Service</span><span class="block font-bold text-white">{{ $service->title }}</span></span>
+                            <span class="flex-1"><span class="block text-xs font-bold uppercase tracking-[0.14em] text-ink-500">Service</span><span class="block font-bold text-ink-950">{{ $service->title }}</span></span>
                             <x-icon name="arrow-right" class="text-accent size-5" />
                         </a>
                     @endif
                     @if ($post)
                         <a href="{{ $post->url() }}" class="group card card-hover flex items-center gap-4 p-4" data-reveal style="--d: 70ms">
                             <span class="icon-badge"><x-icon name="book" class="size-5" /></span>
-                            <span class="flex-1"><span class="block text-xs font-bold uppercase tracking-[0.14em] text-ink-400">Insight</span><span class="block font-bold text-white">{{ $post->title }}</span></span>
+                            <span class="flex-1"><span class="block text-xs font-bold uppercase tracking-[0.14em] text-ink-500">Insight</span><span class="block font-bold text-ink-950">{{ $post->title }}</span></span>
                             <x-icon name="arrow-right" class="text-accent size-5" />
                         </a>
                     @endif

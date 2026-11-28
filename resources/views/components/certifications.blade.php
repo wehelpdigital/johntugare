@@ -5,10 +5,10 @@
         <li class="cert-card" data-reveal style="--d: {{ $loop->index * 70 }}ms">
             <span class="cert-seal"><x-icon :name="$cert['icon']" stroke="2.2" /></span>
             <span class="min-w-0">
-                <span class="block text-[0.65rem] font-extrabold uppercase tracking-[0.18em] text-ember-300">{{ $cert['issuer'] }}</span>
-                <span class="mt-1 block text-sm font-extrabold leading-snug text-white">{{ $cert['name'] }}</span>
+                <span class="block text-[0.65rem] font-extrabold uppercase tracking-[0.18em] text-ember-700">{{ $cert['issuer'] }}</span>
+                <span class="mt-1 block text-sm font-extrabold leading-snug text-ink-950">{{ $cert['name'] }}</span>
                 @unless ($compact)
-                    <span class="mt-1 block text-xs leading-relaxed text-ink-400">{{ $cert['description'] }}</span>
+                    <span class="mt-1 block text-xs leading-relaxed text-ink-500">{{ $cert['description'] }}</span>
                 @endunless
             </span>
         </li>

@@ -4,8 +4,8 @@
     "description": "Custom AI development, digital marketing (SEO, GEO & AIO), game development and agricultural technology from Pangasinan, Philippines.",
     "start_url": "/",
     "display": "standalone",
-    "background_color": "#141629",
-    "theme_color": "#141629",
+    "background_color": "#ffffff",
+    "theme_color": "#ffffff",
     "icons": [
         { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
         { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },

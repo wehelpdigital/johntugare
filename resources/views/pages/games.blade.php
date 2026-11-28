@@ -70,8 +70,8 @@
                     <x-picture name="salpakan-tactics-filipino-3d-board-game" :widths="[640, 1200]" sizes="(min-width: 1024px) 28rem, 92vw" alt="Salpakan Tactics! — the Filipino classic, now in 3D" width="1200" height="630" :eager="true" img-class="aspect-[4/3] w-full object-cover" />
                     <figcaption class="hero-caption">
                         <span>
-                            <span class="block text-sm font-bold text-white">Salpakan Tactics!</span>
-                            <span class="block text-xs text-ink-400">Free 3D Filipino board game · in your browser</span>
+                            <span class="block text-sm font-bold text-ink-950">Salpakan Tactics!</span>
+                            <span class="block text-xs text-ink-500">Free 3D Filipino board game · in your browser</span>
                         </span>
                         <span class="badge-accent shrink-0"><span class="dot-live"></span> Out now</span>
                     </figcaption>
@@ -98,7 +98,7 @@
                                 </span>
                             @endfor
                         </div>
-                        <figcaption class="mt-3 text-center text-xs text-ink-400">Hidden ranks. Bold bluffs. One flag to capture.</figcaption>
+                        <figcaption class="mt-3 text-center text-xs text-ink-500">Hidden ranks. Bold bluffs. One flag to capture.</figcaption>
                     </figure>
                     <div class="grid gap-3 sm:grid-cols-2">
                         @foreach ($reasons as [$icon, $title, $text])
@@ -106,7 +106,7 @@
                                 <span class="icon-badge"><x-icon :name="$icon" class="size-5" /></span>
                                 <div>
                                     <h3 class="h-card sm:mt-4">{{ $title }}</h3>
-                                    <p class="mt-1.5 text-sm leading-relaxed text-ink-300">{{ $text }}</p>
+                                    <p class="mt-1.5 text-sm leading-relaxed text-ink-600">{{ $text }}</p>
                                 </div>
                             </article>
                         @endforeach
@@ -127,7 +127,7 @@
                     ] as [$image, $alt, $caption])
                         <figure @class(['card overflow-hidden', 'max-sm:hidden' => ! $loop->first]) data-reveal style="--d: {{ $loop->index * 70 }}ms">
                             <x-picture :name="$image" :widths="[640, 960]" sizes="(min-width: 768px) 33vw, 100vw" :alt="$alt" width="960" height="540" img-class="aspect-video w-full object-cover" />
-                            <figcaption class="px-4 py-3 text-sm font-semibold text-ink-300">{{ $caption }}</figcaption>
+                            <figcaption class="px-4 py-3 text-sm font-semibold text-ink-600">{{ $caption }}</figcaption>
                         </figure>
                     @endforeach
                 </div>
@@ -146,14 +146,14 @@
                             <span class="icon-badge"><x-icon :name="$icon" class="size-5" /></span>
                             <div>
                                 <h3 class="h-card sm:mt-4">{{ $title }}</h3>
-                                <p class="mt-1.5 text-sm leading-relaxed text-ink-300">{{ $text }}</p>
+                                <p class="mt-1.5 text-sm leading-relaxed text-ink-600">{{ $text }}</p>
                             </div>
                         </article>
                     @endforeach
                 </div>
                 <div class="card mt-4 flex items-center gap-4 p-5" data-reveal>
                     <span class="icon-badge"><x-icon name="spark" class="size-5" /></span>
-                    <p><span class="block font-bold text-white">Our next game is in the forge</span><span class="text-sm text-ink-300">Something new is being made at Dragon Scale Games.</span></p>
+                    <p><span class="block font-bold text-ink-950">Our next game is in the forge</span><span class="text-sm text-ink-600">Something new is being made at Dragon Scale Games.</span></p>
                 </div>
             </div>
         </section>

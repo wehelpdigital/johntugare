@@ -38,7 +38,7 @@
         <desc id="sea-map-desc">Map connecting Pangasinan, Philippines to Manila, Cebu, Davao, Singapore, Kuala Lumpur, Jakarta, Bangkok, Ho Chi Minh City, Hanoi, Bandar Seri Begawan, Phnom Penh, Yangon, Vientiane and Dili.</desc>
         <defs>
             <pattern id="sea-dots" width="14" height="14" patternUnits="userSpaceOnUse">
-                <circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity=".09" />
+                <circle cx="2" cy="2" r="1.1" fill="#141629" fill-opacity=".08" />
             </pattern>
             <radialGradient id="sea-fade" cx="62%" cy="40%" r="70%">
                 <stop offset="0" stop-color="#fff" />
@@ -46,8 +46,8 @@
             </radialGradient>
             <mask id="sea-mask"><rect width="620" height="580" fill="url(#sea-fade)" /></mask>
             <linearGradient id="arc-grad" x1="0" x2="1">
-                <stop offset="0" stop-color="#f1c40f" />
-                <stop offset="1" stop-color="#86b556" stop-opacity=".75" />
+                <stop offset="0" stop-color="#d4a90a" />
+                <stop offset="1" stop-color="#4a7c2a" stop-opacity=".85" />
             </linearGradient>
         </defs>
 
@@ -63,15 +63,15 @@
             <g class="map-node">
                 <circle class="ring" cx="{{ $node['x'] }}" cy="{{ $node['y'] }}" r="5" fill="none" stroke="#86b556" stroke-opacity=".6" style="--d: {{ $loop->index * 0.19 }}s" />
                 <circle cx="{{ $node['x'] }}" cy="{{ $node['y'] }}" r="3.4" fill="#86b556" />
-                <text x="{{ $node['side'] === 'left' ? $node['x'] - 9 : $node['x'] + 9 }}" y="{{ $node['y'] + 4 }}" text-anchor="{{ $node['side'] === 'left' ? 'end' : 'start' }}" fill="#b3b7cf" font-size="11.5" font-weight="700" font-family="inherit">{{ $node['name'] }}</text>
+                <text x="{{ $node['side'] === 'left' ? $node['x'] - 9 : $node['x'] + 9 }}" y="{{ $node['y'] + 4 }}" text-anchor="{{ $node['side'] === 'left' ? 'end' : 'start' }}" fill="#3a3f60" font-size="11.5" font-weight="700" font-family="inherit">{{ $node['name'] }}</text>
             </g>
         @endforeach
 
         {{-- A data packet travelling the Singapore route --}}
-        <circle r="3.2" fill="#fff">
+        <circle r="3.2" fill="#141629">
             <animateMotion dur="3.4s" repeatCount="indefinite" path="{{ $nodes[3]['arc'] }}" />
         </circle>
-        <circle r="3.2" fill="#fff">
+        <circle r="3.2" fill="#141629">
             <animateMotion dur="4.2s" begin="1.2s" repeatCount="indefinite" path="{{ $nodes[6]['arc'] }}" />
         </circle>
 

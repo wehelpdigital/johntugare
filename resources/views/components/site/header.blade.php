@@ -15,7 +15,7 @@
             <x-logo-mark class="size-9" />
             <span class="leading-none">
                 <span class="logo-word block">John Tugare</span>
-                <span class="mt-1 hidden text-[0.6rem] font-semibold uppercase tracking-[0.18em] text-ink-400 xl:block">AI · Marketing · Games · AgTech</span>
+                <span class="mt-1 hidden text-[0.6rem] font-semibold uppercase tracking-[0.18em] text-ink-500 xl:block">AI · Marketing · Games · AgTech</span>
             </span>
         </a>
 
@@ -26,7 +26,7 @@
                         <a href="{{ $url }}" class="nav-link" title="{{ $title }}" @if (request()->routeIs($pattern)) aria-current="page" @endif>{{ $label }}</a>
                     </li>
                     @if ($loop->iteration === 4)
-                        <li class="mx-1.5 h-4 w-px bg-white/10" aria-hidden="true"></li>
+                        <li class="mx-1.5 h-4 w-px bg-ink-950/10" aria-hidden="true"></li>
                     @endif
                 @endforeach
             </ul>
@@ -45,7 +45,7 @@
         <nav aria-label="Mobile">
             @foreach (array_merge($links, [['FAQ', route('faq'), 'faq', 'FAQ'], ['Contact', route('contact'), 'contact', 'Contact']]) as [$label, $url, $pattern, $title])
                 <a href="{{ $url }}" class="mobile-link" style="--i: {{ $loop->index }}" @if (request()->routeIs($pattern)) aria-current="page" @endif>
-                    {{ $title }} <x-icon name="arrow-right" class="size-5 text-sun-500" />
+                    {{ $title }} <x-icon name="arrow-right" class="size-5 text-sun-700" />
                 </a>
             @endforeach
         </nav>

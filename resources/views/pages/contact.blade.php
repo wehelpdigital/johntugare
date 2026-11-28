@@ -15,7 +15,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" :schema="$schema">
     <x-page-hero eyebrow="Contact" :crumbs="[['Contact', null]]" lead="Tell me what you want AI to do for your business. I’ll reply personally with honest next steps — including when custom AI isn’t the right move.">
-        Let’s talk about <span class="text-sun-500">your project</span>
+        Let’s talk about <span class="text-sun-700">your project</span>
     </x-page-hero>
 
     <section class="relative pb-12" aria-label="Contact form">
@@ -24,7 +24,7 @@
                 @csrf
 
                 @if (session('contact_success'))
-                    <div class="rounded-xl border border-sun-500/30 bg-sun-500/10 p-4 text-sm font-semibold text-sun-300" role="status">{{ session('contact_success') }}</div>
+                    <div class="rounded-xl border border-sun-500/30 bg-sun-500/10 p-4 text-sm font-semibold text-sun-700" role="status">{{ session('contact_success') }}</div>
                 @endif
                 @if (session('contact_error'))
                     <div class="rounded-xl border border-red-400/30 bg-red-400/10 p-4 text-sm font-semibold text-red-200" role="alert">{{ session('contact_error') }}</div>
@@ -93,7 +93,7 @@
                 </div>
 
                 <div class="flex flex-col gap-4 pt-2 sm:flex-row sm:items-center sm:justify-between">
-                    <p class="text-xs leading-relaxed text-ink-500">Your details are only used to reply to your inquiry.</p>
+                    <p class="text-xs leading-relaxed text-ink-400">Your details are only used to reply to your inquiry.</p>
                     <button type="submit" class="btn btn-primary btn-lg">Send message <x-icon name="send" /></button>
                 </div>
             </form>
@@ -102,19 +102,19 @@
                 <div class="card p-5" data-reveal="right" data-spotlight>
                     <span class="icon-badge"><x-icon name="linkedin" class="size-6" /></span>
                     <h2 class="mt-3 text-lg font-extrabold">Prefer LinkedIn?</h2>
-                    <p class="mt-2 leading-relaxed text-ink-300">Send me a direct message — it’s where most of my conversations start.</p>
+                    <p class="mt-2 leading-relaxed text-ink-600">Send me a direct message — it’s where most of my conversations start.</p>
                     <a href="{{ config('profile.social.linkedin') }}" class="link-arrow mt-3" target="_blank" rel="noopener me">linkedin.com/in/johntugare <x-icon name="external" /></a>
                 </div>
                 <div class="card p-5" data-reveal="right" style="--d: 100ms">
                     <span class="icon-badge"><x-icon name="clock" class="size-6" /></span>
                     <h2 class="mt-3 text-lg font-extrabold">Working hours</h2>
-                    <p class="mt-2 leading-relaxed text-ink-300">Based in Pangasinan, Philippines (GMT+8). It’s currently <strong class="text-white" data-clock>GMT+8</strong> here — aligned with Singapore, Kuala Lumpur and Hong Kong.</p>
+                    <p class="mt-2 leading-relaxed text-ink-600">Based in Pangasinan, Philippines (GMT+8). It’s currently <strong class="text-ink-950" data-clock>GMT+8</strong> here — aligned with Singapore, Kuala Lumpur and Hong Kong.</p>
                 </div>
                 <div class="card p-5" data-reveal="right" style="--d: 200ms">
-                    <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-500">What happens next</h2>
+                    <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-700">What happens next</h2>
                     <ol class="mt-3 space-y-4">
                         @foreach (['I read your message and reply personally.', 'We book a short discovery call about your goals.', 'You get a clear recommendation and a scoped first step.'] as $step)
-                            <li class="flex gap-4 text-ink-200"><span class="grid size-7 shrink-0 place-items-center rounded-full bg-sun-500 text-xs font-black text-ink-950">{{ $loop->iteration }}</span> {{ $step }}</li>
+                            <li class="flex gap-4 text-ink-800"><span class="grid size-7 shrink-0 place-items-center rounded-full bg-sun-500 text-xs font-black text-ink-950">{{ $loop->iteration }}</span> {{ $step }}</li>
                         @endforeach
                     </ol>
                 </div>
@@ -123,7 +123,7 @@
     </section>
 
     @if ($faqs->isNotEmpty())
-        <section class="relative border-t border-white/[0.06] py-12" aria-labelledby="contact-faq-title">
+        <section class="relative border-t border-ink-950/[0.06] py-12" aria-labelledby="contact-faq-title">
             <div class="container-x grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
                 <x-section-heading id="contact-faq-title" eyebrow="Before you write">Working together</x-section-heading>
                 <x-faq-list :faqs="$faqs" />

@@ -18,15 +18,15 @@
 
     <section class="relative pb-10" aria-label="Project overview">
         <div class="container-x">
-            <div class="group overflow-hidden rounded-3xl border border-white/10" data-reveal="scale">
+            <div class="group overflow-hidden rounded-3xl border border-ink-950/10" data-reveal="scale">
                 <x-project-visual :project="$project" class="aspect-[16/9] sm:aspect-[21/9]" :eager="true" />
             </div>
 
-            <dl class="mt-5 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/[0.07] bg-white/[0.07] lg:grid-cols-4" data-reveal>
+            <dl class="mt-5 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-ink-950/[0.07] bg-ink-950/[0.07] lg:grid-cols-4" data-reveal>
                 @foreach ([['Client', $project->client_type], ['Category', $project->category], ['Year', $project->year], ['Role', 'Strategy & build']] as [$term, $value])
-                    <div class="bg-ink-900 p-5 sm:p-6">
-                        <dt class="text-xs font-extrabold uppercase tracking-[0.18em] text-ink-400">{{ $term }}</dt>
-                        <dd class="mt-2 font-bold text-white">{{ $value }}</dd>
+                    <div class="bg-white p-5 sm:p-6">
+                        <dt class="text-xs font-extrabold uppercase tracking-[0.18em] text-ink-500">{{ $term }}</dt>
+                        <dd class="mt-2 font-bold text-ink-950">{{ $value }}</dd>
                     </div>
                 @endforeach
             </dl>
@@ -38,18 +38,18 @@
             <div class="space-y-8">
                 <div data-reveal>
                     <p class="eyebrow">The challenge</p>
-                    <p class="mt-3 text-lg leading-relaxed text-ink-200">{{ $project->challenge }}</p>
+                    <p class="mt-3 text-lg leading-relaxed text-ink-800">{{ $project->challenge }}</p>
                 </div>
                 <div data-reveal>
                     <p class="eyebrow">The solution</p>
-                    <p class="mt-3 text-lg leading-relaxed text-ink-200">{{ $project->solution }}</p>
+                    <p class="mt-3 text-lg leading-relaxed text-ink-800">{{ $project->solution }}</p>
                 </div>
                 @if (! empty($project->features))
                     <div data-reveal>
                         <p class="eyebrow">Key features</p>
                         <ul class="mt-4 grid gap-4 sm:grid-cols-2">
                             @foreach ($project->features as $feature)
-                                <li class="flex gap-3 rounded-xl border border-white/[0.08] bg-white/[0.03] p-4 font-semibold text-ink-100"><x-icon name="spark" class="mt-0.5 size-4 shrink-0 text-sun-500" /> {{ $feature }}</li>
+                                <li class="flex gap-3 rounded-xl border border-ink-950/[0.08] bg-ink-950/[0.03] p-4 font-semibold text-ink-900"><x-icon name="spark" class="mt-0.5 size-4 shrink-0 text-sun-700" /> {{ $feature }}</li>
                             @endforeach
                         </ul>
                     </div>
@@ -71,7 +71,7 @@
                     </a>
                 @endif
                 <div class="card p-5" data-reveal="right" style="--d: 100ms">
-                    <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-500">Stack</h2>
+                    <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-700">Stack</h2>
                     <div class="mt-3 flex flex-wrap gap-2">
                         @foreach ($project->stack ?? [] as $tech)
                             <span class="chip">{{ $tech }}</span>
@@ -83,12 +83,12 @@
     </section>
 
     @if ($next && $next->slug !== $project->slug)
-        <section class="border-t border-white/[0.06] py-10" aria-label="Next case study">
+        <section class="border-t border-ink-950/[0.06] py-10" aria-label="Next case study">
             <div class="container-x">
                 <a href="{{ $next->url() }}" class="group flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                     <span>
-                        <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-ink-400">Next case study</span>
-                        <span class="mt-2 block text-lg font-black text-white transition-colors group-hover:text-sun-500 sm:text-2xl">{{ $next->title }}</span>
+                        <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-ink-500">Next case study</span>
+                        <span class="mt-2 block text-lg font-black text-ink-950 transition-colors group-hover:text-sun-700 sm:text-2xl">{{ $next->title }}</span>
                     </span>
                     <span class="grid size-16 shrink-0 place-items-center rounded-full bg-sun-500 text-ink-950 transition-transform duration-500 group-hover:rotate-45"><x-icon name="arrow-up-right" class="size-7" /></span>
                 </a>

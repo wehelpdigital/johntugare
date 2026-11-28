@@ -19,7 +19,7 @@
 
             <h1 id="{{ $id }}" @class(['mt-5' => $badge])>
                 @if ($kicker)
-                    <span class="hero-fade block text-xs font-bold uppercase tracking-[0.16em] text-ink-400" style="--d: .1s">{{ $kicker }}</span>
+                    <span class="hero-fade block text-xs font-bold uppercase tracking-[0.16em] text-ink-500" style="--d: .1s">{{ $kicker }}</span>
                 @endif
                 <span class="h-display hero-fade mt-3 block" style="--d: .18s">{{ $slot }}</span>
             </h1>

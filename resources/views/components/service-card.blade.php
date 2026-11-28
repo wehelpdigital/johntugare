@@ -6,8 +6,8 @@
             <span @class(['icon-badge', 'icon-badge-leaf' => $isLeaf])><x-icon :name="$service->icon" class="size-5" /></span>
             <h3 class="h-card">{{ $service->title }}</h3>
         </div>
-        <p @class(['mt-3 text-xs font-bold', 'text-leaf-300' => $isLeaf, 'text-sun-500' => ! $isLeaf])>{{ $service->tagline }}</p>
-        <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-300">{{ $service->summary }}</p>
+        <p @class(['mt-3 text-xs font-bold', 'text-leaf-700' => $isLeaf, 'text-sun-700' => ! $isLeaf])>{{ $service->tagline }}</p>
+        <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-600">{{ $service->summary }}</p>
         <span class="link-arrow mt-4">Explore <x-icon name="arrow-right" /></span>
     </a>
 </article>

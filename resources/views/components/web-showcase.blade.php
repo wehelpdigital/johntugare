@@ -21,9 +21,9 @@
                     @endif
                 </div>
                 <figcaption class="p-5">
-                    <span @class(['block text-[0.65rem] font-extrabold uppercase tracking-[0.18em]', 'text-ember-300' => $tone === 'ember', 'text-sun-500' => $tone !== 'ember'])>{{ $site['industry'] }}</span>
+                    <span @class(['block text-[0.65rem] font-extrabold uppercase tracking-[0.18em]', 'text-ember-700' => $tone === 'ember', 'text-sun-700' => $tone !== 'ember'])>{{ $site['industry'] }}</span>
                     <span class="h-card mt-1.5 block">{{ $site['name'] }}</span>
-                    <span class="mt-2 block text-sm leading-relaxed text-ink-300">{{ $site['summary'] }}</span>
+                    <span class="mt-2 block text-sm leading-relaxed text-ink-600">{{ $site['summary'] }}</span>
                     <span class="mt-3 flex flex-wrap gap-1.5">
                         @foreach ($site['tags'] as $tag)
                             <span class="web-tag">{{ $tag }}</span>

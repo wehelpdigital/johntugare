@@ -9,7 +9,7 @@
                 <div>
                     <p class="eyebrow">Let’s work together</p>
                     <h2 id="cta-title" class="mt-3 text-[clamp(1.5rem,2.8vw,2.1rem)] font-extrabold leading-tight tracking-tight">{{ $title }}</h2>
-                    <p class="mt-3 max-w-xl leading-relaxed text-ink-300">{{ $lead }}</p>
+                    <p class="mt-3 max-w-xl leading-relaxed text-ink-600">{{ $lead }}</p>
                 </div>
                 <div class="flex flex-col gap-3 sm:flex-row lg:flex-col lg:items-end">
                     <a href="{{ route('contact') }}" class="btn btn-accent btn-lg">Start a project <x-icon name="arrow-right" /></a>

@@ -20,10 +20,10 @@
     <section class="relative pb-12" aria-label="Article">
         <div class="container-x grid gap-8 lg:grid-cols-[1fr_20rem] lg:gap-10">
             <article class="max-w-3xl">
-                <div class="flex flex-wrap items-center gap-4 border-y border-white/[0.07] py-5 text-sm font-semibold text-ink-400" data-reveal>
+                <div class="flex flex-wrap items-center gap-4 border-y border-ink-950/[0.07] py-5 text-sm font-semibold text-ink-500" data-reveal>
                     <span class="flex items-center gap-3">
                         <x-logo-mark class="size-9" />
-                        <span>By <a href="{{ route('about') }}" rel="author" class="font-extrabold text-white hover:text-sun-500">John Tugare</a></span>
+                        <span>By <a href="{{ route('about') }}" rel="author" class="font-extrabold text-ink-950 hover:text-sun-700">John Tugare</a></span>
                     </span>
                     @if ($post->published_at)
                         <span>·</span>
@@ -35,10 +35,10 @@
 
                 @if (! empty($post->key_takeaways))
                     <div class="card mt-6 p-5" data-reveal>
-                        <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-500">Key takeaways</h2>
+                        <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-700">Key takeaways</h2>
                         <ul class="mt-3 space-y-3">
                             @foreach ($post->key_takeaways as $takeaway)
-                                <li class="flex gap-3 font-semibold text-ink-100"><x-icon name="check" class="mt-1 size-4 shrink-0 text-leaf-400" stroke="2.6" /> {{ $takeaway }}</li>
+                                <li class="flex gap-3 font-semibold text-ink-900"><x-icon name="check" class="mt-1 size-4 shrink-0 text-leaf-700" stroke="2.6" /> {{ $takeaway }}</li>
                             @endforeach
                         </ul>
                     </div>
@@ -56,17 +56,17 @@
             <aside class="space-y-4 lg:sticky lg:top-24 lg:self-start">
                 <div class="card p-5" data-reveal="right">
                     <x-logo-mark class="size-11" />
-                    <p class="mt-3 font-extrabold text-white">John Tugare</p>
-                    <p class="mt-1 text-sm font-bold text-sun-500">AI Solutions Architect · Philippines</p>
-                    <p class="mt-4 text-sm leading-relaxed text-ink-300">{{ config('profile.short_bio') }}</p>
+                    <p class="mt-3 font-extrabold text-ink-950">John Tugare</p>
+                    <p class="mt-1 text-sm font-bold text-sun-700">AI Solutions Architect · Philippines</p>
+                    <p class="mt-4 text-sm leading-relaxed text-ink-600">{{ config('profile.short_bio') }}</p>
                     <a href="{{ route('contact') }}" class="btn btn-primary btn-sm mt-4">Start a project <x-icon name="arrow-right" /></a>
                 </div>
                 @if ($more->isNotEmpty())
                     <div class="card p-5" data-reveal="right" style="--d: 100ms">
-                        <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-500">Read next</h2>
+                        <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-700">Read next</h2>
                         <ul class="mt-3 space-y-3">
                             @foreach ($more as $item)
-                                <li><a href="{{ $item->url() }}" class="font-bold leading-snug text-white transition-colors hover:text-sun-500">{{ $item->title }}</a></li>
+                                <li><a href="{{ $item->url() }}" class="font-bold leading-snug text-ink-950 transition-colors hover:text-sun-700">{{ $item->title }}</a></li>
                             @endforeach
                         </ul>
                     </div>

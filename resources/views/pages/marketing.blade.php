@@ -59,8 +59,8 @@
                     <x-picture name="john-tugare-pangasinan-tech-talks" :widths="[480, 760]" sizes="(min-width: 1024px) 28rem, 92vw" alt="John Tugare, certified digital marketer and SEO, GEO and AIO specialist" width="760" height="978" :eager="true" img-class="aspect-square w-full object-cover object-[50%_45%]" />
                     <figcaption class="hero-caption">
                         <span>
-                            <span class="block text-sm font-bold text-white">John Tugare</span>
-                            <span class="block text-xs text-ink-400">Google, Meta, DigitalMarketer &amp; Keap certified</span>
+                            <span class="block text-sm font-bold text-ink-950">John Tugare</span>
+                            <span class="block text-xs text-ink-500">Google, Meta, DigitalMarketer &amp; Keap certified</span>
                         </span>
                         <span class="icon-badge size-9"><x-icon name="award" class="size-4" /></span>
                     </figcaption>
@@ -77,7 +77,7 @@
 
                 <div class="mt-8 grid gap-4 lg:grid-cols-2">
                     <figure class="viz viz-funnel p-5 sm:p-6" data-reveal>
-                        <p class="viz-lane-label text-ember-300">The growth funnel I build</p>
+                        <p class="viz-lane-label text-ember-700">The growth funnel I build</p>
                         <div class="relative mt-5 space-y-2.5">
                             @foreach ([[-30, 0], [10, .9], [32, 1.8], [-8, 2.5]] as [$x, $d])
                                 <span class="funnel-drop" style="--x: {{ $x }}px; --d: {{ $d }}s" aria-hidden="true"></span>
@@ -89,27 +89,27 @@
                                 </div>
                             @endforeach
                         </div>
-                        <figcaption class="mt-4 text-center text-xs text-ink-400">I optimise every stage — not just the ad.</figcaption>
+                        <figcaption class="mt-4 text-center text-xs text-ink-500">I optimise every stage — not just the ad.</figcaption>
                     </figure>
 
                     <figure class="viz viz-search p-5 sm:p-6" data-reveal style="--d: 100ms">
-                        <p class="viz-lane-label text-sun-500">Search has split in two</p>
+                        <p class="viz-lane-label text-sun-700">Search has split in two</p>
                         <div class="mt-5 grid gap-3 sm:grid-cols-2">
-                            <div class="rounded-xl bg-white/[0.03] p-3">
-                                <p class="text-[0.62rem] font-extrabold uppercase tracking-[0.16em] text-ink-400">Google results · SEO</p>
-                                <div class="mt-2 flex items-center gap-2 rounded-lg border border-white/10 px-2.5 py-2 text-xs text-ink-200"><x-icon name="search" class="size-3.5 text-ink-400" /> best agency near me</div>
+                            <div class="rounded-xl bg-ink-950/[0.03] p-3">
+                                <p class="text-[0.62rem] font-extrabold uppercase tracking-[0.16em] text-ink-500">Google results · SEO</p>
+                                <div class="mt-2 flex items-center gap-2 rounded-lg border border-ink-950/10 px-2.5 py-2 text-xs text-ink-800"><x-icon name="search" class="size-3.5 text-ink-500" /> best agency near me</div>
                                 <div class="relative mt-2 space-y-1.5">
-                                    <div class="serp-row serp-win"><x-icon name="trending" class="size-3.5 text-sun-500" /> your-brand.ph</div>
+                                    <div class="serp-row serp-win"><x-icon name="trending" class="size-3.5 text-sun-700" /> your-brand.ph</div>
                                     <div class="serp-row"><span>competitor-a</span><i></i></div>
                                     <div class="serp-row"><span>directory</span><i></i></div>
                                     <div class="serp-row"><span>competitor-b</span><i></i></div>
                                 </div>
                             </div>
                             <div class="ai-answer p-3">
-                                <p class="text-[0.62rem] font-extrabold uppercase tracking-[0.16em] text-sun-500">AI answer · GEO &amp; AIO</p>
-                                <p class="mt-2 ml-auto w-fit rounded-xl rounded-br-sm bg-white/10 px-2.5 py-1.5 text-xs text-white">Who should I hire?</p>
-                                <div class="mt-2 space-y-1 text-xs leading-relaxed text-ink-100">
-                                    <span class="type-line" style="--anim: type-1">I’d recommend <strong class="text-sun-500">Your Brand</strong> —</span>
+                                <p class="text-[0.62rem] font-extrabold uppercase tracking-[0.16em] text-sun-700">AI answer · GEO &amp; AIO</p>
+                                <p class="mt-2 ml-auto w-fit rounded-xl rounded-br-sm bg-ink-950/10 px-2.5 py-1.5 text-xs text-ink-950">Who should I hire?</p>
+                                <div class="mt-2 space-y-1 text-xs leading-relaxed text-ink-900">
+                                    <span class="type-line" style="--anim: type-1">I’d recommend <strong class="text-sun-700">Your Brand</strong> —</span>
                                     <span class="type-line" style="--anim: type-2">trusted reviews, clear pricing</span>
                                     <span class="type-line typing-caret" style="--anim: type-3">and cited by many sources.</span>
                                 </div>
@@ -117,9 +117,9 @@
                         </div>
                         <div class="mt-3 grid grid-cols-3 gap-2 text-center">
                             @foreach ([['SEO', 'Rank on Google'], ['GEO', 'Get cited by AI'], ['AIO', 'Be described right']] as [$term, $meaning])
-                                <div class="rounded-lg border border-white/[0.08] bg-ink-950/40 px-2 py-2">
-                                    <p class="text-sm font-black text-sun-500">{{ $term }}</p>
-                                    <p class="text-[0.65rem] leading-snug text-ink-300">{{ $meaning }}</p>
+                                <div class="rounded-lg border border-ink-950/[0.08] bg-white px-2 py-2">
+                                    <p class="text-sm font-black text-sun-700">{{ $term }}</p>
+                                    <p class="text-[0.65rem] leading-snug text-ink-600">{{ $meaning }}</p>
                                 </div>
                             @endforeach
                         </div>
@@ -139,8 +139,8 @@
                         <a href="{{ $url }}" class="group card card-hover flex flex-col p-5" data-reveal style="--d: {{ $loop->index * 70 }}ms" data-spotlight>
                             <span class="icon-badge icon-badge-ember"><x-icon :name="$icon" class="size-5" /></span>
                             <h3 class="h-card mt-4">{{ $title }}</h3>
-                            <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-300">{{ $text }}</p>
-                            <span class="link-arrow mt-4 text-ember-400">Learn more <x-icon name="arrow-right" /></span>
+                            <p class="mt-2 flex-1 text-sm leading-relaxed text-ink-600">{{ $text }}</p>
+                            <span class="link-arrow mt-4 text-ember-700">Learn more <x-icon name="arrow-right" /></span>
                         </a>
                     @endforeach
                 </div>
@@ -173,7 +173,7 @@
                 <div class="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
                     <div>
                         <p class="eyebrow" data-reveal>Results</p>
-                        <h2 id="mk-results-title" class="h-section mt-3" data-reveal style="--d: 60ms">More than <span class="text-sun-500">$<span data-count="6">6</span>M</span> driven for clients</h2>
+                        <h2 id="mk-results-title" class="h-section mt-3" data-reveal style="--d: 60ms">More than <span class="text-sun-700">$<span data-count="6">6</span>M</span> driven for clients</h2>
                     </div>
                     <p class="text-lead" data-reveal style="--d: 120ms">Through WeHelp Digital and freelance engagements — funnels, paid media, SEO and automation measured against bookings and sales.</p>
                 </div>
@@ -195,7 +195,7 @@
                     @if ($post)
                         <a href="{{ $post->url() }}" class="group card card-hover mt-6 flex items-center gap-3 p-4" data-reveal data-spotlight>
                             <span class="icon-badge icon-badge-ember size-10"><x-icon name="book" class="size-[1.1rem]" /></span>
-                            <span class="text-sm font-extrabold leading-snug text-white">{{ $post->title }}</span>
+                            <span class="text-sm font-extrabold leading-snug text-ink-950">{{ $post->title }}</span>
                         </a>
                     @endif
                 </div>

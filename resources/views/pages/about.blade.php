@@ -19,7 +19,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" type="profile" :schema="$schema">
     <x-page-hero eyebrow="About John Tugare" :crumbs="[['About', null]]" lead="AI developer, game developer and farmer from Pangasinan, Philippines — building custom AI for businesses, games for players and Anee.io for Filipino farmers.">
-        I build <span class="text-sun-500">AI, games &amp; farm tech</span>
+        I build <span class="text-sun-700">AI, games &amp; farm tech</span>
     </x-page-hero>
 
     {{-- Bio --}}
@@ -32,7 +32,7 @@
                     </figure>
                     <div class="card mt-4 p-6">
                         <p class="eyebrow">In one sentence</p>
-                        <p class="mt-3 text-lg font-semibold leading-relaxed text-white">“I build custom AI, games and farm technology — for businesses, players and Filipino farmers.”</p>
+                        <p class="mt-3 text-lg font-semibold leading-relaxed text-ink-950">“I build custom AI, games and farm technology — for businesses, players and Filipino farmers.”</p>
                     </div>
                 </div>
             </div>
@@ -51,8 +51,8 @@
 
                 <div class="mt-8 grid gap-4 sm:grid-cols-2" data-reveal style="--d: 200ms">
                     @foreach ($profile['job_titles'] as $role)
-                        <div class="flex items-center gap-3 rounded-xl border border-white/[0.08] bg-white/[0.03] px-4 py-3.5 font-bold text-white">
-                            <x-icon name="check" class="size-4 text-sun-500" stroke="2.6" /> {{ $role }}
+                        <div class="flex items-center gap-3 rounded-xl border border-ink-950/[0.08] bg-ink-950/[0.03] px-4 py-3.5 font-bold text-ink-950">
+                            <x-icon name="check" class="size-4 text-sun-700" stroke="2.6" /> {{ $role }}
                         </div>
                     @endforeach
                 </div>
@@ -66,7 +66,7 @@
     </section>
 
     {{-- Timeline --}}
-    <section class="relative border-y border-white/[0.06] bg-ink-950/60 py-12 sm:py-16" aria-labelledby="timeline-title">
+    <section class="relative border-y border-ink-950/[0.06] bg-mist py-12 sm:py-16" aria-labelledby="timeline-title">
         <div class="container-x">
             <x-section-heading id="timeline-title" eyebrow="Career & community" lead="Web developer, studio founder, growth marketer, AgTech builder and AI solutions architect — each chapter feeds the next.">
                 The road to <span class="hl-bar">custom AI</span>
@@ -74,16 +74,16 @@
 
             <div class="relative mt-8" data-progress>
             <span class="absolute -left-px top-0 h-full w-0.5 origin-top bg-gradient-to-b from-sun-500 to-leaf-500" style="transform: scaleY(var(--p, 0))" aria-hidden="true"></span>
-            <ol class="border-l border-white/10 pl-8 sm:pl-12">
+            <ol class="border-l border-ink-950/10 pl-8 sm:pl-12">
                 @foreach ($timeline as $item)
                     <li class="group relative pb-8 last:pb-0" data-reveal style="--d: {{ min($loop->index, 4) * 60 }}ms">
-                        <span class="absolute -left-[2.6rem] top-1 grid size-5 place-items-center rounded-full border-2 border-leaf-400 bg-ink-950 sm:-left-[3.6rem]" aria-hidden="true"><span class="size-1.5 rounded-full bg-leaf-400 transition-transform group-hover:scale-150"></span></span>
-                        <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-sun-500">{{ $item->period }}</p>
+                        <span class="absolute -left-[2.6rem] top-1 grid size-5 place-items-center rounded-full border-2 border-leaf-600 bg-white sm:-left-[3.6rem]" aria-hidden="true"><span class="size-1.5 rounded-full bg-leaf-400 transition-transform group-hover:scale-150"></span></span>
+                        <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-sun-700">{{ $item->period }}</p>
                         <h3 class="mt-2 text-lg font-extrabold sm:text-2xl">{{ $item->title }}</h3>
                         @if ($item->organization)
-                            <p class="mt-1 font-bold text-ink-300">{{ $item->organization }}</p>
+                            <p class="mt-1 font-bold text-ink-600">{{ $item->organization }}</p>
                         @endif
-                        <p class="mt-3 max-w-2xl leading-relaxed text-ink-400">{{ $item->description }}</p>
+                        <p class="mt-3 max-w-2xl leading-relaxed text-ink-500">{{ $item->description }}</p>
                     </li>
                 @endforeach
             </ol>
@@ -102,16 +102,16 @@
                             <div class="flex items-start gap-5">
                                 <span class="icon-badge shrink-0"><x-icon name="mic" class="size-6" /></span>
                                 <div>
-                                    <p class="text-xs font-extrabold uppercase tracking-[0.18em] text-ink-400">{{ $talk->period }}</p>
+                                    <p class="text-xs font-extrabold uppercase tracking-[0.18em] text-ink-500">{{ $talk->period }}</p>
                                     <h3 class="mt-1 text-lg font-extrabold">{{ $talk->title }}</h3>
-                                    <p class="mt-1 text-sm font-bold text-sun-500">{{ $talk->organization }}</p>
-                                    <p class="mt-3 leading-relaxed text-ink-300">{{ $talk->description }}</p>
+                                    <p class="mt-1 text-sm font-bold text-sun-700">{{ $talk->organization }}</p>
+                                    <p class="mt-3 leading-relaxed text-ink-600">{{ $talk->description }}</p>
                                 </div>
                             </div>
                         </article>
                     @endforeach
                 </div>
-                <figure class="mt-5 overflow-hidden rounded-2xl border border-white/10" data-reveal>
+                <figure class="mt-5 overflow-hidden rounded-2xl border border-ink-950/10" data-reveal>
                     <x-picture name="john-tugare-speaker-web-optimization" :widths="[640, 1100]" sizes="(min-width: 1024px) 45vw, 92vw" alt="John Tugare presenting his speaker credentials during Web Optimization Essentials" width="1100" height="639" img-class="w-full" />
                 </figure>
             </div>
@@ -121,14 +121,14 @@
                 <x-certifications :cols="2" class="mt-6" />
                 <div class="card mt-4 flex items-center gap-4 p-5" data-reveal>
                     <span class="icon-badge"><x-icon name="book" class="size-5" /></span>
-                    <span><span class="block font-extrabold text-white">{{ $profile['alumni_of'] }}</span><span class="block text-sm text-ink-400">Home-province university in Pangasinan, Philippines.</span></span>
+                    <span><span class="block font-extrabold text-ink-950">{{ $profile['alumni_of'] }}</span><span class="block text-sm text-ink-500">Home-province university in Pangasinan, Philippines.</span></span>
                 </div>
 
                 <div class="card mt-5 overflow-hidden" data-reveal>
                     <x-picture name="john-tugare-agritech-field-pangasinan" :widths="[640, 1200]" sizes="(min-width: 1024px) 45vw, 92vw" alt="John Tugare during an AgTech rice field trial in Pangasinan, Philippines" width="1200" height="750" img-class="w-full" />
                     <div class="p-6">
-                        <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-sun-500">Agronomy + Experimentation + Technology</p>
-                        <p class="mt-2 leading-relaxed text-ink-300">Field trials in Pangasinan keep my technology honest: if it doesn’t work in a rice field at noon, it doesn’t ship.</p>
+                        <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-sun-700">Agronomy + Experimentation + Technology</p>
+                        <p class="mt-2 leading-relaxed text-ink-600">Field trials in Pangasinan keep my technology honest: if it doesn’t work in a rice field at noon, it doesn’t ship.</p>
                     </div>
                 </div>
             </div>
