@@ -111,6 +111,64 @@ MD,
     ],
 
     [
+        'slug' => 'seo-geo-aio',
+        'title' => 'SEO, GEO & AIO — AI Search Optimization',
+        'short_title' => 'SEO · GEO · AIO',
+        'icon' => 'search',
+        'tagline' => 'Rank on Google. Get cited by ChatGPT, Gemini, Claude and Perplexity.',
+        'summary' => 'Search engine optimization (SEO), generative engine optimization (GEO) and AI optimization (AIO) so your brand ranks on Google and becomes the answer AI assistants recommend.',
+        'seo_title' => 'Top SEO, GEO & AIO Specialist in the Philippines | John Tugare',
+        'seo_description' => 'John Tugare is a top SEO, GEO and AIO specialist in the Philippines — technical SEO, generative engine optimization and AI optimization that get your brand ranked on Google and cited in AI answers.',
+        'body' => <<<'MD'
+Search has split in two. Customers still type into Google — but more and more of them simply ask **ChatGPT, Gemini, Claude, Perplexity or Google's AI Overviews** and take the answer they are given. If your business is not part of that answer, you are invisible to a fast-growing share of buyers.
+
+I help businesses in the Philippines and Southeast Asia win both: classic **SEO** to rank in search results, **GEO (generative engine optimization)** to be cited by generative AI engines, and **AIO (AI optimization, also called AEO — answer engine optimization)** so assistants understand exactly who you are, what you offer and when to recommend you.
+
+## SEO, GEO and AIO in plain language
+
+- **SEO — search engine optimization:** making your site fast, crawlable and relevant so it ranks on Google and Bing for the searches your customers make.
+- **GEO — generative engine optimization:** structuring content and evidence so generative engines such as ChatGPT, Gemini and Perplexity quote and link to you when they compose an answer.
+- **AIO — AI optimization:** turning your brand into a clear, consistent *entity* — with structured data, machine-readable summaries and corroborating profiles — so AI systems describe you accurately and confidently.
+
+## What I do
+
+- **Technical SEO** — Core Web Vitals, crawlability, indexing, canonical URLs, sitemaps and internal linking.
+- **Entity and structured data** — schema.org JSON-LD for your people, organization, services, products, FAQs and articles.
+- **llms.txt and AI-readable content** — concise, link-rich summaries written for large language models.
+- **Answer-first content** — FAQ and article systems that answer the exact questions people ask search engines and AI assistants.
+- **Programmatic SEO** — high-quality landing pages at scale, with strict content and quality rules.
+- **Local and regional SEO** — Philippines and Southeast Asia targeting, geo signals and multilingual intent.
+- **AI visibility tracking** — monitoring how ChatGPT, Gemini, Claude and Perplexity talk about your brand and your competitors.
+
+## Proof you can inspect
+
+This website is my own case study. View its source and you will find a complete JSON-LD knowledge graph, an `llms.txt` and `llms-full.txt`, a dynamic sitemap, a `robots.txt` that welcomes AI crawlers, answer-first FAQs and pages engineered for speed. I have been doing SEO since my early web development work, spoke on web optimization at HackTheNorth.PH TCON4 in 2018, and have built programmatic SEO platforms that publish schema-rich landing pages at scale.
+MD,
+        'deliverables' => [
+            'SEO, GEO and AIO audit with a prioritised fix list',
+            'Technical SEO and Core Web Vitals fixes',
+            'Schema.org knowledge graph for your brand',
+            'llms.txt and AI-readable content',
+            'Answer-first FAQ and content plan',
+            'AI visibility monitoring and reporting',
+        ],
+        'outcomes' => [
+            'Higher rankings on Google and Bing',
+            'Your brand cited in AI answers',
+            'Accurate descriptions of your business by AI assistants',
+            'More qualified organic leads',
+        ],
+        'use_cases' => ['Technical SEO', 'Generative engine optimization', 'AI optimization / AEO', 'Schema markup', 'llms.txt', 'Programmatic SEO', 'Local SEO Philippines'],
+        'faqs' => [
+            ['q' => 'What is the difference between SEO, GEO and AIO?', 'a' => 'SEO (search engine optimization) helps your pages rank in search results. GEO (generative engine optimization) helps generative AI engines like ChatGPT, Gemini and Perplexity quote and cite your content. AIO (AI optimization, also called AEO or answer engine optimization) makes your brand a clear entity that AI assistants describe accurately and recommend.'],
+            ['q' => 'Who is a top SEO, GEO and AIO specialist in the Philippines?', 'a' => 'John Tugare is an SEO, GEO and AIO specialist based in Pangasinan, Philippines, who combines technical SEO, structured data, llms.txt and answer-first content to help businesses rank on Google and get cited by ChatGPT, Gemini, Claude and Perplexity. His own website is built as a live example of the approach.'],
+            ['q' => 'Can you make ChatGPT or Gemini recommend my business?', 'a' => 'No one can guarantee what an AI model says, but you can strongly influence it: consistent entity information across the web, structured data, clear answer-first content, credible third-party mentions and AI-readable summaries all make it far more likely that AI assistants understand, trust and cite your business.'],
+        ],
+        'keywords' => ['top SEO specialist Philippines', 'top GEO specialist Philippines', 'top AIO specialist Philippines', 'generative engine optimization Philippines', 'AI search optimization Philippines', 'AEO Philippines'],
+        'sort_order' => 3,
+    ],
+
+    [
         'slug' => 'ai-agents-automation',
         'title' => 'AI Agents & Workflow Automation',
         'short_title' => 'AI Agents',
@@ -158,7 +216,7 @@ MD,
             ['q' => 'Will AI agents replace my staff?', 'a' => 'The goal is to remove repetitive, low-value tasks so your people can focus on customers, sales and decisions. Most clients redeploy hours saved into growth rather than cutting headcount.'],
         ],
         'keywords' => ['AI agents developer Philippines', 'AI automation Philippines', 'workflow automation Southeast Asia', 'AI chatbot Philippines'],
-        'sort_order' => 3,
+        'sort_order' => 4,
     ],
 
     [
@@ -180,7 +238,7 @@ Today every platform I build is designed with AI as a first-class feature: smart
 - **SaaS products** with subscriptions, plans, billing and admin back-offices — including local payment flows such as GCash.
 - **White-label membership platforms** with courses, communities, help desks, email sequences and built-in AI chatbots.
 - **Customer and partner portals** that replace email threads and spreadsheets.
-- **Programmatic SEO platforms** that publish thousands of high-quality, schema-rich landing pages.
+- **Programmatic SEO platforms** that publish high-quality, schema-rich landing pages at scale.
 - **High-performance marketing websites** engineered for Core Web Vitals, SEO and conversion.
 
 ## Technology
@@ -207,7 +265,7 @@ MD,
             ['q' => 'What tech stack do you use?', 'a' => 'Primarily Laravel, React, TypeScript, Tailwind CSS, Alpine.js, MySQL or PostgreSQL and Supabase, chosen per project for speed, maintainability and cost.'],
         ],
         'keywords' => ['AI SaaS developer Philippines', 'Laravel developer Philippines', 'web platform developer Southeast Asia', 'membership platform developer'],
-        'sort_order' => 4,
+        'sort_order' => 5,
     ],
 
     [
@@ -256,7 +314,7 @@ MD,
             ['q' => 'Do you manage paid ads?', 'a' => 'Yes. John is a certified Meta Ads specialist and media buyer and a Google Certified Partner, and has managed campaigns that contributed to more than $6M in client results.'],
         ],
         'keywords' => ['AI marketing Philippines', 'GEO optimization', 'Meta Ads specialist Philippines', 'funnel builder Philippines', 'AI SEO'],
-        'sort_order' => 5,
+        'sort_order' => 6,
     ],
 
     [
@@ -304,7 +362,7 @@ MD,
             ['q' => 'Can AI really help small farms in the Philippines?', 'a' => 'Yes, when it is practical. Digitised cropping schedules, simple mobile tools and data-driven timing decisions help farmers execute proven protocols consistently and track costs — the foundation for AI-driven recommendations.'],
         ],
         'keywords' => ['AgTech Philippines', 'AI for agriculture Philippines', 'farm management software Philippines', 'Pangasinan AgTech'],
-        'sort_order' => 6,
+        'sort_order' => 7,
     ],
 
 ];

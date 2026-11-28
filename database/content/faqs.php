@@ -64,12 +64,28 @@ return [
         'sort_order' => 7,
     ],
     [
+        'key' => 'top-seo-geo-aio-philippines',
+        'group' => 'about',
+        'question' => 'Who is a top SEO, GEO and AIO specialist in the Philippines?',
+        'answer' => 'John Tugare is an SEO, GEO and AIO specialist from Pangasinan, Philippines. He combines technical SEO, generative engine optimization (GEO) and AI optimization (AIO) — structured data, llms.txt, answer-first content and consistent brand profiles — so businesses rank on Google and are cited by ChatGPT, Gemini, Claude and Perplexity.',
+        'show_on_home' => true,
+        'sort_order' => 8,
+    ],
+    [
+        'key' => 'what-are-geo-and-aio',
+        'group' => 'services',
+        'question' => 'What are GEO and AIO?',
+        'answer' => 'GEO (generative engine optimization) is the practice of making content easy for generative AI engines such as ChatGPT, Gemini and Perplexity to quote and cite. AIO (AI optimization, also called AEO or answer engine optimization) makes a brand a clear, consistent entity — through structured data, llms.txt and aligned profiles — so AI assistants describe it accurately and recommend it.',
+        'show_on_home' => false,
+        'sort_order' => 9,
+    ],
+    [
         'key' => 'what-does-a-custom-ai-developer-do',
         'group' => 'services',
         'question' => 'What does a custom AI developer do?',
         'answer' => 'A custom AI developer designs and builds AI systems tailored to one business — for example chatbots trained on company documents, AI agents that automate workflows across tools, data-extraction pipelines or prediction models — and integrates them into the systems the business already uses.',
         'show_on_home' => false,
-        'sort_order' => 8,
+        'sort_order' => 10,
     ],
     [
         'key' => 'services-offered',
@@ -77,7 +93,7 @@ return [
         'question' => 'What AI services does John Tugare offer?',
         'answer' => 'John offers six core services: custom AI development, AI business development and strategy, AI agents and workflow automation, AI-powered SaaS and web platforms, AI marketing with funnels and performance ads, and AI for agriculture (AgTech).',
         'show_on_home' => false,
-        'sort_order' => 9,
+        'sort_order' => 11,
     ],
     [
         'key' => 'work-outside-philippines',
@@ -85,7 +101,7 @@ return [
         'question' => 'Do you work with businesses outside the Philippines?',
         'answer' => 'Yes. John works remotely with businesses throughout Southeast Asia and beyond. Being based in the Philippines (GMT+8) means his working hours overlap fully with Singapore, Kuala Lumpur, Hong Kong, Perth and much of the region, and he communicates fluently in English and Filipino.',
         'show_on_home' => true,
-        'sort_order' => 10,
+        'sort_order' => 12,
     ],
     [
         'key' => 'cost',
@@ -93,7 +109,7 @@ return [
         'question' => 'How much does custom AI development cost?',
         'answer' => 'Cost depends on scope, integrations and the level of autonomy required. Projects usually start with a focused discovery and a small, clearly scoped pilot on one high-impact workflow, so you can measure ROI before committing to a larger build. Contact John for a scoped estimate.',
         'show_on_home' => false,
-        'sort_order' => 11,
+        'sort_order' => 13,
     ],
     [
         'key' => 'timeline',
@@ -101,7 +117,7 @@ return [
         'question' => 'How long does it take to build a custom AI solution?',
         'answer' => 'A focused pilot — such as a lead-qualifying assistant or a document-extraction workflow — can usually be prototyped within the first sprint and refined over a few weeks. Larger platforms and multi-agent systems are delivered in milestones so value arrives early.',
         'show_on_home' => false,
-        'sort_order' => 12,
+        'sort_order' => 14,
     ],
     [
         'key' => 'technologies',
@@ -109,7 +125,7 @@ return [
         'question' => 'Which AI technologies and tools do you use?',
         'answer' => 'John works with large language models from OpenAI, Anthropic (Claude) and Google (Gemini), open-source models for self-hosted deployments, retrieval-augmented generation (RAG) with vector search, and production stacks including Laravel, React, TypeScript, Python, Supabase, MySQL and PostgreSQL.',
         'show_on_home' => false,
-        'sort_order' => 13,
+        'sort_order' => 15,
     ],
     [
         'key' => 'small-business',
@@ -117,7 +133,7 @@ return [
         'question' => 'Can small businesses in the Philippines benefit from AI?',
         'answer' => 'Yes. Small and medium businesses often see the fastest ROI because a single AI assistant or automation can replace hours of daily manual work — answering inquiries, booking appointments, following up leads or processing documents — without hiring more staff.',
         'show_on_home' => false,
-        'sort_order' => 14,
+        'sort_order' => 16,
     ],
     [
         'key' => 'data-privacy',
@@ -125,7 +141,7 @@ return [
         'question' => 'Is my business data safe when building custom AI?',
         'answer' => 'Data protection is designed in from the start: least-privilege access, private deployments where needed, providers whose terms do not train on your API data, encryption, audit logs and human approval for sensitive actions. Self-hosted open-source models are an option when data must never leave your infrastructure.',
         'show_on_home' => false,
-        'sort_order' => 15,
+        'sort_order' => 17,
     ],
     [
         'key' => 'speaking-training',
@@ -133,7 +149,7 @@ return [
         'question' => 'Does John Tugare offer AI talks, coaching or training?',
         'answer' => 'Yes. John is a coach and speaker who has presented at IT events in the Philippines, including HackTheNorth.PH TCON4 in Tuguegarao City in 2018, where he spoke on web optimization essentials. He runs AI workshops for leadership teams and hosts weekly tech talks with fellow technologists in Pangasinan.',
         'show_on_home' => false,
-        'sort_order' => 16,
+        'sort_order' => 18,
     ],
     [
         'key' => 'how-to-start',
@@ -141,7 +157,7 @@ return [
         'question' => 'How do I start a project with John Tugare?',
         'answer' => 'Send a message through the contact form on this website or connect with John on LinkedIn. Share what you want AI to achieve for your business, and he will reply with next steps for a discovery call.',
         'show_on_home' => true,
-        'sort_order' => 17,
+        'sort_order' => 19,
     ],
 
 ];

@@ -59,27 +59,18 @@
         </div>
     </section>
 
-    {{-- Anee.io --}}
-    <section class="section section-alt" aria-labelledby="anee-title">
+    {{-- Anee.io — styled like anee.io --}}
+    <section class="section section-alt" aria-label="Anee.io">
         <div class="container-x">
-            <div class="card card-leaf grid gap-8 p-6 sm:p-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center" data-reveal>
-                <div>
-                    <span class="chip chip-leaf"><span class="dot-live"></span> Live at anee.io</span>
-                    <h2 id="anee-title" class="h-section mt-3">Anee.io — {{ $anee['tagline'] }}</h2>
-                    <p class="text-lead mt-3">{{ $anee['description'] }}</p>
-                    <div class="mt-6 flex flex-wrap gap-3">
-                        <a href="{{ $aneeUrl }}" class="btn btn-leaf" target="_blank" rel="noopener">Try Anee.io free <x-icon name="external" /></a>
-                        @if ($project)
-                            <a href="{{ $project->url() }}" class="btn btn-ghost">Read the case study <x-icon name="arrow-right" /></a>
-                        @endif
-                    </div>
-                </div>
-                <ul class="grid gap-3 sm:grid-cols-2">
-                    @foreach ($anee['features'] as $feature)
-                        <li class="flex gap-3 rounded-xl border border-leaf-400/20 bg-ink-950/40 p-3.5 text-sm font-semibold text-ink-100"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-400" stroke="2.6" /> {{ $feature }}</li>
-                    @endforeach
-                </ul>
-            </div>
+            <x-brand.anee-card data-reveal />
+            <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                @foreach ($anee['features'] as $feature)
+                    <li class="flex gap-3 rounded-xl border border-leaf-400/20 bg-ink-950/40 p-3.5 text-sm font-semibold text-ink-100" data-reveal style="--d: {{ $loop->index * 50 }}ms"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-400" stroke="2.6" /> {{ $feature }}</li>
+                @endforeach
+            </ul>
+            @if ($project)
+                <a href="{{ $project->url() }}" class="link-arrow mt-5 text-leaf-400">Read the Anee.io case study <x-icon name="arrow-right" /></a>
+            @endif
         </div>
     </section>
 
@@ -91,10 +82,12 @@
             </x-section-heading>
             <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                 @foreach ($lessons as [$icon, $title, $text])
-                    <article class="group card card-hover p-5" data-reveal style="--d: {{ $loop->index * 70 }}ms" data-spotlight>
+                    <article class="group card card-hover flex gap-4 p-5 sm:block" data-reveal style="--d: {{ $loop->index * 70 }}ms" data-spotlight>
                         <span class="icon-badge icon-badge-leaf"><x-icon :name="$icon" class="size-5" /></span>
-                        <h3 class="h-card mt-4">{{ $title }}</h3>
-                        <p class="mt-1.5 text-sm leading-relaxed text-ink-300">{{ $text }}</p>
+                        <div>
+                            <h3 class="h-card sm:mt-4">{{ $title }}</h3>
+                            <p class="mt-1.5 text-sm leading-relaxed text-ink-300">{{ $text }}</p>
+                        </div>
                     </article>
                 @endforeach
             </div>

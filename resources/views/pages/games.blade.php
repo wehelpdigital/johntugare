@@ -33,32 +33,15 @@
         </x-slot:actions>
     </x-page-hero>
 
-    {{-- Salpakan Tactics! --}}
-    <section class="relative pb-12" aria-labelledby="game-title">
-        <div class="container-x grid items-center gap-8 lg:grid-cols-[1.15fr_0.85fr]">
-            <figure class="group card card-ember overflow-hidden" data-reveal="left">
-                <x-picture name="salpakan-tactics-filipino-3d-board-game" :widths="[640, 1200]" sizes="(min-width: 1024px) 55vw, 100vw" alt="Salpakan Tactics! — the Filipino classic, now in 3D. Free to play, easy to learn, in your browser." width="1200" height="630" :eager="true" img-class="w-full transition-transform duration-1000 group-hover:scale-[1.03]" />
-            </figure>
-            <div data-reveal="right">
-                <span class="chip chip-ember"><span class="dot-live"></span> Out now · Free to play</span>
-                <h2 id="game-title" class="h-section mt-3">{{ $game['name'] }}</h2>
-                <p class="mt-1 text-sm font-bold text-ember-300">{{ $game['tagline'] }} · {{ $game['genre'] }}</p>
-                <p class="text-lead mt-3">{{ $game['description'] }}</p>
-                <ul class="mt-5 grid gap-2 sm:grid-cols-2">
-                    @foreach ($game['features'] as $feature)
-                        <li class="flex gap-2 text-sm text-ink-200"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-ember-400" stroke="2.6" /> {{ $feature }}</li>
-                    @endforeach
-                </ul>
-                <div class="mt-5 flex flex-wrap gap-2">
-                    @foreach ($game['platforms'] as [$platform, $status])
-                        <span @class(['chip', 'chip-ember' => $status === 'Play now'])>{{ $platform }} · {{ $status }}</span>
-                    @endforeach
-                </div>
-                <div class="mt-6 flex flex-wrap gap-3">
-                    <a href="{{ $game['play_url'] }}" class="btn btn-ember" target="_blank" rel="noopener"><x-icon name="play" /> Play in your browser</a>
-                    <a href="{{ $game['url'] }}" class="btn btn-ghost" target="_blank" rel="noopener">Game page <x-icon name="external" /></a>
-                </div>
-            </div>
+    {{-- Salpakan Tactics! — styled like dragonscalegames.digital --}}
+    <section class="relative pb-12" aria-label="Salpakan Tactics!">
+        <div class="container-x">
+            <x-brand.dragonscale-card data-reveal />
+            <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                @foreach ($game['features'] as $feature)
+                    <li class="flex gap-3 rounded-xl border border-ember-400/20 bg-ink-950/40 p-3.5 text-sm font-semibold text-ink-100" data-reveal style="--d: {{ $loop->index * 50 }}ms"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-ember-400" stroke="2.6" /> {{ $feature }}</li>
+                @endforeach
+            </ul>
         </div>
     </section>
 
@@ -74,7 +57,7 @@
                     ['salpakan-tactics-arena-philippine-myths', 'Diwata’s Grove, an arena inspired by Philippine myths', 'Diwata’s Grove · Philippines'],
                     ['salpakan-tactics-arena-japan', 'Shrine Path, an arena inspired by Japan', 'Shrine Path · Japan'],
                 ] as [$image, $alt, $caption])
-                    <figure class="group card overflow-hidden" data-reveal style="--d: {{ $loop->index * 70 }}ms">
+                    <figure @class(['group card overflow-hidden', 'max-sm:hidden' => ! $loop->first]) data-reveal style="--d: {{ $loop->index * 70 }}ms">
                         <x-picture :name="$image" :widths="[640, 960]" sizes="(min-width: 768px) 33vw, 100vw" :alt="$alt" width="960" height="540" img-class="aspect-video w-full object-cover transition-transform duration-1000 group-hover:scale-105" />
                         <figcaption class="px-4 py-3 text-xs font-bold text-ink-300">{{ $caption }}</figcaption>
                     </figure>
@@ -98,10 +81,12 @@
             </div>
             <div class="grid gap-4 sm:grid-cols-2">
                 @foreach ($craft as [$icon, $title, $text])
-                    <article class="group card card-hover p-5" data-reveal style="--d: {{ $loop->index * 70 }}ms" data-spotlight>
+                    <article class="group card card-hover flex gap-4 p-5 sm:block" data-reveal style="--d: {{ $loop->index * 70 }}ms" data-spotlight>
                         <span class="icon-badge icon-badge-ember"><x-icon :name="$icon" class="size-5" /></span>
-                        <h3 class="h-card mt-4">{{ $title }}</h3>
-                        <p class="mt-1.5 text-sm leading-relaxed text-ink-300">{{ $text }}</p>
+                        <div>
+                            <h3 class="h-card sm:mt-4">{{ $title }}</h3>
+                            <p class="mt-1.5 text-sm leading-relaxed text-ink-300">{{ $text }}</p>
+                        </div>
                     </article>
                 @endforeach
             </div>

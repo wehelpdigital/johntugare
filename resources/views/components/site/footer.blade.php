@@ -39,7 +39,7 @@
                 </ul>
             </nav>
 
-            <nav aria-label="Footer — AI services">
+            <nav aria-label="Footer — AI services" class="max-sm:hidden">
                 <h2 class="text-xs font-extrabold uppercase tracking-[0.2em] text-sun-500">AI services</h2>
                 <ul class="mt-4 space-y-2 text-sm font-semibold">
                     @foreach ($services as $service)

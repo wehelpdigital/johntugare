@@ -83,7 +83,7 @@
         <div class="container-x">
             <x-section-heading id="sea-services-title" eyebrow="Services">AI services for Southeast Asian businesses</x-section-heading>
             <div class="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                @foreach ($services as $service)
+                @foreach ($services->take(6) as $service)
                     <x-service-card :service="$service" :index="$loop->index" />
                 @endforeach
             </div>

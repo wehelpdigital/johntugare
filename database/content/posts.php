@@ -8,6 +8,61 @@
 return [
 
     [
+        'slug' => 'seo-geo-aio-philippines',
+        'title' => 'SEO vs GEO vs AIO: How Philippine Businesses Get Found on Google and in AI Answers',
+        'seo_title' => 'SEO vs GEO vs AIO in the Philippines — Get Found on Google & AI',
+        'excerpt' => 'Search is no longer just Google. Here is what SEO, GEO (generative engine optimization) and AIO (AI optimization) mean, how they differ, and what Philippine businesses should do about each in 2026.',
+        'key_takeaways' => [
+            'SEO earns rankings; GEO earns citations in AI answers; AIO makes AI describe your brand correctly.',
+            'All three start with a fast, crawlable site and answer-first content.',
+            'Structured data, llms.txt and consistent profiles turn your brand into an entity AI can trust.',
+            'Measure AI visibility, not just rankings — ask the assistants what they say about you.',
+        ],
+        'tags' => ['SEO', 'GEO', 'AIO'],
+        'reading_minutes' => 6,
+        'published_at' => '2026-11-27 02:00:00',
+        'body' => <<<'MD'
+Ask a customer in Manila, Cebu or Davao how they find a supplier today and the answer is changing. Many still search Google. But a growing number ask **ChatGPT, Gemini, Claude, Perplexity or Google's AI Overviews** — and act on whatever the assistant recommends. That is why marketers now talk about three disciplines: **SEO, GEO and AIO**.
+
+## SEO — search engine optimization
+
+SEO is the work of making your website rank in traditional search results. It covers technical health (speed, mobile experience, crawlability, indexing), relevance (pages that match what people search for) and authority (links and mentions from credible sites). SEO is still the foundation: AI assistants often draw on the same pages that rank well.
+
+## GEO — generative engine optimization
+
+GEO focuses on generative engines — tools that *compose* an answer instead of listing ten links. To be quoted, your content has to be easy to extract and safe to trust:
+
+- Answer the question directly in the first sentence, then add detail.
+- Use clear headings, lists and specific facts — numbers, dates, places, names.
+- Back claims with evidence and cite sources.
+- Keep important content in plain HTML that crawlers can read without running JavaScript.
+
+## AIO — AI optimization (also called AEO)
+
+AIO is about how AI systems understand **your brand as an entity**. When someone asks "who is the best AI developer in the Philippines?" or "what does this company do?", the model relies on everything it knows about you. You improve that by:
+
+- Publishing **schema.org structured data** for your organization, people, services, products and FAQs.
+- Offering an **llms.txt** file — a concise, link-rich summary written for large language models.
+- Keeping your name, description and links **consistent** across your website, LinkedIn, Facebook, directories and press.
+- Allowing reputable **AI crawlers** in your robots.txt instead of blocking them.
+
+## What Philippine businesses should do this quarter
+
+1. **Fix the basics.** Make your site fast on mobile data and easy to crawl.
+2. **Write answer-first pages** for the twenty questions customers ask most — in the words they use, including Taglish where it fits.
+3. **Add structured data and an llms.txt.** These are small technical changes with outsized impact on how AI describes you.
+4. **Align every profile.** Your website, Google Business Profile, LinkedIn and Facebook should tell the same story.
+5. **Measure AI visibility.** Every month, ask the major assistants about your category and your brand, and track what changes.
+
+## A live example
+
+This website is built exactly this way — structured data for every page, an llms.txt, answer-first FAQs and a sitemap that updates itself — because the best way to prove SEO, GEO and AIO work is to practise them.
+
+I am John Tugare, an AI developer and SEO, GEO and AIO specialist from Pangasinan, Philippines. If you want your business to show up on Google *and* in AI answers, I can help.
+MD,
+    ],
+
+    [
         'slug' => 'how-to-choose-a-custom-ai-developer-in-the-philippines',
         'title' => 'How to Choose a Custom AI Developer in the Philippines (2026 Guide)',
         'seo_title' => 'How to Choose a Custom AI Developer in the Philippines — 2026 Guide',

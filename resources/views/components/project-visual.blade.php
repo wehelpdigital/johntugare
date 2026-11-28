@@ -35,5 +35,5 @@
             </div>
         </div>
     @endif
-    <span class="chip chip-{{ $tone }} absolute left-3 top-3 backdrop-blur">{{ $project->category }}</span>
+    <span class="chip chip-{{ $tone }} absolute left-3 top-3 bg-ink-950/80 backdrop-blur">{{ $project->category }}</span>
 </div>

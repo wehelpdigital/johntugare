@@ -23,7 +23,9 @@ class PublicPagesTest extends TestCase
     public static function pages(): array
     {
         return [
-            'home' => ['/', 'Top AI Developer in the Philippines'],
+            'home' => ['/', 'Top AI Developer &amp; SEO, GEO, AIO Specialist in the Philippines'],
+            'seo service' => ['/services/seo-geo-aio', 'Top SEO, GEO &amp; AIO Specialist in the Philippines'],
+            'seo insight' => ['/insights/seo-geo-aio-philippines', 'SEO vs GEO vs AIO'],
             'games' => ['/games', 'Salpakan Tactics!'],
             'agriculture' => ['/agriculture', 'Anee.io'],
             'about' => ['/about', 'About John Tugare'],
@@ -64,6 +66,8 @@ class PublicPagesTest extends TestCase
         $response->assertSee('"@type":"VideoGame"', false);
         $response->assertSee('Dragon Scale Games');
         $response->assertSee('Anee.io');
+        $response->assertSee('dsg-card', false);
+        $response->assertSee('anee-card', false);
         $response->assertSee('Pangasinan, Philippines');
     }
 
