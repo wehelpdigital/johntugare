@@ -10,15 +10,19 @@
     <div class="container-x relative">
         <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.35fr_0.8fr_1fr_1fr]">
             <div>
-                <a href="{{ route('home') }}" class="logo" aria-label="John Tugare — home">
-                    <span class="logo-mark" aria-hidden="true">JT</span>
-                    <span class="logo-word">JOHN <b>TUGARE</b></span>
+                <a href="{{ route('home') }}" class="logo group" aria-label="John Tugare — home">
+                    <x-logo-mark class="size-11 transition-transform duration-500 group-hover:-rotate-6" />
+                    <span class="leading-none">
+                        <span class="logo-word block">JOHN <b>TUGARE</b></span>
+                        <span class="mt-1.5 block text-[0.58rem] font-extrabold uppercase tracking-[0.28em] text-ink-400">AI · Marketing · Games · AgTech</span>
+                    </span>
                 </a>
                 <p class="mt-4 max-w-sm text-sm leading-relaxed text-ink-400">{{ config('profile.short_bio') }}</p>
                 <div class="mt-4 flex flex-wrap gap-1.5">
-                    <a href="{{ route('services.index') }}" class="chip chip-sun">AI</a>
-                    <a href="{{ route('games') }}" class="chip chip-ember">Games</a>
-                    <a href="{{ route('agriculture') }}" class="chip chip-leaf">Agriculture</a>
+                    <a href="{{ route('home') }}" class="chip chip-sun">AI</a>
+                    <a href="{{ route('marketing') }}" class="chip chip-ember">Marketing</a>
+                    <a href="{{ route('games') }}" class="chip border-[#ff4f86]/30 bg-[#ff4f86]/10 text-[#ff8fb0]">Games</a>
+                    <a href="{{ route('agriculture') }}" class="chip chip-leaf">AgTech</a>
                 </div>
                 <div class="mt-4 flex flex-wrap items-center gap-3 text-xs font-semibold text-ink-300">
                     <span class="inline-flex items-center gap-2"><x-icon name="map-pin" class="size-4 text-leaf-400" /> Pangasinan, Philippines</span>
@@ -33,14 +37,14 @@
             <nav aria-label="Footer — explore">
                 <h2 class="text-xs font-extrabold uppercase tracking-[0.2em] text-sun-500">Explore</h2>
                 <ul class="mt-4 space-y-2 text-sm font-semibold">
-                    @foreach ([['About John', route('about')], ['AI services', route('services.index')], ['Games', route('games')], ['Agriculture', route('agriculture')], ['Work', route('work.index')], ['Insights', route('insights.index')], ['FAQ', route('faq')], ['Contact', route('contact')]] as [$label, $url])
+                    @foreach ([['AI Development', route('home')], ['Digital Marketing', route('marketing')], ['Game Development', route('games')], ['Agricultural Technology', route('agriculture')], ['About John', route('about')], ['Work', route('work.index')], ['Insights', route('insights.index')], ['FAQ', route('faq')], ['Contact', route('contact')]] as [$label, $url])
                         <li><a href="{{ $url }}" class="text-ink-300 transition-colors hover:text-sun-500">{{ $label }}</a></li>
                     @endforeach
                 </ul>
             </nav>
 
             <nav aria-label="Footer — AI services" class="max-sm:hidden">
-                <h2 class="text-xs font-extrabold uppercase tracking-[0.2em] text-sun-500">AI services</h2>
+                <h2 class="text-xs font-extrabold uppercase tracking-[0.2em] text-sun-500">Services</h2>
                 <ul class="mt-4 space-y-2 text-sm font-semibold">
                     @foreach ($services as $service)
                         <li><a href="{{ $service->url() }}" class="text-ink-300 transition-colors hover:text-sun-500">{{ $service->title }}</a></li>

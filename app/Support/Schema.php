@@ -144,6 +144,13 @@ class Schema
                 ],
                 [
                     '@type' => 'Occupation',
+                    'name' => 'Digital Marketer',
+                    'alternateName' => ['SEO, GEO & AIO Specialist', 'Performance Marketer'],
+                    'occupationLocation' => ['@type' => 'Country', 'name' => 'Philippines'],
+                    'skills' => 'SEO, generative engine optimization (GEO), AI optimization (AIO), Meta Ads, Google Ads, funnels, marketing automation',
+                ],
+                [
+                    '@type' => 'Occupation',
                     'name' => 'Game Developer',
                     'occupationLocation' => ['@type' => 'Country', 'name' => 'Philippines'],
                     'skills' => '3D browser games, online multiplayer, game AI',
@@ -156,11 +163,13 @@ class Schema
                     'skills' => 'Rice farming, field trials, agronomy, farm management software',
                 ],
             ],
-            'hasCredential' => array_map(fn (string $credential) => [
+            'hasCredential' => array_map(fn (array $cert) => [
                 '@type' => 'EducationalOccupationalCredential',
-                'name' => $credential,
+                'name' => $cert['name'],
+                'description' => $cert['description'],
                 'credentialCategory' => 'certification',
-            ], $profile['credentials']),
+                'recognizedBy' => ['@type' => 'Organization', 'name' => $cert['issuer']],
+            ], $profile['certifications']),
             'worksFor' => ['@id' => static::id('business')],
             'performerIn' => [
                 '@type' => 'Event',

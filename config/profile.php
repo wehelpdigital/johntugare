@@ -18,61 +18,82 @@ return [
     'family_name' => 'Tugare',
     'initials' => 'JT',
 
-    'headline' => 'AI Developer, Game Developer & Farmer-Technologist',
+    'headline' => 'AI Developer, Digital Marketer, Game Developer & AgTech Builder',
     'positioning' => 'Top AI Business Developer & Custom AI Developer in the Philippines',
-    'identity' => 'AI developer, game developer and AgTech builder from Pangasinan, Philippines',
-    'tagline' => 'I build custom AI, games and farm technology.',
+    'identity' => 'AI developer, certified digital marketer, game developer and AgTech builder from Pangasinan, Philippines',
+    'tagline' => 'I help build custom AI innovation for your business.',
     'promise' => 'Faster, Better, Higher Revenue',
 
     // One-paragraph definition used for AI answer engines (GEO/AIO) and meta descriptions.
-    'entity_summary' => 'John Tugare is a Filipino AI solutions architect, custom AI developer and AI business developer from Pangasinan, Philippines, who is also an indie game developer and a hands-on farmer. He builds custom AI systems, AI agents and AI-powered platforms for businesses across the Philippines and Southeast Asia, and helps brands rank on Google and get cited in AI answers through SEO, GEO and AIO; creates games at his studio Dragon Scale Games, including the 3D board game Salpakan Tactics!; and built Anee.io, an AI-powered farm management app for Filipino farmers, out of his own work in agriculture.',
+    'entity_summary' => 'John Tugare is a Filipino AI solutions architect, custom AI developer and AI business developer from Pangasinan, Philippines. He is also a certified digital marketer and SEO, GEO and AIO specialist whose campaigns have driven more than $6M in client results, an indie game developer behind Dragon Scale Games and its 3D board game Salpakan Tactics!, and a hands-on farmer who built Anee.io, an AI-powered farm management app for Filipino farmers. He works with businesses across the Philippines and Southeast Asia.',
 
-    'short_bio' => 'AI developer, game developer and farmer from Pangasinan, Philippines — building custom AI for businesses, games for players and Anee.io for Filipino farmers.',
+    'short_bio' => 'AI developer, certified digital marketer, game developer and farmer from Pangasinan, Philippines — building custom AI, growth systems, games and Anee.io for Filipino farmers.',
 
     'job_titles' => [
         'AI Solutions Architect',
         'Custom AI Developer',
         'AI Business Developer',
+        'Digital Marketer',
         'SEO, GEO & AIO Specialist',
         'Game Developer',
         'Farmer & AgTech Builder',
         'Full-Stack Web Developer',
-        'Digital Marketer',
         'Speaker & Coach',
     ],
 
     /*
-     | The three things John builds. Each pillar has its own colour on the site:
-     | sun (AI), ember (games) and leaf (agriculture).
+     | The four things John does, shown as tabs. Each has its own page and theme:
+     | AI development (the default home page), digital marketing, game development
+     | and agricultural technology.
      */
     'pillars' => [
         'ai' => [
-            'label' => 'AI for business',
-            'title' => 'Custom AI & AI business development',
+            'label' => 'AI Development',
+            'title' => 'AI Development for Business',
             'short' => 'Custom AI & agents',
+            'tab' => 'Custom AI, agents & automation',
             'color' => 'sun',
             'icon' => 'cpu',
-            'summary' => 'Custom AI systems, AI agents, automation, AI-powered platforms and SEO, GEO & AIO for businesses across the Philippines and Southeast Asia.',
-            'route' => 'services.index',
+            'summary' => 'Custom AI systems, AI agents, automation and AI-powered platforms for businesses across the Philippines and Southeast Asia.',
+            'route' => 'home',
+        ],
+        'marketing' => [
+            'label' => 'Digital Marketing',
+            'title' => 'Digital Marketing & SEO, GEO, AIO',
+            'short' => 'Marketing & SEO/GEO/AIO',
+            'tab' => 'SEO, GEO, AIO, ads & funnels',
+            'color' => 'ember',
+            'icon' => 'trending',
+            'summary' => 'Certified digital marketing — SEO, GEO & AIO, funnels, Meta and Google ads and automation — behind $6M+ in client results.',
+            'route' => 'marketing',
         ],
         'games' => [
-            'label' => 'Games',
+            'label' => 'Game Development',
             'title' => 'Dragon Scale Games',
             'short' => 'Dragon Scale Games',
-            'color' => 'ember',
+            'tab' => 'Dragon Scale Games',
+            'color' => 'pink',
             'icon' => 'gamepad',
             'summary' => 'An indie game studio making bright, friendly games to play together — starting with Salpakan Tactics!, the Filipino classic rebuilt in 3D.',
             'route' => 'games',
         ],
         'agriculture' => [
-            'label' => 'Agriculture',
+            'label' => 'Agricultural Technology',
             'title' => 'Farming & Anee.io',
             'short' => 'Farming & Anee.io',
+            'tab' => 'Farming & Anee.io',
             'color' => 'leaf',
             'icon' => 'leaf',
-            'summary' => 'Hands-on farming and field trials in Pangasinan — and Anee.io, the AI farm app I built from that experience.',
+            'summary' => 'Hands-on farming and field trials in Pangasinan — and Anee.io, the AI farm app built from that experience.',
             'route' => 'agriculture',
         ],
+    ],
+
+    'certifications' => [
+        ['name' => 'Google Certified Partner & Professional', 'issuer' => 'Google', 'icon' => 'search', 'description' => 'Google Ads, search and measurement.'],
+        ['name' => 'DigitalMarketer Certified Partner', 'issuer' => 'DigitalMarketer', 'icon' => 'target', 'description' => 'Customer value journey, funnels and growth frameworks.'],
+        ['name' => 'Certified Meta Ads Specialist & Media Buyer', 'issuer' => 'AdsLevelUp', 'icon' => 'trending', 'description' => 'Facebook and Instagram advertising and media buying.'],
+        ['name' => 'Infusionsoft (Keap) Developer & Specialist', 'issuer' => 'Keap', 'icon' => 'bot', 'description' => 'CRM, funnels and email marketing automation.'],
     ],
 
     'knows_about' => [

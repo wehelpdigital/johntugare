@@ -35,6 +35,7 @@ class SeoController extends Controller
             ['loc' => route('home'), 'priority' => '1.0', 'changefreq' => 'weekly'],
             ['loc' => route('about'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('services.index'), 'priority' => '0.9', 'changefreq' => 'monthly'],
+            ['loc' => route('marketing'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('games'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('agriculture'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('location.philippines'), 'priority' => '0.9', 'changefreq' => 'monthly'],
@@ -92,7 +93,7 @@ class SeoController extends Controller
         $md .= "- Based in: {$profile['location']['region']}, {$profile['location']['country']}\n";
         $md .= "- Building for the web since: {$profile['since']}\n";
         $md .= "- Client results: more than \$6M generated through digital marketing, funnels and automation\n";
-        $md .= '- Credentials: '.implode('; ', $profile['credentials'])."\n";
+        $md .= '- Certifications: '.collect($profile['certifications'])->map(fn (array $cert) => "{$cert['name']} ({$cert['issuer']})")->implode('; ')."\n";
         $md .= "- Speaking: HackTheNorth.PH TCON4, Tuguegarao City (2018) — \"Web Optimization Essentials\"; St. Paul University Philippines (2018)\n";
         $md .= "- Community: Co-host of the weekly Pangasinan Friday Tech Talks with the BetterGov.ph community\n";
         $md .= "- Game studio: {$profile['ventures']['games']['name']} ({$profile['ventures']['games']['url']}) — first game {$profile['game']['name']}, a free 3D Filipino strategy board game playable in the browser ({$profile['game']['url']})\n";
@@ -115,8 +116,9 @@ class SeoController extends Controller
         $md .= "## Pages\n\n";
         $md .= '- ['.$profile['name'].' — Home]('.route('home')."): Overview, services, work and FAQs\n";
         $md .= '- [About John Tugare]('.route('about')."): Biography, career timeline, speaking and credentials\n";
-        $md .= '- [Games — Dragon Scale Games]('.route('games')."): John Tugare as a game developer and Salpakan Tactics!\n";
-        $md .= '- [Agriculture — Farming & Anee.io]('.route('agriculture')."): John Tugare as a farmer and AgTech builder\n";
+        $md .= '- [Digital Marketing]('.route('marketing')."): John Tugare as a certified digital marketer and SEO, GEO & AIO specialist\n";
+        $md .= '- [Game Development — Dragon Scale Games]('.route('games')."): John Tugare as a game developer and Salpakan Tactics!\n";
+        $md .= '- [Agricultural Technology — Farming & Anee.io]('.route('agriculture')."): John Tugare as a farmer and AgTech builder\n";
         $md .= '- [Custom AI Developer in the Philippines]('.route('location.philippines')."): Working with a Philippine-based AI developer\n";
         $md .= '- [AI Developer for Southeast Asia]('.route('location.sea')."): Serving Singapore, Malaysia, Indonesia, Thailand, Vietnam and the region\n";
         $md .= '- [FAQ]('.route('faq')."): Direct answers about John Tugare and custom AI development\n";

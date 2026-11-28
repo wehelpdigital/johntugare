@@ -23,11 +23,12 @@ class PublicPagesTest extends TestCase
     public static function pages(): array
     {
         return [
-            'home' => ['/', 'Top AI Developer &amp; SEO, GEO, AIO Specialist in the Philippines'],
+            'home' => ['/', 'Top AI Developer in the Philippines'],
+            'marketing' => ['/digital-marketing', 'Top SEO, GEO &amp; AIO Specialist in the Philippines'],
             'seo service' => ['/services/seo-geo-aio', 'Top SEO, GEO &amp; AIO Specialist in the Philippines'],
             'seo insight' => ['/insights/seo-geo-aio-philippines', 'SEO vs GEO vs AIO'],
-            'games' => ['/games', 'Salpakan Tactics!'],
-            'agriculture' => ['/agriculture', 'Anee.io'],
+            'games' => ['/game-development', 'Salpakan Tactics!'],
+            'agriculture' => ['/agricultural-technology', 'Anee.io'],
             'about' => ['/about', 'About John Tugare'],
             'services' => ['/services', 'Custom AI services built for'],
             'service' => ['/services/custom-ai-development', 'Custom AI Developer in the Philippines'],
@@ -63,12 +64,25 @@ class PublicPagesTest extends TestCase
         $response->assertSee('John Tugare</strong> is a Filipino AI solutions architect', false);
         $response->assertSee('"@type":"FAQPage"', false);
         $response->assertSee('"@type":"ProfilePage"', false);
-        $response->assertSee('"@type":"VideoGame"', false);
-        $response->assertSee('Dragon Scale Games');
-        $response->assertSee('Anee.io');
-        $response->assertSee('dsg-card', false);
-        $response->assertSee('anee-card', false);
+        $response->assertSee('pillar-tab', false);
+        $response->assertSee('AI Development');
+        $response->assertSee('Digital Marketing');
+        $response->assertSee('Game Development');
+        $response->assertSee('Agricultural Technology');
         $response->assertSee('Pangasinan, Philippines');
+    }
+
+    public function test_old_pillar_urls_redirect_permanently(): void
+    {
+        $this->get('/games')->assertRedirect('/game-development')->assertStatus(301);
+        $this->get('/agriculture')->assertRedirect('/agricultural-technology')->assertStatus(301);
+    }
+
+    public function test_pillar_pages_use_their_own_themes(): void
+    {
+        $this->get('/digital-marketing')->assertOk()->assertSee('theme-marketing', false)->assertSee('Certified by');
+        $this->get('/game-development')->assertOk()->assertSee('theme-games', false)->assertSee('dsg-card', false);
+        $this->get('/agricultural-technology')->assertOk()->assertSee('theme-agri', false)->assertSee('anee-shimmer', false);
     }
 
     public function test_unknown_content_returns_not_found(): void

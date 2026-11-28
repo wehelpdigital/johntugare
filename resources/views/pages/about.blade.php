@@ -119,20 +119,11 @@
             </div>
 
             <div>
-                <x-section-heading eyebrow="Credentials">Certified &amp; trusted</x-section-heading>
-                <div class="mt-6 grid gap-5 sm:grid-cols-2">
-                    @foreach ($credentials as $credential)
-                        <article class="group card card-hover p-6" data-reveal style="--d: {{ $loop->index * 80 }}ms" data-spotlight>
-                            <span class="icon-badge icon-badge-leaf"><x-icon name="award" class="size-5" /></span>
-                            <h3 class="mt-3 font-extrabold leading-snug">{{ $credential->title }}</h3>
-                            <p class="mt-2 text-sm leading-relaxed text-ink-400">{{ $credential->description }}</p>
-                        </article>
-                    @endforeach
-                    <article class="group card card-hover p-6" data-reveal data-spotlight>
-                        <span class="icon-badge"><x-icon name="book" class="size-6" /></span>
-                        <h3 class="mt-3 font-extrabold leading-snug">{{ $profile['alumni_of'] }}</h3>
-                        <p class="mt-2 text-sm leading-relaxed text-ink-400">Home-province university in Pangasinan, Philippines.</p>
-                    </article>
+                <x-section-heading eyebrow="Certifications">Certified digital marketer</x-section-heading>
+                <x-certifications :cols="2" class="mt-6" />
+                <div class="card mt-4 flex items-center gap-4 p-5" data-reveal>
+                    <span class="icon-badge"><x-icon name="book" class="size-5" /></span>
+                    <span><span class="block font-extrabold text-white">{{ $profile['alumni_of'] }}</span><span class="block text-sm text-ink-400">Home-province university in Pangasinan, Philippines.</span></span>
                 </div>
 
                 <div class="card mt-5 overflow-hidden" data-reveal>

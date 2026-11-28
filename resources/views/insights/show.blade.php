@@ -22,7 +22,7 @@
             <article class="max-w-3xl">
                 <div class="flex flex-wrap items-center gap-4 border-y border-white/[0.07] py-5 text-sm font-semibold text-ink-400" data-reveal>
                     <span class="flex items-center gap-3">
-                        <span class="logo-mark size-9 text-xs" aria-hidden="true">JT</span>
+                        <x-logo-mark class="size-9" />
                         <span>By <a href="{{ route('about') }}" rel="author" class="font-extrabold text-white hover:text-sun-500">John Tugare</a></span>
                     </span>
                     @if ($post->published_at)
@@ -55,7 +55,7 @@
 
             <aside class="space-y-4 lg:sticky lg:top-24 lg:self-start">
                 <div class="card p-5" data-reveal="right">
-                    <span class="logo-mark" aria-hidden="true">JT</span>
+                    <x-logo-mark class="size-11" />
                     <p class="mt-3 font-extrabold text-white">John Tugare</p>
                     <p class="mt-1 text-sm font-bold text-sun-500">AI Solutions Architect · Philippines</p>
                     <p class="mt-4 text-sm leading-relaxed text-ink-300">{{ config('profile.short_bio') }}</p>

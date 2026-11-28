@@ -11,7 +11,7 @@
         <div class="absolute inset-0 bg-dots opacity-60"></div>
         <div @class(['glow -right-10 -top-10 size-40', 'bg-leaf-500/30' => $isLeaf, 'bg-sun-500/25' => ! $isLeaf])></div>
         <div class="glow -bottom-16 left-6 size-32 bg-ember-500/15"></div>
-        <div class="absolute inset-x-6 bottom-0 top-6 rounded-t-lg border border-b-0 border-white/10 bg-ink-900/85 shadow-2xl transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:-translate-y-1.5 sm:inset-x-8 sm:top-8">
+        <div class="absolute inset-x-6 bottom-0 top-12 rounded-t-lg border border-b-0 border-white/10 bg-ink-900/85 shadow-2xl transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:-translate-y-1.5 sm:inset-x-8 sm:top-12">
             <div class="flex items-center gap-1.5 border-b border-white/10 px-3 py-2">
                 <span class="size-2 rounded-full bg-ember-500/80"></span>
                 <span class="size-2 rounded-full bg-sun-500/80"></span>
