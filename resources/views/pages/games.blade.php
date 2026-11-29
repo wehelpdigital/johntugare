@@ -60,6 +60,10 @@
         >
             Games made to be <span class="hl-bar">played together.</span>
 
+            <x-slot:mark>
+                <x-brand.dragonscale-mark-animated class="w-full" />
+            </x-slot:mark>
+
             <x-slot:actions>
                 <a href="{{ $game['play_url'] }}" class="btn btn-accent btn-lg" target="_blank" rel="noopener"><x-icon name="play" /> Play Salpakan Tactics!</a>
                 <a href="{{ $studio['url'] }}" class="btn btn-ghost btn-lg" target="_blank" rel="noopener">Dragon Scale Games <x-icon name="external" /></a>
