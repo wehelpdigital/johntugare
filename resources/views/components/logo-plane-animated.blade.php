@@ -7,13 +7,14 @@
     <g class="plane-fly">
         <g class="plane-float">
         <g transform="translate(46 4) scale(1.15)">
-            <path d="M3 28 60 5 37 59 30 43 21 51 25 36Z" fill="#0b0d1a" opacity=".22" transform="translate(-2.2 3.2)" stroke="#0b0d1a" stroke-opacity=".22" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="3"/>
+            <g transform="translate(32 32) scale(.95) translate(-32 -32) translate(1.5 -.5)">
+            <path d="M3 28 60 5 37 59 30 43 21 51 25 36Z" fill="#0b0d1a" stroke="#0b0d1a" stroke-width="5" stroke-linejoin="round" transform="translate(-1.6 2.4)"/>
+            <path d="M3 28 60 5 37 59 30 43 21 51 25 36Z" fill="#0b0d1a" stroke="#0b0d1a" stroke-width="5" stroke-linejoin="round"/>
             <path d="M3 28 60 5 25 36Z" fill="url(#{{ $uid }}-y)"/>
             <path d="M25 36 60 5 30 43Z" fill="url(#{{ $uid }}-p)"/>
             <path d="M30 43 60 5 37 59Z" fill="url(#{{ $uid }}-o)"/>
             <path d="M25 36 30 43 21 51Z" fill="#141629"/>
-            <g fill="none" stroke="#0b0d1a" stroke-opacity=".7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="miter"><path d="M25 36 60 5"/><path d="M30 43 60 5"/><path d="M25 36 30 43"/></g>
-            <path d="M3 28 60 5 37 59 30 43 21 51 25 36Z" fill="none" stroke="#0b0d1a" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="3"/>
+            </g>
         </g>
         </g>
     </g>
