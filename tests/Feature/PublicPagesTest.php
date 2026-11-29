@@ -72,6 +72,17 @@ class PublicPagesTest extends TestCase
         $response->assertSee('Pangasinan, Philippines');
     }
 
+    public function test_favicons_are_versioned_so_browsers_refresh_them(): void
+    {
+        $version = substr(md5_file(public_path('favicon.svg')), 0, 8);
+
+        $this->get('/')
+            ->assertOk()
+            ->assertSee('favicon.svg?v='.$version, false)
+            ->assertSee('favicon.ico?v='.$version, false)
+            ->assertSee('apple-touch-icon.png?v='.$version, false);
+    }
+
     public function test_old_pillar_urls_redirect_permanently(): void
     {
         $this->get('/games')->assertRedirect('/game-development')->assertStatus(301);

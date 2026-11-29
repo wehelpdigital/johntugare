@@ -8,5 +8,6 @@
     <path d="M25 36 60 5 30 43Z" fill="url(#{{ $uid }}-p)"/>
     <path d="M30 43 60 5 37 59Z" fill="url(#{{ $uid }}-o)"/>
     <path d="M25 36 30 43 21 51Z" fill="#141629"/>
-    <g fill="none" stroke="#141629" stroke-opacity=".35" stroke-width=".8" stroke-linejoin="round"><path d="M25 36 60 5"/><path d="M30 43 60 5"/></g>
+    <g fill="none" stroke="#0b0d1a" stroke-opacity=".55" stroke-width="1" stroke-linejoin="round"><path d="M25 36 60 5"/><path d="M30 43 60 5"/><path d="M25 36 30 43"/></g>
+    <path d="M3 28 60 5 37 59 30 43 21 51 25 36Z" fill="none" stroke="#0b0d1a" stroke-width="2.2" stroke-linejoin="round"/>
 </svg>

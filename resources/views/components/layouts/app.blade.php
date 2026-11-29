@@ -11,6 +11,7 @@
     'modified' => null,
 ])
 @php
+    $iconVersion = substr((string) md5_file(public_path('favicon.svg')), 0, 8);
     $profile = config('profile');
     $title = $title ?: $profile['name'].' — '.$profile['positioning'];
     $fullTitle = str_contains($title, $profile['name']) ? $title : $title.' | '.$profile['name'];
@@ -74,11 +75,11 @@
     <link rel="author" href="{{ route('about') }}">
     <link rel="alternate" type="text/markdown" href="{{ route('llms') }}" title="{{ $profile['name'] }} — llms.txt">
     <link rel="sitemap" type="application/xml" href="{{ route('sitemap') }}">
-    <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="48x48">
-    <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('favicon-32x32.png') }}">
-    <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
-    <link rel="manifest" href="{{ asset('site.webmanifest') }}">
+    <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}?v={{ $iconVersion }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('favicon-32x32.png') }}?v={{ $iconVersion }}">
+    <link rel="icon" href="{{ asset('favicon.ico') }}?v={{ $iconVersion }}" sizes="48x48">
+    <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}?v={{ $iconVersion }}">
+    <link rel="manifest" href="{{ asset('site.webmanifest') }}?v={{ $iconVersion }}">
     <meta name="theme-color" content="#ffffff">
     <meta name="color-scheme" content="light">
 
