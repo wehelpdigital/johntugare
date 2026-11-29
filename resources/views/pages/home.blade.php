@@ -44,6 +44,10 @@
     >
         I help build <span class="hl-bar">custom AI innovation</span> for your business.
 
+        <x-slot:mark>
+            <x-logo-plane-animated class="plane-hero w-full" />
+        </x-slot:mark>
+
         <x-slot:actions>
             <a href="{{ route('contact', ['service' => 'Custom AI Development']) }}" class="btn btn-primary btn-lg">Start a project <x-icon name="arrow-right" /></a>
             <a href="#ai-services" class="btn btn-ghost btn-lg">View AI services</a>

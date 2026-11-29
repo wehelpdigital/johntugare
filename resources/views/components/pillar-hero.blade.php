@@ -17,12 +17,17 @@
                 <p class="badge-accent hero-fade" style="--d: .05s"><x-icon :name="$badgeIcon" /> {{ $badge }}</p>
             @endif
 
-            <h1 id="{{ $id }}" @class(['mt-5' => $badge])>
-                @if ($kicker)
-                    <span class="hero-fade block text-xs font-bold uppercase tracking-[0.16em] text-ink-500" style="--d: .1s">{{ $kicker }}</span>
-                @endif
-                <span class="h-display hero-fade mt-3 block" style="--d: .18s">{{ $slot }}</span>
-            </h1>
+            <div @class(['mt-5' => $badge, 'flex items-center gap-3 sm:gap-5' => isset($mark)])>
+                @isset($mark)
+                    <div class="hero-fade w-14 shrink-0 sm:w-20 lg:w-24" style="--d: .1s">{{ $mark }}</div>
+                @endisset
+                <h1 id="{{ $id }}" class="min-w-0">
+                    @if ($kicker)
+                        <span class="hero-fade block text-xs font-bold uppercase tracking-[0.16em] text-ink-500" style="--d: .1s">{{ $kicker }}</span>
+                    @endif
+                    <span class="h-display hero-fade mt-3 block" style="--d: .18s">{{ $slot }}</span>
+                </h1>
+            </div>
 
             @if ($lead)
                 <p class="text-lead hero-fade mt-4 max-w-xl" style="--d: .3s">{{ $lead }}</p>

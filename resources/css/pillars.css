@@ -94,10 +94,10 @@
     .pillar-tab--leaf { --tab-c: #86b556; --tab-t: #3d6823; }
 
     /* Pillar accents ------------------------------------------------------ */
-    .accent-sun { --accent: #f1c40f; --accent-heading: #a98200; --accent-text: #8a6a00; --accent-ink: #0b0d1a; }
-    .accent-ember { --accent: #f4a24a; --accent-heading: #d9730d; --accent-text: #b45309; --accent-ink: #0b0d1a; }
-    .accent-pink { --accent: #ff6b98; --accent-heading: #e0306a; --accent-text: #c2185b; --accent-ink: #0b0d1a; }
-    .accent-leaf { --accent: #93c160; --accent-heading: #4f8a2a; --accent-text: #3d6823; --accent-ink: #0b0d1a; }
+    .accent-sun { --accent-gradient: linear-gradient(95deg, #f2a900 0%, #f7871d 58%, #ec5f1c 100%); --accent: #f1c40f; --accent-heading: #a98200; --accent-text: #8a6a00; --accent-ink: #0b0d1a; }
+    .accent-ember { --accent-gradient: linear-gradient(95deg, #f5a000 0%, #f07a1a 50%, #e2485f 100%); --accent: #f4a24a; --accent-heading: #d9730d; --accent-text: #b45309; --accent-ink: #0b0d1a; }
+    .accent-pink { --accent-gradient: linear-gradient(95deg, #f7871d 0%, #ff5c8f 55%, #c2185b 100%); --accent: #ff6b98; --accent-heading: #e0306a; --accent-text: #c2185b; --accent-ink: #0b0d1a; }
+    .accent-leaf { --accent-gradient: linear-gradient(95deg, #e0a800 0%, #7cc04a 55%, #3f8a2a 100%); --accent: #93c160; --accent-heading: #4f8a2a; --accent-text: #3d6823; --accent-ink: #0b0d1a; }
 
     .text-accent { color: var(--accent-text, var(--color-sun-700)); }
 
@@ -465,4 +465,22 @@
 
 @media (prefers-reduced-motion: reduce) {
     .web-shot-img { animation: none !important; transition: none !important; }
+}
+
+/* Animated paper plane beside the home headline: glides in on a dashed flight path, then hovers. */
+.plane-hero { display: block; width: 100%; height: auto; overflow: visible; }
+.plane-fly { transform-box: fill-box; transform-origin: 50% 50%; animation: plane-in 1.3s var(--ease-out-expo) 0.25s both; }
+.plane-float { transform-box: fill-box; transform-origin: 50% 50%; animation: plane-float 6s ease-in-out 1.6s infinite; }
+.plane-trail { animation: trail-in 1s ease-out 0.5s both, trail-flow 1.4s linear 0.5s infinite; }
+.plane-spark { transform-box: fill-box; transform-origin: 50% 50%; animation: spark-pop 2.4s ease-in-out 1.4s infinite both; }
+.plane-hero:hover .plane-float { animation-duration: 1.6s; }
+
+@keyframes plane-in { from { opacity: 0; transform: translate(-45%, 45%) rotate(-12deg) scale(0.7); } to { opacity: 1; transform: none; } }
+@keyframes plane-float { 0%, 100% { transform: translate(0, 0) rotate(0deg); } 50% { transform: translate(3%, -6%) rotate(-3deg); } }
+@keyframes trail-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes trail-flow { to { stroke-dashoffset: -16; } }
+@keyframes spark-pop { 0%, 100% { opacity: 0.35; transform: scale(0.6); } 50% { opacity: 1; transform: scale(1.15); } }
+
+@media (prefers-reduced-motion: reduce) {
+    .plane-fly, .plane-float, .plane-trail, .plane-spark { animation: none !important; opacity: 1; }
 }
