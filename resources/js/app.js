@@ -440,6 +440,51 @@ function initContactForm() {
     });
 }
 
+/* ------------------------------------------- video testimonials carousel */
+function initVideoCarousels() {
+    $$('[data-video-carousel]').forEach((root) => {
+        const track = $('[data-vt-track]', root);
+        if (!track) return;
+        const cards = $$('.vt-card', track);
+        const dots = $$('[data-vt-dots] span', root);
+        const prev = $('[data-vt-prev]', root);
+        const next = $('[data-vt-next]', root);
+
+        const step = () => (cards[0]?.getBoundingClientRect().width || 280) + 16;
+        const update = () => {
+            const max = track.scrollWidth - track.clientWidth - 2;
+            if (prev) prev.disabled = track.scrollLeft <= 2;
+            if (next) next.disabled = track.scrollLeft >= max;
+            const index = Math.min(Math.round(track.scrollLeft / step()), dots.length - 1);
+            dots.forEach((dot, i) => dot.classList.toggle('is-active', i === index));
+        };
+        prev?.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: reduceMotion ? 'auto' : 'smooth' }));
+        next?.addEventListener('click', () => track.scrollBy({ left: step(), behavior: reduceMotion ? 'auto' : 'smooth' }));
+        track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+        window.addEventListener('resize', update);
+        update();
+
+        cards.forEach((card) => {
+            const video = $('video', card);
+            const play = $('[data-vt-play]', card);
+            play?.addEventListener('click', () => {
+                video.controls = true;
+                video.play();
+            });
+            video?.addEventListener('play', () => {
+                card.classList.add('is-playing');
+                cards.forEach((other) => {
+                    if (other !== card) $('video', other)?.pause();
+                });
+            });
+            video?.addEventListener('ended', () => {
+                card.classList.toggle('is-playing', false);
+                video.controls = false;
+            });
+        });
+    });
+}
+
 /* ------------------------------------------------------------ boot */
 function boot() {
     document.documentElement.classList.add('hero-ready');
@@ -456,6 +501,7 @@ function boot() {
     initRotators();
     initClocks();
     initContactForm();
+    initVideoCarousels();
 }
 
 if (document.readyState === 'loading') {

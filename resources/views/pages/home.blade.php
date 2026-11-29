@@ -24,6 +24,8 @@
         ['4', 'Professional certifications'],
     ];
 
+    $hasVideoTestimonials = count(config('profile.video_testimonials', [])) > 0;
+
     $schema = [
         Schema::page('ProfilePage', $pageTitle, $pageDescription, route('home')),
         Schema::faqPage($faqs, route('home')),
@@ -155,8 +157,11 @@
         </div>
     </section>
 
+    {{-- ================================================ VIDEO TESTIMONIALS --}}
+    <x-video-testimonials class="section-alt" />
+
     {{-- ====================================================== WHO + CERTS --}}
-    <section class="section section-alt" aria-labelledby="who-title">
+    <section @class(['section', 'section-alt' => ! $hasVideoTestimonials]) aria-labelledby="who-title">
         <div class="container-x grid gap-4 lg:grid-cols-12">
             <div class="card p-6 sm:p-8 lg:col-span-7" data-reveal data-spotlight>
                 <p class="eyebrow">Who is John Tugare?</p>
@@ -175,7 +180,7 @@
     </section>
 
     {{-- ============================================================ FAQ --}}
-    <section class="section" aria-labelledby="faq-title">
+    <section @class(['section', 'section-alt' => $hasVideoTestimonials]) aria-labelledby="faq-title">
         <div class="container-x grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:gap-12">
             <div class="lg:sticky lg:top-24 lg:self-start">
                 <x-section-heading id="faq-title" eyebrow="FAQ" lead="Direct answers about John Tugare and custom AI development.">

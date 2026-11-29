@@ -97,6 +97,14 @@ return [
     ],
 
     /*
+    | Video testimonials shown in the home-page carousel (hidden while empty). Each entry:
+    | ['src' => 'videos/testimonials/x.mp4', 'poster' => 'videos/testimonials/x.jpg',
+    |  'aspect' => '9/16', 'duration' => 'PT45S', 'uploaded' => 'YYYY-MM-DD'].
+    | Speakers introduce themselves in the videos, so no names are listed here.
+    */
+    'video_testimonials' => [],
+
+    /*
     | Websites John designed and developed. Shown as a showcase only — they are deliberately
     | not linked from this site.
     */
