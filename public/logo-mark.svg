@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<defs><linearGradient id="jt-y" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd84d"/><stop offset=".6" stop-color="#f6c218"/><stop offset="1" stop-color="#e2a400"/></linearGradient><linearGradient id="jt-o" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9a548"/><stop offset=".55" stop-color="#f28c28"/><stop offset="1" stop-color="#c9600f"/></linearGradient><linearGradient id="jt-p" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7aa5"/><stop offset="1" stop-color="#d93a6c"/></linearGradient><filter id="jt-s" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2"/></filter></defs>
-<path d="M3 28 60 5 37 59 30 43 21 51 25 36Z" fill="#141629" opacity=".28" transform="translate(-2.5 3.5)" filter="url(#jt-s)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="geometricPrecision">
+<defs><linearGradient id="jt-y" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd84d"/><stop offset=".6" stop-color="#f6c218"/><stop offset="1" stop-color="#e2a400"/></linearGradient><linearGradient id="jt-o" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9a548"/><stop offset=".55" stop-color="#f28c28"/><stop offset="1" stop-color="#c9600f"/></linearGradient><linearGradient id="jt-p" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7aa5"/><stop offset="1" stop-color="#d93a6c"/></linearGradient></defs>
+<path d="M3 28 60 5 37 59 30 43 21 51 25 36Z" fill="#0b0d1a" opacity=".22" transform="translate(-2.2 3.2)" stroke="#0b0d1a" stroke-opacity=".22" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="3"/>
 <path d="M3 28 60 5 25 36Z" fill="url(#jt-y)"/>
 <path d="M25 36 60 5 30 43Z" fill="url(#jt-p)"/>
 <path d="M30 43 60 5 37 59Z" fill="url(#jt-o)"/>
 <path d="M25 36 30 43 21 51Z" fill="#141629"/>
-<g fill="none" stroke="#0b0d1a" stroke-opacity=".55" stroke-width="1" stroke-linejoin="round"><path d="M25 36 60 5"/><path d="M30 43 60 5"/><path d="M25 36 30 43"/></g>
-<path d="M3 28 60 5 37 59 30 43 21 51 25 36Z" fill="none" stroke="#0b0d1a" stroke-width="2.2" stroke-linejoin="round"/>
+<g fill="none" stroke="#0b0d1a" stroke-opacity=".7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="miter"><path d="M25 36 60 5"/><path d="M30 43 60 5"/><path d="M25 36 30 43"/></g>
+<path d="M3 28 60 5 37 59 30 43 21 51 25 36Z" fill="none" stroke="#0b0d1a" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="3"/>
 </svg>
