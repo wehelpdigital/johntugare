@@ -94,10 +94,10 @@
     .pillar-tab--leaf { --tab-c: #86b556; --tab-t: #3d6823; }
 
     /* Pillar accents ------------------------------------------------------ */
-    .accent-sun { --accent: #f1c40f; --accent-text: #8a6a00; --accent-ink: #0b0d1a; }
-    .accent-ember { --accent: #f4a24a; --accent-text: #b45309; --accent-ink: #0b0d1a; }
-    .accent-pink { --accent: #ff6b98; --accent-text: #c2185b; --accent-ink: #0b0d1a; }
-    .accent-leaf { --accent: #93c160; --accent-text: #3d6823; --accent-ink: #0b0d1a; }
+    .accent-sun { --accent: #f1c40f; --accent-heading: #a98200; --accent-text: #8a6a00; --accent-ink: #0b0d1a; }
+    .accent-ember { --accent: #f4a24a; --accent-heading: #d9730d; --accent-text: #b45309; --accent-ink: #0b0d1a; }
+    .accent-pink { --accent: #ff6b98; --accent-heading: #e0306a; --accent-text: #c2185b; --accent-ink: #0b0d1a; }
+    .accent-leaf { --accent: #93c160; --accent-heading: #4f8a2a; --accent-text: #3d6823; --accent-ink: #0b0d1a; }
 
     .text-accent { color: var(--accent-text, var(--color-sun-700)); }
 

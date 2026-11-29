@@ -15,7 +15,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" :schema="$schema">
     <x-page-hero eyebrow="Contact" :crumbs="[['Contact', null]]" lead="Tell me what you want AI to do for your business. I’ll reply personally with honest next steps — including when custom AI isn’t the right move.">
-        Let’s talk about <span class="text-sun-700">your project</span>
+        Let’s talk about <span class="hl-bar">your project</span>
     </x-page-hero>
 
     <section class="relative pb-12" aria-label="Contact form">

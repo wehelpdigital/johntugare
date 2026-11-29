@@ -29,7 +29,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" :schema="$schema">
     <x-page-hero eyebrow="Philippines" :crumbs="[['Custom AI Developer Philippines', null]]" lead="A Filipino AI solutions architect building custom AI for Filipino businesses — with the local context, languages and payment realities that generic AI vendors miss.">
-        Custom AI developer in the <span class="text-sun-700">Philippines</span>
+        Custom AI developer in the <span class="hl-bar">Philippines</span>
         <x-slot:actions>
             <a href="{{ route('contact') }}" class="btn btn-primary btn-lg">Start a project <x-icon name="arrow-right" /></a>
             <a href="{{ route('services.index') }}" class="btn btn-ghost btn-lg">View services</a>

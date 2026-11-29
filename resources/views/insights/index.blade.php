@@ -20,7 +20,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" :schema="$schema">
     <x-page-hero eyebrow="Insights" :crumbs="[['Insights', null]]" lead="Straight answers on custom AI, AI business development and building technology for the Philippines and Southeast Asia.">
-        Notes from the <span class="text-sun-700">field</span>
+        Notes from the <span class="hl-bar">field</span>
     </x-page-hero>
 
     <section class="relative pb-12" aria-label="Articles">

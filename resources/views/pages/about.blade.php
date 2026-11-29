@@ -19,7 +19,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" type="profile" :schema="$schema">
     <x-page-hero eyebrow="About John Tugare" :crumbs="[['About', null]]" lead="AI developer, game developer and farmer from Pangasinan, Philippines — building custom AI for businesses, games for players and Anee.io for Filipino farmers.">
-        I build <span class="text-sun-700">AI, games &amp; farm tech</span>
+        I build <span class="hl-bar">AI, games &amp; farm tech</span>
     </x-page-hero>
 
     {{-- Bio --}}

@@ -173,7 +173,7 @@
                 <div class="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
                     <div>
                         <p class="eyebrow" data-reveal>Results</p>
-                        <h2 id="mk-results-title" class="h-section mt-3" data-reveal style="--d: 60ms">More than <span class="text-sun-700">$<span data-count="6">6</span>M</span> driven for clients</h2>
+                        <h2 id="mk-results-title" class="h-section mt-3" data-reveal style="--d: 60ms">More than <span class="hl-bar">$<span data-count="6">6</span>M</span> driven for clients</h2>
                     </div>
                     <p class="text-lead" data-reveal style="--d: 120ms">Through WeHelp Digital and freelance engagements — funnels, paid media, SEO and automation measured against bookings and sales.</p>
                 </div>

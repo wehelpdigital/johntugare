@@ -19,7 +19,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" :schema="$schema">
     <x-page-hero eyebrow="Frequently asked questions" :crumbs="[['FAQ', null]]" lead="Direct answers about John Tugare, custom AI development and AI business development in the Philippines and Southeast Asia.">
-        Questions, <span class="text-sun-700">answered</span>
+        Questions, <span class="hl-bar">answered</span>
     </x-page-hero>
 
     <section class="relative pb-12" aria-label="FAQ">

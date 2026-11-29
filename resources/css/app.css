@@ -209,15 +209,8 @@
     .hl-leaf { color: var(--color-leaf-700); }
     .hl-ember { color: var(--color-ember-700); }
 
-    /* Accent words in a heading: a quiet highlighter stroke in the accent colour. */
-    .hl-bar {
-        color: inherit;
-        background-image: linear-gradient(transparent 62%, color-mix(in srgb, var(--accent, var(--color-sun-500)) 42%, transparent) 62%);
-        padding-inline: 0.04em;
-        -webkit-box-decoration-break: clone;
-        box-decoration-break: clone;
-    }
-
+    /* Accent words in a heading: coloured text in a heading-safe shade of the accent. */
+    .hl-bar { color: var(--accent-heading, #a98200); }
     .text-stroke {
         color: transparent;
         -webkit-text-stroke: 1.2px rgb(20 22 41 / 0.13);

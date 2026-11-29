@@ -13,7 +13,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" :schema="$schema">
     <x-page-hero eyebrow="Services" :crumbs="[['Services', null]]" lead="Six focused services that take your business from “we should do something with AI” to AI that is live, trusted and paying for itself.">
-        Custom AI services built for <span class="text-sun-700">revenue</span>
+        Custom AI services built for <span class="hl-bar">revenue</span>
         <x-slot:actions>
             <a href="{{ route('contact') }}" class="btn btn-primary btn-lg">Start a project <x-icon name="arrow-up-right" /></a>
             <a href="#all-services" class="btn btn-ghost btn-lg">Browse services</a>

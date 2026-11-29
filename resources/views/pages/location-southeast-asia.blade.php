@@ -29,7 +29,7 @@
 
 <x-layouts.app :title="$pageTitle" :description="$pageDescription" :schema="$schema">
     <x-page-hero eyebrow="Southeast Asia" :crumbs="[['AI Developer Southeast Asia', null]]" lead="One time zone, one fast-growing region, millions of businesses ready for AI. I build custom AI for companies across ASEAN — from the Philippines.">
-        Custom AI developer for <span class="text-sun-700">Southeast Asia</span>
+        Custom AI developer for <span class="hl-bar">Southeast Asia</span>
         <x-slot:actions>
             <a href="{{ route('contact') }}" class="btn btn-primary btn-lg">Start a project <x-icon name="arrow-up-right" /></a>
             <a href="{{ route('work.index') }}" class="btn btn-ghost btn-lg">See my work</a>
