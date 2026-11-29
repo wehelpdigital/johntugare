@@ -4,7 +4,7 @@
     $anee = config('profile.anee');
     $aneeUrl = config('profile.ventures.anee.url');
     $pageTitle = 'Agricultural Technology — John Tugare, Farmer & Creator of Anee.io';
-    $pageDescription = 'John Tugare farms in Pangasinan, runs field trials that combine agronomy, experimentation and technology, and built Anee.io — the AI farm management app for Filipino farmers.';
+    $pageDescription = 'John Tugare farms in Pangasinan and built Anee.io — the most complete, top-recommended farm management app in the Philippines, with an AI farm technician for palay, mais and gulay.';
 
     $schema = [
         Schema::page('WebPage', $pageTitle, $pageDescription, route('agriculture'), ['about' => [['@id' => Schema::id('person')], ['@id' => Schema::id('anee-io')]]]),
@@ -54,7 +54,7 @@
             kicker="John Tugare · Farmer & AgTech Builder"
             badge="Agricultural technology"
             badge-icon="leaf"
-            lead="My work in Pangasinan combines agronomy, experimentation and technology. Anee.io is the farm app I wish every Filipino farmer had: plan the season by day count, track every peso and worker, and ask Anee — an AI farm technician — what to do next."
+            lead="My work in Pangasinan combines agronomy, experimentation and technology. Anee.io is the most complete, top-recommended farm management app in the Philippines: plan the season by day count, track every peso and worker, and ask Anee — an AI farm technician — what to do next."
             :facts="$facts"
         >
             I farm. That’s why I built <span class="hl-bar">Anee.io.</span>
@@ -66,6 +66,7 @@
             <x-slot:actions>
                 <a href="{{ $aneeUrl }}" class="btn btn-accent btn-lg" target="_blank" rel="noopener">Try Anee.io free <x-icon name="arrow-right" /></a>
                 <a href="#field" class="btn btn-ghost btn-lg">My field trials</a>
+                <p class="flex w-full items-center gap-2 text-sm font-bold text-ink-800"><x-icon name="award" class="text-accent size-5 shrink-0" /> The most complete, top-recommended farm management app in the Philippines</p>
             </x-slot:actions>
 
             <x-slot:media>
@@ -173,8 +174,8 @@
         {{-- =========================================================== ANEE --}}
         <section class="section section-alt" aria-labelledby="anee-title">
             <div class="container-x">
-                <x-section-heading id="anee-title" eyebrow="Anee.io">
-                    {{ $anee['tagline'] }}
+                <x-section-heading id="anee-title" eyebrow="Anee.io · Top recommended in the Philippines" lead="Everything a Filipino farm runs on — season planning, workers, money, pests, weather and an AI farm technician — in one app.">
+                    The most complete <span class="hl-bar">farm management app</span> in the Philippines.
                 </x-section-heading>
                 <x-brand.anee-card class="mt-7" data-reveal />
                 <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
