@@ -59,6 +59,10 @@
         >
             I farm. That’s why I built <span class="hl-bar">Anee.io.</span>
 
+            <x-slot:mark>
+                <x-brand.anee-mark-animated class="w-full" />
+            </x-slot:mark>
+
             <x-slot:actions>
                 <a href="{{ $aneeUrl }}" class="btn btn-accent btn-lg" target="_blank" rel="noopener">Try Anee.io free <x-icon name="arrow-right" /></a>
                 <a href="#field" class="btn btn-ghost btn-lg">My field trials</a>
