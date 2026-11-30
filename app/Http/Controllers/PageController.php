@@ -59,6 +59,13 @@ class PageController extends Controller
         ]);
     }
 
+    public function workWithMe(): View
+    {
+        return view('pages.work-with-john', [
+            'faqs' => $this->pick(Content::faqs(), 'key', ['why-one-partner-for-ai-marketing-training', 'do-i-need-all-three', 'what-does-working-with-john-look-like', 'cost', 'work-outside-philippines', 'how-to-start']),
+        ]);
+    }
+
     public function about(): View
     {
         return view('pages.about', [

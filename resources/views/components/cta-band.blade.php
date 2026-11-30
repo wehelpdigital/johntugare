@@ -17,6 +17,9 @@
                     <a href="{{ config('profile.social.linkedin') }}" class="btn btn-ghost btn-lg" target="_blank" rel="noopener me">
                         <x-icon name="linkedin" /> Connect on LinkedIn
                     </a>
+                    @unless (request()->routeIs('work-with-me'))
+                        <a href="{{ route('work-with-me') }}" class="link-arrow">How I build, grow &amp; teach <x-icon name="arrow-right" /></a>
+                    @endunless
                 </div>
             </div>
         </div>

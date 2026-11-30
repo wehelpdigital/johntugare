@@ -30,6 +30,7 @@ class PublicPagesTest extends TestCase
             'games' => ['/game-development', 'Salpakan Tactics!'],
             'agriculture' => ['/agricultural-technology', 'Anee.io'],
             'speaking' => ['/resource-speaker', 'Resource Speaker'],
+            'work with john' => ['/work-with-john', 'Build. Grow.'],
             'about' => ['/about', 'About John Tugare'],
             'services' => ['/services', 'Custom AI services built for'],
             'service' => ['/services/custom-ai-development', 'Custom AI Developer in the Philippines'],
@@ -101,6 +102,20 @@ class PublicPagesTest extends TestCase
             ->assertSee('Microsoft Certified IT Professional (MCITP)')
             ->assertSee('images/certs/adslevelup.png', false)
             ->assertDontSee('Keap certified');
+    }
+
+    public function test_work_with_john_links_the_pillars_without_changing_their_search_targets(): void
+    {
+        $this->get('/work-with-john')->assertOk()
+            ->assertSee('<title>Work with John Tugare — AI Consultant, Growth Marketer &amp; Trainer for Businesses</title>', false)
+            ->assertSee('href="'.route('marketing').'"', false)
+            ->assertSee('href="'.route('speaking').'"', false)
+            ->assertSee('Why work with one partner for AI development, marketing and training?');
+
+        $this->get('/')->assertOk()
+            ->assertSee('<title>John Tugare — Top Custom AI Systems Developer in the Philippines &amp; Southeast Asia</title>', false)
+            ->assertSee('href="'.route('work-with-me').'"', false);
+        $this->get('/digital-marketing')->assertOk()->assertSee('<title>Digital Marketing — Top SEO, GEO &amp; AIO Specialist in the Philippines | John Tugare</title>', false);
     }
 
     public function test_old_pillar_urls_redirect_permanently(): void

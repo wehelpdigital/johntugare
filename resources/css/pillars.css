@@ -672,3 +672,69 @@
     .talk-line, .talk-chart i { transform: none; }
 }
 
+/* Work with John: animated Build -> Grow -> Teach -> Results flow. */
+.bgt-flow { display: grid; gap: 1.6rem; }
+@media (min-width: 768px) { .bgt-flow { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; } }
+.bgt-node {
+    --c: #f1c40f;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1.25rem 1rem;
+    border-radius: 1rem;
+    background: var(--color-paper);
+    border: 1px solid rgb(20 22 41 / 0.1);
+    animation: bgt-glow 6s ease-in-out infinite;
+    animation-delay: calc(var(--i) * 1.2s);
+}
+.bgt-node:nth-child(2) { --c: #f28c28; }
+.bgt-node:nth-child(3) { --c: #8b7bff; }
+.bgt-result { --c: #7cc04a; }
+.bgt-icon { display: grid; place-items: center; width: 3.2rem; height: 3.2rem; border-radius: 0.9rem; background: color-mix(in srgb, var(--c) 18%, transparent); color: color-mix(in srgb, var(--c) 70%, #141629); }
+.bgt-label { margin-top: 0.7rem; font-weight: 800; font-size: 1.05rem; color: var(--color-ink-950); }
+.bgt-sub { margin-top: 0.15rem; font-size: 0.8rem; color: var(--color-ink-500); }
+/* Connectors: vertical on phones, horizontal from md, with a flowing dash. */
+.bgt-node:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    width: 3px;
+    height: 1.6rem;
+    transform: translateX(-50%);
+    background: repeating-linear-gradient(to bottom, var(--c) 0 6px, transparent 6px 11px);
+    background-size: 100% 22px;
+    animation: bgt-flow-v 0.8s linear infinite;
+}
+@media (min-width: 768px) {
+    .bgt-node:not(:last-child)::after {
+        left: 100%;
+        top: 50%;
+        width: 1.25rem;
+        height: 3px;
+        transform: translateY(-50%);
+        background: repeating-linear-gradient(to right, var(--c) 0 6px, transparent 6px 11px);
+        background-size: 22px 100%;
+        animation-name: bgt-flow-h;
+    }
+}
+.bgt-bars { display: flex; align-items: flex-end; gap: 0.3rem; height: 3.2rem; }
+.bgt-bars i { width: 0.6rem; height: var(--h); border-radius: 0.2rem 0.2rem 0 0; background: linear-gradient(to top, #7cc04a, #f1c40f); transform-origin: bottom; animation: bgt-bar 6s ease-out infinite; animation-delay: calc(3.4s + var(--j) * 0.12s); }
+
+@keyframes bgt-glow {
+    0%, 30%, 100% { border-color: rgb(20 22 41 / 0.1); box-shadow: none; transform: none; }
+    8%, 20% { border-color: var(--c); box-shadow: 0 14px 30px -18px var(--c); transform: translateY(-3px); }
+}
+@keyframes bgt-flow-v { to { background-position: 0 22px; } }
+@keyframes bgt-flow-h { to { background-position: 22px 0; } }
+@keyframes bgt-bar { 0%, 2% { transform: scaleY(0.15); } 18%, 80% { transform: scaleY(1); } 100% { transform: scaleY(0.15); } }
+
+.wwj-featured { border-color: rgb(241 196 15 / 0.6); box-shadow: 0 18px 40px -26px rgb(241 196 15 / 0.7); }
+.wwj-tag { position: absolute; top: 1rem; right: 1rem; padding: 0.2rem 0.6rem; border-radius: 999px; background: var(--color-sun-500); color: var(--color-ink-950); font-size: 0.7rem; font-weight: 800; }
+
+@media (prefers-reduced-motion: reduce) {
+    .bgt-node, .bgt-node::after, .bgt-bars i { animation: none !important; }
+}
+

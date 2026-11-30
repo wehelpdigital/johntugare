@@ -14,6 +14,7 @@ Route::get('/digital-marketing', [PageController::class, 'marketing'])->name('ma
 Route::get('/game-development', [PageController::class, 'games'])->name('games');
 Route::get('/agricultural-technology', [PageController::class, 'agriculture'])->name('agriculture');
 Route::get('/resource-speaker', [PageController::class, 'speaking'])->name('speaking');
+Route::get('/work-with-john', [PageController::class, 'workWithMe'])->name('work-with-me');
 Route::permanentRedirect('/games', '/game-development');
 Route::permanentRedirect('/agriculture', '/agricultural-technology');
 Route::get('/faq', [PageController::class, 'faq'])->name('faq');

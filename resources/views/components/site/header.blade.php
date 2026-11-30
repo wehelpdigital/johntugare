@@ -33,7 +33,7 @@
         </nav>
 
         <div class="flex items-center gap-3">
-            <a href="{{ route('contact') }}" class="btn btn-primary btn-sm hidden sm:inline-flex">Let’s talk <x-icon name="arrow-up-right" /></a>
+            <a href="{{ route('work-with-me') }}" class="btn btn-primary btn-sm hidden sm:inline-flex">Work with me <x-icon name="arrow-up-right" /></a>
             <button type="button" class="menu-toggle lg:hidden" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
                 <span class="sr-only">Open menu</span>
                 <span class="burger" aria-hidden="true"><i></i><i></i></span>
@@ -43,7 +43,7 @@
 
     <div id="mobile-menu" class="mobile-menu lg:hidden" data-mobile-menu hidden>
         <nav aria-label="Mobile">
-            @foreach (array_merge($links, [['FAQ', route('faq'), 'faq', 'FAQ'], ['Contact', route('contact'), 'contact', 'Contact']]) as [$label, $url, $pattern, $title])
+            @foreach (array_merge($links, [['Work with me', route('work-with-me'), 'work-with-me', 'Work with John'], ['FAQ', route('faq'), 'faq', 'FAQ'], ['Contact', route('contact'), 'contact', 'Contact']]) as [$label, $url, $pattern, $title])
                 <a href="{{ $url }}" class="mobile-link" style="--i: {{ $loop->index }}" @if (request()->routeIs($pattern)) aria-current="page" @endif>
                     {{ $title }} <x-icon name="arrow-right" class="size-5 text-sun-700" />
                 </a>

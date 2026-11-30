@@ -36,7 +36,7 @@
             <nav aria-label="Footer — explore">
                 <h2 class="text-xs font-extrabold uppercase tracking-[0.2em] text-sun-700">Explore</h2>
                 <ul class="mt-4 space-y-2 text-sm font-semibold">
-                    @foreach ([['AI Development', route('home')], ['Digital Marketing', route('marketing')], ['Game Development', route('games')], ['Agricultural Technology', route('agriculture')], ['Resource Speaker', route('speaking')], ['About John', route('about')], ['Work', route('work.index')], ['Insights', route('insights.index')], ['FAQ', route('faq')], ['Contact', route('contact')]] as [$label, $url])
+                    @foreach ([['AI Development', route('home')], ['Digital Marketing', route('marketing')], ['Game Development', route('games')], ['Agricultural Technology', route('agriculture')], ['Resource Speaker', route('speaking')], ['Work with John', route('work-with-me')], ['About John', route('about')], ['Work', route('work.index')], ['Insights', route('insights.index')], ['FAQ', route('faq')], ['Contact', route('contact')]] as [$label, $url])
                         <li><a href="{{ $url }}" class="text-ink-600 transition-colors hover:text-sun-700">{{ $label }}</a></li>
                     @endforeach
                 </ul>

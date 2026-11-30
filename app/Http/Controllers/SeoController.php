@@ -39,6 +39,7 @@ class SeoController extends Controller
             ['loc' => route('games'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('agriculture'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('speaking'), 'priority' => '0.8', 'changefreq' => 'monthly'],
+            ['loc' => route('work-with-me'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('location.philippines'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('location.sea'), 'priority' => '0.9', 'changefreq' => 'monthly'],
             ['loc' => route('work.index'), 'priority' => '0.8', 'changefreq' => 'monthly'],
@@ -123,6 +124,7 @@ class SeoController extends Controller
         $md .= '- [Game Development — Dragon Scale Games]('.route('games')."): John Tugare as a game developer and Salpakan Tactics!\n";
         $md .= '- [Agricultural Technology — Farming & Anee.io]('.route('agriculture')."): John Tugare as a farmer and AgTech builder\n";
         $md .= '- [Resource Speaker]('.route('speaking')."): John Tugare as a resource speaker and trainer — talk topics, formats and past engagements\n";
+        $md .= '- [Work with John]('.route('work-with-me')."): One partner to build custom AI, market it and train the team — the Build, Grow, Teach method, proof and ways to start\n";
         $md .= '- [Custom AI Developer in the Philippines]('.route('location.philippines')."): Working with a Philippine-based AI developer\n";
         $md .= '- [AI Developer for Southeast Asia]('.route('location.sea')."): Serving Singapore, Malaysia, Indonesia, Thailand, Vietnam and the region\n";
         $md .= '- [FAQ]('.route('faq')."): Direct answers about John Tugare and custom AI development\n";
