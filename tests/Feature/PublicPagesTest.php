@@ -70,6 +70,8 @@ class PublicPagesTest extends TestCase
         $response->assertSee('Game Development');
         $response->assertSee('Agricultural Technology');
         $response->assertSee('Pangasinan, Philippines');
+        $response->assertSee('Years building for the web');
+        $response->assertDontSee('Building for the web since');
     }
 
     public function test_favicons_are_versioned_so_browsers_refresh_them(): void

@@ -18,10 +18,13 @@
         ['rocket', 'Scale', 'Train your team, track results, expand to the next workflow.'],
     ];
 
+    $yearsBuilding = now()->year - config('profile.since');
+    $certificationCount = count(config('profile.certifications'));
+
     $facts = [
-        ['2013', 'Building for the web since'],
+        ['<span data-count="'.$yearsBuilding.'">'.$yearsBuilding.'</span>+', 'Years building for the web'],
         ['$<span data-count="6">6</span>M+', 'Client results driven'],
-        ['4', 'Professional certifications'],
+        [$certificationCount.'+', 'Professional certifications'],
     ];
 
     $hasVideoTestimonials = count(config('profile.video_testimonials', [])) > 0;
@@ -166,7 +169,7 @@
             <div class="card p-6 sm:p-8 lg:col-span-7" data-reveal data-spotlight>
                 <p class="eyebrow">Who is John Tugare?</p>
                 <h2 id="who-title" class="h-section mt-3">An AI developer who <span class="hl-bar">speaks business</span>.</h2>
-                <p class="mt-4 text-[0.95rem] leading-relaxed text-ink-600"><strong class="font-extrabold text-ink-950">John Tugare</strong> is a Filipino AI solutions architect, custom AI developer and AI business developer from Pangasinan, Philippines. He has been building for the web since 2013 and is a certified digital marketer whose campaigns drove more than $6M in client results — so the AI he builds is tied to revenue, not demos. He also runs Dragon Scale Games and built Anee.io for Filipino farmers.</p>
+                <p class="mt-4 text-[0.95rem] leading-relaxed text-ink-600"><strong class="font-extrabold text-ink-950">John Tugare</strong> is a Filipino AI solutions architect, custom AI developer and AI business developer from Pangasinan, Philippines. He has been building for the web for {{ now()->year - config('profile.since') }}+ years and is a certified digital marketer whose campaigns drove more than $6M in client results — so the AI he builds is tied to revenue, not demos. He also runs Dragon Scale Games and built Anee.io for Filipino farmers.</p>
                 <div class="mt-5 flex flex-wrap gap-3">
                     <a href="{{ route('about') }}" class="btn btn-ghost btn-sm">More about John <x-icon name="arrow-right" /></a>
                     <a href="{{ config('profile.social.linkedin') }}" class="btn btn-ghost btn-sm" target="_blank" rel="noopener me"><x-icon name="linkedin" /> LinkedIn</a>

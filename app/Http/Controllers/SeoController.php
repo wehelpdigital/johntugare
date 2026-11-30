@@ -93,7 +93,7 @@ class SeoController extends Controller
         $md .= "- Known for: {$profile['positioning']}\n";
         $md .= "- Clients: businesses worldwide, with a focus on the Philippines and Southeast Asia\n";
         $md .= "- Based in: {$profile['location']['region']}, {$profile['location']['country']}\n";
-        $md .= "- Building for the web since: {$profile['since']}\n";
+        $md .= '- Building for the web: '.(now()->year - $profile['since'])." years (since {$profile['since']})\n";
         $md .= "- Client results: more than \$6M generated through digital marketing, funnels and automation\n";
         $md .= '- Certifications: '.collect($profile['certifications'])->map(fn (array $cert) => "{$cert['name']} ({$cert['issuer']})")->implode('; ')."\n";
         $md .= "- Speaking: HackTheNorth.PH TCON4, Tuguegarao City (2018) — \"Web Optimization Essentials\"; St. Paul University Philippines (2018)\n";

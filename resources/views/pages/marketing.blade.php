@@ -18,10 +18,12 @@
         ['bot', 'Automation & CRM', 'Infusionsoft (Keap) and email automation that nurtures every lead.', route('contact', ['service' => 'AI Marketing, Funnels & Performance Ads'])],
     ];
 
+    $yearsInDigital = now()->year - config('profile.since');
+
     $facts = [
         ['$<span data-count="6">6</span>M+', 'Client results driven'],
-        ['4', 'Marketing certifications'],
-        ['2013', 'In digital since'],
+        [count(config('profile.certifications')).'+', 'Marketing certifications'],
+        ['<span data-count="'.$yearsInDigital.'">'.$yearsInDigital.'</span>+', 'Years in digital'],
     ];
 
     $schema = [

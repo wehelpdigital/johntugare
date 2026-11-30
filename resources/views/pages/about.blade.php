@@ -3,7 +3,7 @@
 
     $profile = config('profile');
     $pageTitle = 'About John Tugare — AI Solutions Architect & Custom AI Developer, Philippines';
-    $pageDescription = 'Meet John Tugare: Filipino AI solutions architect, custom AI developer, coach and speaker from Pangasinan building custom AI innovation for businesses across Southeast Asia since 2013.';
+    $pageDescription = 'Meet John Tugare: Filipino AI solutions architect, custom AI developer, coach and speaker from Pangasinan with '.(now()->year - config('profile.since')).'+ years building for the web — custom AI innovation for businesses worldwide.';
 
     $schema = [
         Schema::page('ProfilePage', $pageTitle, $pageDescription, route('about'), ['dateCreated' => '2026-11-28']),

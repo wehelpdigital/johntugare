@@ -269,7 +269,7 @@ return [
     ],
 
     'stats' => [
-        ['value' => 13, 'prefix' => '', 'suffix' => '+', 'label' => 'Years building for the web', 'note' => 'Websites, apps, SaaS and games since 2013'],
+        ['value' => (int) date('Y') - 2013, 'prefix' => '', 'suffix' => '+', 'label' => 'Years building for the web', 'note' => 'Websites, apps, SaaS and games since 2013'],
         ['value' => 6, 'prefix' => '$', 'suffix' => 'M+', 'label' => 'Results driven for clients', 'note' => 'Through funnels, ads and automation'],
         ['value' => 222, 'prefix' => '', 'suffix' => '', 'label' => 'Power-up cards in my game', 'note' => 'Salpakan Tactics! by Dragon Scale Games'],
         ['value' => 229, 'prefix' => '', 'suffix' => '', 'label' => 'Pests & diseases Anee knows', 'note' => 'The AI farm app I built for farmers'],

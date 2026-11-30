@@ -41,7 +41,7 @@
             <div class="prose-jt" data-reveal>
                 <h2 id="ph-why-title">Why Philippine businesses work with John Tugare</h2>
                 <p>The Philippines is one of the most exciting AI markets in Asia: a mobile-first population, a huge customer-service and BPO industry, fast-growing e-commerce, and millions of small businesses that still run on spreadsheets, chat threads and manual follow-up. The opportunity is enormous — but only if AI is built for how Filipino businesses actually operate.</p>
-                <p>I am <strong>John Tugare</strong>, a <strong>custom AI developer and AI business developer</strong> based in Pangasinan. I have been building websites, web applications and SaaS platforms since 2013, and I’ve run the performance marketing behind more than <strong>$6M in client results</strong>. That combination is what makes the AI I build practical: it is designed around revenue, bookings and hours saved, not demos.</p>
+                <p>I am <strong>John Tugare</strong>, a <strong>custom AI developer and AI business developer</strong> based in Pangasinan. I have been building websites, web applications and SaaS platforms for {{ now()->year - config('profile.since') }}+ years, and I’ve run the performance marketing behind more than <strong>$6M in client results</strong>. That combination is what makes the AI I build practical: it is designed around revenue, bookings and hours saved, not demos.</p>
                 <h3>Built for the local reality</h3>
                 <ul>
                     <li><strong>English, Filipino and Taglish</strong> — assistants and agents tested on real local customer messages.</li>
@@ -65,7 +65,7 @@
                 <div class="card p-5" data-reveal="right" style="--d: 100ms">
                     <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-700">At a glance</h2>
                     <ul class="mt-3 space-y-3 text-[0.95rem] text-ink-800">
-                        <li class="flex gap-3"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-700" stroke="2.6" /> Building for the web since 2013</li>
+                        <li class="flex gap-3"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-700" stroke="2.6" /> {{ now()->year - config('profile.since') }}+ years building for the web</li>
                         <li class="flex gap-3"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-700" stroke="2.6" /> $6M+ in client results</li>
                         <li class="flex gap-3"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-700" stroke="2.6" /> Google, DigitalMarketer &amp; Meta certified</li>
                         <li class="flex gap-3"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-700" stroke="2.6" /> Speaker &amp; coach</li>
