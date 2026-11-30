@@ -453,6 +453,7 @@ function initVideoCarousels() {
         const step = () => (cards[0]?.getBoundingClientRect().width || 280) + 16;
         const update = () => {
             const max = track.scrollWidth - track.clientWidth - 2;
+            root.classList.toggle('vt-static', max <= 0);
             if (prev) prev.disabled = track.scrollLeft <= 2;
             if (next) next.disabled = track.scrollLeft >= max;
             const index = Math.min(Math.round(track.scrollLeft / step()), dots.length - 1);

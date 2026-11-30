@@ -103,7 +103,11 @@ return [
     |  'aspect' => '9/16', 'duration' => 'PT45S', 'uploaded' => 'YYYY-MM-DD'].
     | Speakers introduce themselves in the videos, so no names are listed here.
     */
-    'video_testimonials' => [],
+    'video_testimonials' => [
+        ['src' => 'videos/testimonials/testimonial-1.mp4', 'poster' => 'videos/testimonials/testimonial-1.jpg', 'aspect' => '16/9', 'duration' => 'PT1M43S', 'uploaded' => '2026-11-30'],
+        ['src' => 'videos/testimonials/testimonial-2.mp4', 'poster' => 'videos/testimonials/testimonial-2.jpg', 'aspect' => '9/16', 'duration' => 'PT2M36S', 'uploaded' => '2026-11-30'],
+        ['src' => 'videos/testimonials/testimonial-3.mp4', 'poster' => 'videos/testimonials/testimonial-3.jpg', 'aspect' => '16/9', 'duration' => 'PT1M43S', 'uploaded' => '2026-11-30'],
+    ],
 
     /*
     | Websites John designed and developed. Shown as a showcase only — they are deliberately

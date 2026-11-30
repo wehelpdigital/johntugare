@@ -23,6 +23,14 @@ class VideoTestimonialsTest extends TestCase
         $this->get('/')->assertOk()->assertDontSee('data-video-carousel', false);
     }
 
+    public function test_the_configured_testimonial_videos_exist(): void
+    {
+        foreach (config('profile.video_testimonials') as $video) {
+            $this->assertFileExists(public_path($video['src']));
+            $this->assertFileExists(public_path($video['poster']));
+        }
+    }
+
     public function test_the_home_page_shows_a_click_to_play_carousel_with_video_schema(): void
     {
         config(['profile.video_testimonials' => [
@@ -35,7 +43,6 @@ class VideoTestimonialsTest extends TestCase
         $response->assertSee('data-video-carousel', false);
         $response->assertSee('videos/testimonials/one.mp4', false);
         $response->assertSee('data-vt-next', false);
-        $response->assertSee('--fit: contain', false);
         $response->assertSee('"@type":"VideoObject"', false);
         $response->assertDontSee(' autoplay', false);
     }

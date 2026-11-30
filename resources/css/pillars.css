@@ -549,7 +549,7 @@
 .vt-track {
     display: grid;
     grid-auto-flow: column;
-    grid-auto-columns: minmax(15rem, 18rem);
+    grid-auto-columns: minmax(15.5rem, 20rem);
     gap: 1rem;
     overflow-x: auto;
     overscroll-behavior-x: contain;
@@ -561,25 +561,40 @@
 .vt-card {
     position: relative;
     scroll-snap-align: start;
-    aspect-ratio: 9 / 16;
-    max-height: 32rem;
+    aspect-ratio: 4 / 5;
     overflow: hidden;
     border-radius: 1rem;
     background: var(--color-ink-950);
     border: 1px solid rgb(20 22 41 / 0.1);
     box-shadow: 0 16px 34px -24px rgb(20 22 41 / 0.45);
 }
-.vt-video { width: 100%; height: 100%; object-fit: var(--fit, cover); display: block; background: var(--color-ink-950); }
+/* Idle cards are filled edge to edge (speakers sit centre frame); once playing, the full frame shows. */
+.vt-video { width: 100%; height: 100%; object-fit: cover; display: block; background: var(--color-ink-950); }
+.vt-card.is-playing .vt-video { object-fit: contain; }
 .vt-play {
     position: absolute;
     inset: 0;
-    display: grid;
-    place-items: center;
-    background: linear-gradient(to top, rgb(11 13 26 / 0.45), transparent 55%);
-    color: var(--color-ink-950);
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 0.9rem;
+    background: linear-gradient(to top, rgb(11 13 26 / 0.55), transparent 45%);
 }
-.vt-play svg { width: 3.4rem; height: 3.4rem; padding: 0.95rem 0.8rem 0.95rem 1.1rem; border-radius: 999px; background: var(--color-sun-500); box-shadow: 0 10px 24px -10px rgb(11 13 26 / 0.6); transition: transform 0.25s var(--ease-out-expo); }
-.vt-play:hover svg, .vt-play:focus-visible svg { transform: scale(1.08); }
+.vt-play span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.55rem 0.95rem 0.55rem 0.7rem;
+    border-radius: 999px;
+    background: var(--color-sun-500);
+    color: var(--color-ink-950);
+    font-size: 0.85rem;
+    font-weight: 800;
+    box-shadow: 0 10px 24px -10px rgb(11 13 26 / 0.6);
+    transition: transform 0.25s var(--ease-out-expo);
+}
+.vt-play svg { width: 1.1rem; height: 1.1rem; }
+.vt-play:hover span, .vt-play:focus-visible span { transform: translateY(-2px); }
 .vt-card.is-playing .vt-play { display: none; }
 .vt-nav {
     display: grid;
@@ -595,5 +610,6 @@
 .vt-nav:hover { border-color: rgb(20 22 41 / 0.4); background: var(--color-mist); }
 .vt-nav:disabled { opacity: 0.35; cursor: default; }
 .vt-dots { display: flex; justify-content: center; gap: 0.4rem; margin-top: 1rem; }
+.vt-static .vt-nav, .vt-static .vt-dots { display: none; }
 .vt-dots span { width: 0.5rem; height: 0.5rem; border-radius: 999px; background: rgb(20 22 41 / 0.18); transition: width 0.3s var(--ease-out-expo), background-color 0.3s; }
 .vt-dots span.is-active { width: 1.5rem; background: var(--color-sun-500); }

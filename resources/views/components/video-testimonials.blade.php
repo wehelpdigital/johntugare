@@ -2,13 +2,6 @@
 {{-- Carousel of client video testimonials. Renders nothing until at least one video is configured. --}}
 @if (count($videos))
     @php
-        // Every card keeps a portrait frame; landscape videos are letterboxed inside it.
-        $videos = collect($videos)->values()->map(function (array $video): array {
-            [$width, $height] = array_map('floatval', explode('/', $video['aspect'] ?? '9/16') + [1 => 1]);
-
-            return $video + ['fit' => $width > $height ? 'contain' : 'cover'];
-        })->all();
-
         $videoSchema = collect($videos)->values()->map(fn (array $video, int $i) => [
             '@context' => 'https://schema.org',
             '@type' => 'VideoObject',
@@ -36,12 +29,12 @@
 
             <ul class="vt-track mt-7" data-vt-track aria-label="Video testimonials">
                 @foreach ($videos as $video)
-                    <li class="vt-card" style="--fit: {{ $video['fit'] }}; --d: {{ $loop->index * 70 }}ms" data-reveal>
+                    <li class="vt-card" style="--d: {{ $loop->index * 70 }}ms" data-reveal>
                         <video class="vt-video" preload="none" playsinline poster="{{ asset($video['poster']) }}" aria-label="Client testimonial {{ $loop->iteration }} of {{ $loop->count }}">
                             <source src="{{ asset($video['src']) }}" type="video/mp4">
                         </video>
                         <button type="button" class="vt-play" data-vt-play aria-label="Play testimonial {{ $loop->iteration }}">
-                            <x-icon name="play" class="size-6" />
+                            <span><x-icon name="play" /> Watch</span>
                         </button>
                     </li>
                 @endforeach
