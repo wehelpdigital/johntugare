@@ -2,8 +2,8 @@
     use App\Support\Schema;
 
     $profile = config('profile');
-    $pageTitle = 'John Tugare — Top AI Developer in the Philippines | AI Development for Business';
-    $pageDescription = 'John Tugare is a top AI developer and AI business developer in the Philippines, building custom AI systems, AI agents and automation for businesses across Southeast Asia.';
+    $pageTitle = 'John Tugare — Top Custom AI Systems Developer in the Philippines & Southeast Asia';
+    $pageDescription = 'John Tugare is a top custom AI systems developer for businesses in the Philippines and Southeast Asia — building custom AI systems, AI agents and automation for clients worldwide.';
 
     $benefits = [
         ['zap', 'Answers in seconds, 24/7', 'Every inquiry is answered, qualified and routed instantly — nights, weekends and holidays included.'],
@@ -41,7 +41,7 @@
         kicker="John Tugare · Top AI Developer in the Philippines"
         badge="AI Development for Business"
         badge-icon="cpu"
-        lead="Custom AI systems, AI agents and automation that make businesses across the Philippines and Southeast Asia faster, better and more profitable."
+        lead="Custom AI systems, AI agents and automation that make businesses worldwide faster, better and more profitable."
         :facts="$facts"
     >
         I help build <span class="hl-bar">custom AI innovation</span> for your business.

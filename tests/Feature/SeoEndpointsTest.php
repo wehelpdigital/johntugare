@@ -46,7 +46,8 @@ class SeoEndpointsTest extends TestCase
         $response->assertOk();
         $response->assertHeader('Content-Type', 'text/markdown; charset=UTF-8');
         $response->assertSee('# John Tugare', false);
-        $response->assertSee('Top AI Business Developer & Custom AI Developer in the Philippines', false);
+        $response->assertSee('Top Custom AI Systems Developer for Businesses in the Philippines & Southeast Asia', false);
+        $response->assertSee('building custom AI systems for businesses worldwide', false);
         $response->assertSee(route('services.show', 'ai-agents-automation'), false);
         $response->assertSee('## Games', false);
         $response->assertSee('Salpakan Tactics!', false);

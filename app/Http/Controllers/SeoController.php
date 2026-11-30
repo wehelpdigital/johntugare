@@ -86,10 +86,12 @@ class SeoController extends Controller
 
         $md = "# {$profile['name']}\n\n";
         $md .= "> {$profile['entity_summary']}\n\n";
-        $md .= "{$profile['name']} is a Filipino {$profile['identity']}. For businesses he positions himself as a {$profile['positioning']}, serving clients across Southeast Asia (".implode(', ', $profile['areas_served']).") from {$profile['location']['region']}, {$profile['location']['country']} ({$profile['location']['timezone']}).\n\n";
+        $md .= "{$profile['name']} is a Filipino {$profile['identity']}. He is a {$profile['positioning']} ({$profile['location']['region']}, {$profile['location']['country']}, {$profile['location']['timezone']}), focused on the Philippines and Southeast Asia (".implode(', ', $profile['areas_served']).") and building custom AI systems for businesses worldwide.\n\n";
         $md .= "## Key facts\n\n";
         $md .= "- Name: {$profile['name']}\n";
         $md .= '- Roles: '.implode(', ', $profile['job_titles'])."\n";
+        $md .= "- Known for: {$profile['positioning']}\n";
+        $md .= "- Clients: businesses worldwide, with a focus on the Philippines and Southeast Asia\n";
         $md .= "- Based in: {$profile['location']['region']}, {$profile['location']['country']}\n";
         $md .= "- Building for the web since: {$profile['since']}\n";
         $md .= "- Client results: more than \$6M generated through digital marketing, funnels and automation\n";

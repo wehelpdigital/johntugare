@@ -12,7 +12,7 @@ return [
         'period' => 'Present',
         'title' => 'AI Solutions Architect & Custom AI Developer',
         'organization' => 'Independent',
-        'description' => 'Building custom AI innovation for businesses across the Philippines and Southeast Asia — AI strategy, custom AI applications, AI agents, automation and AI-powered platforms.',
+        'description' => 'Building custom AI innovation for businesses worldwide — AI strategy, custom AI applications, AI agents, automation and AI-powered platforms.',
         'sort_order' => 1,
     ],
     [

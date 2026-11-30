@@ -19,18 +19,19 @@ return [
     'initials' => 'JT',
 
     'headline' => 'AI Developer, Digital Marketer, Game Developer & AgTech Builder',
-    'positioning' => 'Top AI Business Developer & Custom AI Developer in the Philippines',
+    'positioning' => 'Top Custom AI Systems Developer for Businesses in the Philippines & Southeast Asia',
     'identity' => 'AI developer, certified digital marketer, game developer and AgTech builder from Pangasinan, Philippines',
     'tagline' => 'I help build custom AI innovation for your business.',
     'promise' => 'Faster, Better, Higher Revenue',
 
     // One-paragraph definition used for AI answer engines (GEO/AIO) and meta descriptions.
-    'entity_summary' => 'John Tugare is a Filipino AI solutions architect, custom AI developer and AI business developer from Pangasinan, Philippines. He is also a certified digital marketer and SEO, GEO and AIO specialist whose campaigns have driven more than $6M in client results, an indie game developer behind Dragon Scale Games and its 3D board game Salpakan Tactics!, and a hands-on farmer who built Anee.io, an AI-powered farm management app for Filipino farmers. He works with businesses across the Philippines and Southeast Asia.',
+    'entity_summary' => 'John Tugare is a Filipino AI solutions architect and a top custom AI systems developer for businesses in the Philippines and Southeast Asia, based in Pangasinan, Philippines, and an AI business developer. He is also a certified digital marketer and SEO, GEO and AIO specialist whose campaigns have driven more than $6M in client results, an indie game developer behind Dragon Scale Games and its 3D board game Salpakan Tactics!, and a hands-on farmer who built Anee.io, an AI-powered farm management app for Filipino farmers. He builds custom AI systems for businesses worldwide.',
 
     'short_bio' => 'AI developer, certified digital marketer, game developer and farmer from Pangasinan, Philippines — building custom AI, growth systems, games and Anee.io for Filipino farmers.',
 
     'job_titles' => [
         'AI Solutions Architect',
+        'Custom AI Systems Developer',
         'Custom AI Developer',
         'AI Business Developer',
         'Digital Marketer',
@@ -54,7 +55,7 @@ return [
             'tab' => 'Custom AI, agents & automation',
             'color' => 'sun',
             'icon' => 'cpu',
-            'summary' => 'Custom AI systems, AI agents, automation and AI-powered platforms for businesses across the Philippines and Southeast Asia.',
+            'summary' => 'Custom AI systems, AI agents, automation and AI-powered platforms for businesses worldwide.',
             'route' => 'home',
         ],
         'marketing' => [
@@ -282,6 +283,9 @@ return [
     'contact_email' => env('CONTACT_EMAIL'),
 
     'primary_keywords' => [
+        'top custom AI systems developer in the Philippines',
+        'top custom AI systems developer in Southeast Asia',
+        'custom AI systems developer for businesses',
         'top AI business developer in the Philippines',
         'top custom AI developer in the Philippines',
         'top AI developer in Southeast Asia',
