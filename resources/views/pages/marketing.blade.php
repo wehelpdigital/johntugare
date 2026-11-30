@@ -22,7 +22,7 @@
 
     $facts = [
         ['$<span data-count="6">6</span>M+', 'Client results driven'],
-        [count(config('profile.certifications')).'+', 'Marketing certifications'],
+        [count(config('profile.certifications')), 'Professional certifications'],
         ['<span data-count="'.$yearsInDigital.'">'.$yearsInDigital.'</span>+', 'Years in digital'],
     ];
 
@@ -62,7 +62,7 @@
                     <figcaption class="hero-caption">
                         <span>
                             <span class="block text-sm font-bold text-ink-950">John Tugare</span>
-                            <span class="block text-xs text-ink-500">Google, Meta, DigitalMarketer &amp; Keap certified</span>
+                            <span class="block text-xs text-ink-500">Google, DigitalMarketer, Yoast &amp; Meta-ads certified</span>
                         </span>
                         <span class="icon-badge size-9"><x-icon name="award" class="size-4" /></span>
                     </figcaption>
@@ -162,8 +162,8 @@
         {{-- ================================================ CERTIFICATIONS --}}
         <section class="section" aria-labelledby="mk-certs-title">
             <div class="container-x">
-                <x-section-heading id="mk-certs-title" eyebrow="Certifications" lead="Certified across the platforms that drive most of the region’s online growth.">
-                    Certified by <span class="hl-bar">Google, Meta, DigitalMarketer &amp; Keap</span>
+                <x-section-heading id="mk-certs-title" eyebrow="Certifications" lead="11 certifications across search, social, e-commerce, analytics and Meta ads — including AdsLevelUp and New Skills Academy for Facebook and Instagram advertising.">
+                    Certified by <span class="hl-bar">Google, Microsoft, DigitalMarketer &amp; Yoast</span>
                 </x-section-heading>
                 <x-certifications class="mt-7" />
             </div>

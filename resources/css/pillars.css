@@ -209,6 +209,20 @@
 
     .cert-seal svg { width: 1.2rem; height: 1.2rem; }
 
+    .cert-logo {
+        display: grid;
+        place-items: center;
+        flex-shrink: 0;
+        width: 2.9rem;
+        height: 2.9rem;
+        border-radius: 0.7rem;
+        background: #fff;
+        border: 1px solid rgb(20 22 41 / 0.1);
+        box-shadow: 0 6px 14px -10px rgb(20 22 41 / 0.35);
+    }
+
+    .cert-logo img { width: 1.85rem; height: 1.85rem; object-fit: contain; }
+
     /* Games: Salpakan board graphic ----------------------------------------- */
     .dsg-board {
         display: grid;

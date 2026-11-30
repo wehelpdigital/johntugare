@@ -158,7 +158,7 @@ return [
         'results' => [
             'More than $6M in results generated for clients',
             'Booking-focused funnels and campaigns',
-            'Certified across Google, Meta and DigitalMarketer',
+            'Certified by Google, DigitalMarketer, Yoast, AdsLevelUp and New Skills Academy',
             'Growth systems clients could keep running',
         ],
         'features' => ['Funnels and landing pages', 'Meta and Google Ads', 'SEO', 'Email automation', 'Conversion optimisation'],

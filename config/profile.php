@@ -91,10 +91,17 @@ return [
     ],
 
     'certifications' => [
-        ['name' => 'Google Certified Partner & Professional', 'issuer' => 'Google', 'icon' => 'search', 'description' => 'Google Ads, search and measurement.'],
-        ['name' => 'DigitalMarketer Certified Partner', 'issuer' => 'DigitalMarketer', 'icon' => 'target', 'description' => 'Customer value journey, funnels and growth frameworks.'],
-        ['name' => 'Certified Meta Ads Specialist & Media Buyer', 'issuer' => 'AdsLevelUp', 'icon' => 'trending', 'description' => 'Facebook and Instagram advertising and media buying.'],
-        ['name' => 'Infusionsoft (Keap) Developer & Specialist', 'issuer' => 'Keap', 'icon' => 'bot', 'description' => 'CRM, funnels and email marketing automation.'],
+        ['name' => 'Google Mobile Sites Certification', 'issuer' => 'Google', 'logo' => 'images/certs/google.svg', 'description' => 'Fast, mobile-friendly websites that convert.'],
+        ['name' => 'Google IQ Certification', 'issuer' => 'Google', 'logo' => 'images/certs/google.svg', 'description' => 'Google individual qualification (IQ).'],
+        ['name' => 'Microsoft Certified IT Professional (MCITP)', 'issuer' => 'Microsoft', 'logo' => 'images/certs/microsoft.svg', 'description' => 'IT infrastructure, servers and systems administration.'],
+        ['name' => 'Analytics & Data Mastery', 'issuer' => 'DigitalMarketer', 'logo' => 'images/certs/digitalmarketer.png', 'description' => 'Marketing analytics, KPIs and data-driven decisions.'],
+        ['name' => 'Certified E-commerce Marketing Specialist', 'issuer' => 'DigitalMarketer', 'logo' => 'images/certs/digitalmarketer.png', 'description' => 'Online store growth: traffic, conversion and repeat sales.'],
+        ['name' => 'Certified Social Media Marketing Specialist', 'issuer' => 'DigitalMarketer', 'logo' => 'images/certs/digitalmarketer.png', 'description' => 'Social media strategy, content and community growth.'],
+        ['name' => 'Yoast SEO Certified', 'issuer' => 'Yoast', 'logo' => 'images/certs/yoast.svg', 'description' => 'Search engine optimisation with Yoast SEO.'],
+        ['name' => 'Yoast Local SEO Certified', 'issuer' => 'Yoast', 'logo' => 'images/certs/yoast.svg', 'description' => 'Ranking local businesses in maps and local search.'],
+        ['name' => 'Yoast All-Around SEO Certified', 'issuer' => 'Yoast', 'logo' => 'images/certs/yoast.svg', 'description' => 'Technical SEO, content and site structure, end to end.'],
+        ['name' => 'Certified Meta Ads Specialist & Media Buyer', 'issuer' => 'AdsLevelUp', 'logo' => 'images/certs/adslevelup.png', 'description' => 'Facebook and Instagram advertising and media buying.'],
+        ['name' => 'Facebook Advertising Certification', 'issuer' => 'New Skills Academy', 'logo' => 'images/certs/new-skills-academy.png', 'description' => 'Facebook ad campaigns, targeting and optimisation.'],
     ],
 
     /*
@@ -266,9 +273,7 @@ return [
     ],
 
     'credentials' => [
-        'Google Certified Partner & Professional',
-        'DigitalMarketer Certified Partner',
-        'Certified Meta Ads Specialist & Media Buyer',
+        '11 professional certifications (Google, Microsoft, DigitalMarketer, Yoast, AdsLevelUp, New Skills Academy)',
         'Infusionsoft (Keap) Developer & Specialist',
     ],
 

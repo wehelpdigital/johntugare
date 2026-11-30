@@ -67,7 +67,7 @@ return [
         'key' => 'does-john-tugare-do-digital-marketing',
         'group' => 'about',
         'question' => 'Does John Tugare do digital marketing?',
-        'answer' => 'Yes. John Tugare is a certified digital marketer: a Google Certified Partner and Professional, a DigitalMarketer Certified Partner, a certified Meta Ads specialist and media buyer, and an Infusionsoft (Keap) developer and specialist. Through WeHelp Digital and freelance work he has built funnels, run Meta and Google ads, delivered SEO, GEO and AIO and set up marketing automation that contributed to more than $6M in client results.',
+        'answer' => 'Yes. John Tugare is a certified digital marketer with 11 certifications: DigitalMarketer (Analytics & Data Mastery, E-commerce Marketing Specialist, Social Media Marketing Specialist), Google (Mobile Sites, Google IQ), Yoast (SEO, Local SEO, All-Around SEO), AdsLevelUp (Meta Ads Specialist & Media Buyer), New Skills Academy (Facebook Advertising) and Microsoft (MCITP). He is also an Infusionsoft (Keap) developer and specialist. Through WeHelp Digital and freelance work he has built funnels, run Meta and Google ads, delivered SEO, GEO and AIO and set up marketing automation that contributed to more than $6M in client results.',
         'show_on_home' => false,
         'sort_order' => 8,
     ],

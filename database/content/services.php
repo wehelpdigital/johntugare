@@ -278,7 +278,7 @@ MD,
         'seo_title' => 'AI Marketing & Growth Specialist in the Philippines | John Tugare',
         'seo_description' => 'AI-powered marketing by John Tugare: funnels, Meta Ads, SEO and generative engine optimization (GEO), conversion optimization and automation that has driven $6M+ in client results.',
         'body' => <<<'MD'
-Before I was building AI systems, I was building growth engines. As a Google Certified Partner, DigitalMarketer Certified Partner and certified Meta Ads specialist and media buyer, I have helped businesses **reach more people, convert faster and get more bookings** — contributing to more than **$6M in client results**.
+Before I was building AI systems, I was building growth engines. With 11 certifications from Google, DigitalMarketer, Yoast, AdsLevelUp, New Skills Academy and Microsoft, I have helped businesses **reach more people, convert faster and get more bookings** — contributing to more than **$6M in client results**.
 
 Today I combine that marketing experience with AI to move faster and test more ideas than a traditional agency can.
 
@@ -311,7 +311,7 @@ MD,
         'use_cases' => ['Lead generation', 'Booking funnels', 'Paid social', 'SEO & GEO', 'Email automation'],
         'faqs' => [
             ['q' => 'What is GEO (generative engine optimization)?', 'a' => 'Generative engine optimization is the practice of structuring your website and content so AI assistants such as ChatGPT, Google Gemini, Claude and Perplexity understand, trust and cite your brand in their answers.'],
-            ['q' => 'Do you manage paid ads?', 'a' => 'Yes. John is a certified Meta Ads specialist and media buyer and a Google Certified Partner, and has managed campaigns that contributed to more than $6M in client results.'],
+            ['q' => 'Do you manage paid ads?', 'a' => 'Yes. John is a certified Meta Ads specialist and media buyer (AdsLevelUp), holds a Facebook Advertising certification (New Skills Academy) and Google certifications, and has managed campaigns that contributed to more than $6M in client results.'],
         ],
         'keywords' => ['AI marketing Philippines', 'GEO optimization', 'Meta Ads specialist Philippines', 'funnel builder Philippines', 'AI SEO'],
         'sort_order' => 6,

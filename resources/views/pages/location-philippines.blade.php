@@ -67,7 +67,7 @@
                     <ul class="mt-3 space-y-3 text-[0.95rem] text-ink-800">
                         <li class="flex gap-3"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-700" stroke="2.6" /> {{ now()->year - config('profile.since') }}+ years building for the web</li>
                         <li class="flex gap-3"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-700" stroke="2.6" /> $6M+ in client results</li>
-                        <li class="flex gap-3"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-700" stroke="2.6" /> Google, DigitalMarketer &amp; Meta certified</li>
+                        <li class="flex gap-3"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-700" stroke="2.6" /> 11 certifications: Google, Microsoft, DigitalMarketer, Yoast &amp; more</li>
                         <li class="flex gap-3"><x-icon name="check" class="mt-0.5 size-4 shrink-0 text-leaf-700" stroke="2.6" /> Speaker &amp; coach</li>
                     </ul>
                 </div>

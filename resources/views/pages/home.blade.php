@@ -24,7 +24,7 @@
     $facts = [
         ['<span data-count="'.$yearsBuilding.'">'.$yearsBuilding.'</span>+', 'Years building for the web'],
         ['$<span data-count="6">6</span>M+', 'Client results driven'],
-        [$certificationCount.'+', 'Professional certifications'],
+        [$certificationCount, 'Professional certifications'],
     ];
 
     $hasVideoTestimonials = count(config('profile.video_testimonials', [])) > 0;
@@ -166,7 +166,7 @@
     {{-- ====================================================== WHO + CERTS --}}
     <section @class(['section', 'section-alt' => ! $hasVideoTestimonials]) aria-labelledby="who-title">
         <div class="container-x grid gap-4 lg:grid-cols-12">
-            <div class="card p-6 sm:p-8 lg:col-span-7" data-reveal data-spotlight>
+            <div class="card p-6 sm:p-8 lg:col-span-5" data-reveal data-spotlight>
                 <p class="eyebrow">Who is John Tugare?</p>
                 <h2 id="who-title" class="h-section mt-3">An AI developer who <span class="hl-bar">speaks business</span>.</h2>
                 <p class="mt-4 text-[0.95rem] leading-relaxed text-ink-600"><strong class="font-extrabold text-ink-950">John Tugare</strong> is a Filipino AI solutions architect, custom AI developer and AI business developer from Pangasinan, Philippines. He has been building for the web for {{ now()->year - config('profile.since') }}+ years and is a certified digital marketer whose campaigns drove more than $6M in client results — so the AI he builds is tied to revenue, not demos. He also runs Dragon Scale Games and built Anee.io for Filipino farmers.</p>
@@ -175,9 +175,9 @@
                     <a href="{{ config('profile.social.linkedin') }}" class="btn btn-ghost btn-sm" target="_blank" rel="noopener me"><x-icon name="linkedin" /> LinkedIn</a>
                 </div>
             </div>
-            <div class="lg:col-span-5">
+            <div class="lg:col-span-7">
                 <p class="eyebrow mb-3" data-reveal>Certifications</p>
-                <x-certifications :compact="true" :cols="1" />
+                <x-certifications :compact="true" :cols="3" />
             </div>
         </div>
     </section>

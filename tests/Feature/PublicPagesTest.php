@@ -85,6 +85,23 @@ class PublicPagesTest extends TestCase
             ->assertSee('apple-touch-icon.png?v='.$version, false);
     }
 
+    public function test_all_eleven_certifications_show_with_issuer_logos(): void
+    {
+        $certifications = config('profile.certifications');
+
+        $this->assertCount(11, $certifications);
+
+        foreach ($certifications as $certification) {
+            $this->assertFileExists(public_path($certification['logo']));
+        }
+
+        $this->get('/digital-marketing')->assertOk()
+            ->assertSee('Yoast Local SEO Certified')
+            ->assertSee('Microsoft Certified IT Professional (MCITP)')
+            ->assertSee('images/certs/adslevelup.png', false)
+            ->assertDontSee('Keap certified');
+    }
+
     public function test_old_pillar_urls_redirect_permanently(): void
     {
         $this->get('/games')->assertRedirect('/game-development')->assertStatus(301);
