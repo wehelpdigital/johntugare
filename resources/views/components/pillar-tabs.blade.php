@@ -1,5 +1,5 @@
 @props(['active' => 'ai'])
-{{-- The four call-to-action tabs: one per pillar. AI Development is the default (home). --}}
+{{-- The call-to-action tabs: one per pillar. AI Development is the default (home). --}}
 <nav class="pillar-tabs-wrap" aria-label="What John does">
     <div class="container-x">
         <ul class="pillar-tabs">

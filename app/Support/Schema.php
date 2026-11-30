@@ -162,6 +162,13 @@ class Schema
                     'occupationLocation' => ['@type' => 'Place', 'name' => 'Pangasinan, Philippines'],
                     'skills' => 'Rice farming, field trials, agronomy, farm management software',
                 ],
+                [
+                    '@type' => 'Occupation',
+                    'name' => 'Resource Speaker',
+                    'alternateName' => ['Trainer', 'Tech Talks Co-host'],
+                    'occupationLocation' => ['@type' => 'Country', 'name' => 'Philippines'],
+                    'skills' => 'Public speaking and training on AI for business, digital marketing, web optimization, game development and agricultural technology',
+                ],
             ],
             'hasCredential' => array_map(fn (array $cert) => [
                 '@type' => 'EducationalOccupationalCredential',

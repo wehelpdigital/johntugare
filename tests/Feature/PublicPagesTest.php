@@ -29,6 +29,7 @@ class PublicPagesTest extends TestCase
             'seo insight' => ['/insights/seo-geo-aio-philippines', 'SEO vs GEO vs AIO'],
             'games' => ['/game-development', 'Salpakan Tactics!'],
             'agriculture' => ['/agricultural-technology', 'Anee.io'],
+            'speaking' => ['/resource-speaker', 'Resource Speaker'],
             'about' => ['/about', 'About John Tugare'],
             'services' => ['/services', 'Custom AI services built for'],
             'service' => ['/services/custom-ai-development', 'Custom AI Developer in the Philippines'],
@@ -113,6 +114,8 @@ class PublicPagesTest extends TestCase
         $this->get('/')->assertOk()->assertSee('fact-strip', false);
         $this->get('/digital-marketing')->assertOk()->assertSee('accent-ember', false)->assertSee('fact-strip', false)->assertSee('Certified by');
         $this->get('/game-development')->assertOk()->assertSee('accent-pink', false)->assertSee('fact-strip', false)->assertSee('dsg-card', false);
+        $this->get('/resource-speaker')->assertOk()->assertSee('accent-violet', false)->assertSee('fact-strip', false)
+            ->assertSee('HackTheNorth.PH TCON4')->assertSee('Is John Tugare a resource speaker?');
         $this->get('/agricultural-technology')->assertOk()->assertSee('accent-leaf', false)->assertSee('fact-strip', false)->assertSee('anee-card', false)
             ->assertSee('most complete, top-recommended farm management app in the Philippines');
     }

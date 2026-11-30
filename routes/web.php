@@ -13,6 +13,7 @@ Route::get('/about', [PageController::class, 'about'])->name('about');
 Route::get('/digital-marketing', [PageController::class, 'marketing'])->name('marketing');
 Route::get('/game-development', [PageController::class, 'games'])->name('games');
 Route::get('/agricultural-technology', [PageController::class, 'agriculture'])->name('agriculture');
+Route::get('/resource-speaker', [PageController::class, 'speaking'])->name('speaking');
 Route::permanentRedirect('/games', '/game-development');
 Route::permanentRedirect('/agriculture', '/agricultural-technology');
 Route::get('/faq', [PageController::class, 'faq'])->name('faq');

@@ -50,6 +50,15 @@ class PageController extends Controller
         ]);
     }
 
+    public function speaking(): View
+    {
+        return view('pages.speaking', [
+            'talks' => Content::milestones('speaking'),
+            'community' => Content::milestones('community')->where('key', 'pangasinan-tech-talks')->values(),
+            'faqs' => $this->pick(Content::faqs(), 'key', ['is-john-tugare-a-resource-speaker', 'what-topics-does-john-tugare-speak-about', 'speaking-training', 'how-to-invite-john-tugare-to-speak']),
+        ]);
+    }
+
     public function about(): View
     {
         return view('pages.about', [

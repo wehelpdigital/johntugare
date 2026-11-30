@@ -1,6 +1,6 @@
 @php
     $pillars = config('profile.pillars');
-    $short = ['ai' => 'AI', 'marketing' => 'Marketing', 'games' => 'Games', 'agriculture' => 'AgTech'];
+    $short = ['ai' => 'AI', 'marketing' => 'Marketing', 'games' => 'Games', 'agriculture' => 'AgTech', 'speaking' => 'Speaking'];
     $links = [];
     foreach ($pillars as $key => $pillar) {
         $links[] = [$short[$key] ?? $pillar['label'], route($pillar['route']), $pillar['route'], $pillar['label']];
@@ -15,7 +15,7 @@
             <x-logo-mark class="size-9" />
             <span class="leading-none">
                 <span class="logo-word block">John Tugare</span>
-                <span class="mt-1 hidden text-[0.6rem] font-semibold uppercase tracking-[0.18em] text-ink-500 xl:block">AI · Marketing · Games · AgTech</span>
+                <span class="mt-1 hidden text-[0.6rem] font-semibold uppercase tracking-[0.18em] text-ink-500 xl:block">AI · Marketing · Games · AgTech · Speaking</span>
             </span>
         </a>
 
@@ -25,7 +25,7 @@
                     <li>
                         <a href="{{ $url }}" class="nav-link" title="{{ $title }}" @if (request()->routeIs($pattern)) aria-current="page" @endif>{{ $label }}</a>
                     </li>
-                    @if ($loop->iteration === 4)
+                    @if ($loop->iteration === count($pillars))
                         <li class="mx-1.5 h-4 w-px bg-ink-950/10" aria-hidden="true"></li>
                     @endif
                 @endforeach

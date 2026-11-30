@@ -88,6 +88,16 @@ return [
             'summary' => 'Hands-on farming and field trials in Pangasinan — and Anee.io, the AI farm app built from that experience.',
             'route' => 'agriculture',
         ],
+        'speaking' => [
+            'label' => 'Resource Speaker',
+            'title' => 'Speaking & Training',
+            'short' => 'Speaking',
+            'tab' => 'Talks, workshops & training',
+            'color' => 'violet',
+            'icon' => 'mic',
+            'summary' => 'Resource speaker and trainer on AI, digital marketing, web, games and AgTech — for universities, communities and companies.',
+            'route' => 'speaking',
+        ],
     ],
 
     'certifications' => [

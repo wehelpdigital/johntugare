@@ -12,7 +12,7 @@
                     <x-logo-mark class="size-11" />
                     <span class="leading-none">
                         <span class="logo-word block">John Tugare</span>
-                        <span class="mt-1.5 block text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-ink-500">AI · Marketing · Games · AgTech</span>
+                        <span class="mt-1.5 block text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-ink-500">AI · Marketing · Games · AgTech · Speaking</span>
                     </span>
                 </a>
                 <p class="mt-4 max-w-sm text-sm leading-relaxed text-ink-500">{{ config('profile.short_bio') }}</p>
@@ -21,6 +21,7 @@
                     <a href="{{ route('marketing') }}" class="chip chip-ember">Marketing</a>
                     <a href="{{ route('games') }}" class="chip border-[#ff4f86]/30 bg-[#ff4f86]/10 text-[#c2185b]">Games</a>
                     <a href="{{ route('agriculture') }}" class="chip chip-leaf">AgTech</a>
+                    <a href="{{ route('speaking') }}" class="chip border-[#7c5cff]/30 bg-[#7c5cff]/10 text-[#5b3fd0]">Speaking</a>
                 </div>
                 <div class="mt-4 flex flex-wrap items-center gap-3 text-xs font-semibold text-ink-600">
                     <span class="inline-flex items-center gap-2"><x-icon name="map-pin" class="size-4 text-leaf-700" /> Pangasinan, Philippines</span>
@@ -35,7 +36,7 @@
             <nav aria-label="Footer — explore">
                 <h2 class="text-xs font-extrabold uppercase tracking-[0.2em] text-sun-700">Explore</h2>
                 <ul class="mt-4 space-y-2 text-sm font-semibold">
-                    @foreach ([['AI Development', route('home')], ['Digital Marketing', route('marketing')], ['Game Development', route('games')], ['Agricultural Technology', route('agriculture')], ['About John', route('about')], ['Work', route('work.index')], ['Insights', route('insights.index')], ['FAQ', route('faq')], ['Contact', route('contact')]] as [$label, $url])
+                    @foreach ([['AI Development', route('home')], ['Digital Marketing', route('marketing')], ['Game Development', route('games')], ['Agricultural Technology', route('agriculture')], ['Resource Speaker', route('speaking')], ['About John', route('about')], ['Work', route('work.index')], ['Insights', route('insights.index')], ['FAQ', route('faq')], ['Contact', route('contact')]] as [$label, $url])
                         <li><a href="{{ $url }}" class="text-ink-600 transition-colors hover:text-sun-700">{{ $label }}</a></li>
                     @endforeach
                 </ul>

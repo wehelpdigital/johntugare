@@ -8,6 +8,7 @@
         'about' => 'About John Tugare',
         'services' => 'Services & technology',
         'working-together' => 'Working together',
+        'speaking' => 'Speaking & training',
     ];
 
     $schema = [
