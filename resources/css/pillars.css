@@ -122,17 +122,6 @@
 
     .badge-accent svg { width: 0.9rem; height: 0.9rem; }
 
-    /* Hero badge pinned to the top-right corner of the hero photo. */
-    .hero-badge-float {
-        position: absolute;
-        top: 0.85rem;
-        right: 0.85rem;
-        z-index: 2;
-        max-width: calc(100% - 1.7rem);
-        background: color-mix(in srgb, var(--accent, var(--color-sun-500)) 14%, var(--color-paper));
-        box-shadow: 0 8px 20px -10px rgb(20 22 41 / 0.45);
-    }
-
     /* Hero key facts strip */
     .fact-strip {
         display: grid;

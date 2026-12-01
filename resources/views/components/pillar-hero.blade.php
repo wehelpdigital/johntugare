@@ -13,8 +13,10 @@
 <section {{ $attributes->class(['relative py-10 sm:py-12 lg:py-14']) }} aria-labelledby="{{ $id }}">
     <div class="container-x grid items-center gap-10 lg:grid-cols-[1.12fr_0.88fr] lg:gap-14">
         <div>
-            @if ($badge && ! isset($media))
-                <p class="badge-accent hero-fade mb-5" style="--d: .05s"><x-icon :name="$badgeIcon" /> {{ $badge }}</p>
+            @if ($badge)
+                <div class="hero-fade mb-5 flex justify-end" style="--d: .05s">
+                    <p class="badge-accent"><x-icon :name="$badgeIcon" /> {{ $badge }}</p>
+                </div>
             @endif
 
             <div @class(['flex items-center gap-3 sm:gap-5' => isset($mark)])>
@@ -50,12 +52,7 @@
         </div>
 
         @isset($media)
-            <div class="hero-fade relative mx-auto w-full max-w-md lg:mr-0" style="--d: .2s">
-                @if ($badge)
-                    <p class="badge-accent hero-badge-float"><x-icon :name="$badgeIcon" /> {{ $badge }}</p>
-                @endif
-                {{ $media }}
-            </div>
+            <div class="hero-fade mx-auto w-full max-w-md lg:mr-0" style="--d: .2s">{{ $media }}</div>
         @endisset
     </div>
 </section>
