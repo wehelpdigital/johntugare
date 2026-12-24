@@ -119,7 +119,7 @@
                         </div>
                         <div class="mt-3 grid grid-cols-3 gap-2 text-center">
                             @foreach ([['SEO', 'Rank on Google'], ['GEO', 'Get cited by AI'], ['AIO', 'Be described right']] as [$term, $meaning])
-                                <div class="rounded-lg border border-ink-950/[0.08] bg-white px-2 py-2">
+                                <div class="rounded-lg border border-ink-950/[0.08] bg-night-800 px-2 py-2">
                                     <p class="text-sm font-black text-sun-700">{{ $term }}</p>
                                     <p class="text-[0.65rem] leading-snug text-ink-600">{{ $meaning }}</p>
                                 </div>

@@ -24,7 +24,7 @@
 
             <dl class="mt-5 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-ink-950/[0.07] bg-ink-950/[0.07] lg:grid-cols-4" data-reveal>
                 @foreach ([['Client', $project->client_type], ['Category', $project->category], ['Year', $project->year], ['Role', 'Strategy & build']] as [$term, $value])
-                    <div class="bg-white p-5 sm:p-6">
+                    <div class="bg-paper p-5 sm:p-6">
                         <dt class="text-xs font-extrabold uppercase tracking-[0.18em] text-ink-500">{{ $term }}</dt>
                         <dd class="mt-2 font-bold text-ink-950">{{ $value }}</dd>
                     </div>
@@ -57,8 +57,8 @@
             </div>
 
             <aside class="space-y-4 lg:sticky lg:top-24 lg:self-start">
-                <div class="rounded-2xl bg-sun-500 p-5 text-ink-950" data-reveal="right">
-                    <h2 class="text-xs font-black uppercase tracking-[0.22em] text-ink-950/70">Results</h2>
+                <div class="rounded-2xl bg-sun-500 p-5 text-night-900" data-reveal="right">
+                    <h2 class="text-xs font-black uppercase tracking-[0.22em] text-night-900/70">Results</h2>
                     <ul class="mt-3 space-y-3.5">
                         @foreach ($project->results ?? [] as $result)
                             <li class="flex gap-3 font-bold"><x-icon name="check" class="mt-0.5 size-4 shrink-0" stroke="2.8" /> {{ $result }}</li>
@@ -90,7 +90,7 @@
                         <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-ink-500">Next case study</span>
                         <span class="mt-2 block text-lg font-black text-ink-950 transition-colors group-hover:text-sun-700 sm:text-2xl">{{ $next->title }}</span>
                     </span>
-                    <span class="grid size-16 shrink-0 place-items-center rounded-full bg-sun-500 text-ink-950 transition-transform duration-500 group-hover:rotate-45"><x-icon name="arrow-up-right" class="size-7" /></span>
+                    <span class="grid size-16 shrink-0 place-items-center rounded-full bg-sun-500 text-night-900 transition-transform duration-500 group-hover:rotate-45"><x-icon name="arrow-up-right" class="size-7" /></span>
                 </a>
             </div>
         </section>

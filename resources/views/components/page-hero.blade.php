@@ -1,6 +1,8 @@
 @props(['eyebrow' => null, 'lead' => null, 'crumbs' => []])
 {{-- Hero for inner pages. $crumbs: array of [label, url|null]. --}}
-<section class="relative overflow-hidden pb-8 pt-24 sm:pb-10 sm:pt-28">
+<section class="facet-stage overflow-hidden pb-8 pt-24 sm:pb-10 sm:pt-28">
+    <x-facet-bits preset="page" />
+    <x-facets corner="tr" class="page-facets" />
 
     <div class="container-x relative">
         @if (count($crumbs))

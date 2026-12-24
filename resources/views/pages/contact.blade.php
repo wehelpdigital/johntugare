@@ -114,7 +114,7 @@
                     <h2 class="text-xs font-extrabold uppercase tracking-[0.22em] text-sun-700">What happens next</h2>
                     <ol class="mt-3 space-y-4">
                         @foreach (['I read your message and reply personally.', 'We book a short discovery call about your goals.', 'You get a clear recommendation and a scoped first step.'] as $step)
-                            <li class="flex gap-4 text-ink-800"><span class="grid size-7 shrink-0 place-items-center rounded-full bg-sun-500 text-xs font-black text-ink-950">{{ $loop->iteration }}</span> {{ $step }}</li>
+                            <li class="flex gap-4 text-ink-800"><span class="grid size-7 shrink-0 place-items-center rounded-full bg-sun-500 text-xs font-black text-night-900">{{ $loop->iteration }}</span> {{ $step }}</li>
                         @endforeach
                     </ol>
                 </div>

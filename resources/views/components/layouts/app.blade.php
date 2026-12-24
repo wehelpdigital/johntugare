@@ -80,8 +80,8 @@
     <link rel="icon" href="{{ asset('favicon.ico') }}?v={{ $iconVersion }}" sizes="48x48">
     <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}?v={{ $iconVersion }}">
     <link rel="manifest" href="{{ asset('site.webmanifest') }}?v={{ $iconVersion }}">
-    <meta name="theme-color" content="#ffffff">
-    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#10122a">
+    <meta name="color-scheme" content="dark">
 
     @fonts
     @vite(['resources/css/app.css', 'resources/js/app.js'])

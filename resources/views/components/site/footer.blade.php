@@ -3,7 +3,7 @@
     $ventures = config('profile.ventures');
     $game = config('profile.game');
 @endphp
-<footer class="relative overflow-hidden border-t border-ink-950/8 bg-mist pt-12">
+<footer class="site-footer pt-14">
 
     <div class="container-x relative">
         <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.35fr_0.8fr_1fr_1fr]">
@@ -19,9 +19,9 @@
                 <div class="mt-4 flex flex-wrap gap-1.5">
                     <a href="{{ route('home') }}" class="chip chip-sun">AI</a>
                     <a href="{{ route('marketing') }}" class="chip chip-ember">Marketing</a>
-                    <a href="{{ route('games') }}" class="chip border-[#ff4f86]/30 bg-[#ff4f86]/10 text-[#c2185b]">Games</a>
+                    <a href="{{ route('games') }}" class="chip border-[#ff7aa5]/35 bg-[#ff7aa5]/10 text-[#ff92b6]">Games</a>
                     <a href="{{ route('agriculture') }}" class="chip chip-leaf">AgTech</a>
-                    <a href="{{ route('speaking') }}" class="chip border-[#7c5cff]/30 bg-[#7c5cff]/10 text-[#5b3fd0]">Speaking</a>
+                    <a href="{{ route('speaking') }}" class="chip border-[#a597ff]/35 bg-[#a597ff]/10 text-[#bcb3ff]">Speaking</a>
                 </div>
                 <div class="mt-4 flex flex-wrap items-center gap-3 text-xs font-semibold text-ink-600">
                     <span class="inline-flex items-center gap-2"><x-icon name="map-pin" class="size-4 text-leaf-700" /> Pangasinan, Philippines</span>

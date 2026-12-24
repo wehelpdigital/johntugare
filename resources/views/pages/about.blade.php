@@ -77,7 +77,7 @@
             <ol class="border-l border-ink-950/10 pl-8 sm:pl-12">
                 @foreach ($timeline as $item)
                     <li class="group relative pb-8 last:pb-0" data-reveal style="--d: {{ min($loop->index, 4) * 60 }}ms">
-                        <span class="absolute -left-[2.6rem] top-1 grid size-5 place-items-center rounded-full border-2 border-leaf-600 bg-white sm:-left-[3.6rem]" aria-hidden="true"><span class="size-1.5 rounded-full bg-leaf-400 transition-transform group-hover:scale-150"></span></span>
+                        <span class="absolute -left-[2.6rem] top-1 grid size-5 place-items-center rounded-full border-2 border-leaf-600 bg-night-850 sm:-left-[3.6rem]" aria-hidden="true"><span class="size-1.5 rounded-full bg-leaf-400 transition-transform group-hover:scale-150"></span></span>
                         <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-sun-700">{{ $item->period }}</p>
                         <h3 class="mt-2 text-lg font-extrabold sm:text-2xl">{{ $item->title }}</h3>
                         @if ($item->organization)

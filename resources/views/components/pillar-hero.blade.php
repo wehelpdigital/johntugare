@@ -7,10 +7,16 @@
     'facts' => [],
 ])
 {{--
-    Shared semi-formal hero for the four pillar pages.
+    Shared hero for the pillar pages: copy on the left, the photo on a backdrop of shard clusters on
+    the right, and scattered shards in the margins.
     $facts: array of [value (trusted HTML, may contain a data-count span), label].
 --}}
-<section {{ $attributes->class(['relative py-10 sm:py-12 lg:py-14']) }} aria-labelledby="{{ $id }}">
+<section {{ $attributes->class(['facet-stage overflow-clip py-10 sm:py-12 lg:py-14']) }} aria-labelledby="{{ $id }}">
+    <x-facet-bits preset="hero" />
+    @isset($media)
+        <x-facets corner="tr" class="hero-corner sm:max-lg:hidden" />
+    @endisset
+
     <div class="container-x grid items-center gap-10 lg:grid-cols-[1.12fr_0.88fr] lg:gap-14">
         <div>
             @if ($badge)
@@ -52,7 +58,12 @@
         </div>
 
         @isset($media)
-            <div class="hero-fade mx-auto w-full max-w-md lg:mr-0" style="--d: .2s">{{ $media }}</div>
+            <div class="hero-fade hero-stage mx-auto w-full max-w-[20rem] sm:max-w-md lg:mr-0" style="--d: .2s">
+                {{-- Each cluster's flat corner hides behind the photo; only the faceted edges show. --}}
+                <x-facets corner="bl" class="stage-ne lg:hidden" />
+                <x-facets corner="tr" class="stage-sw" style="--facet-delay: 260ms" />
+                {{ $media }}
+            </div>
         @endisset
     </div>
 </section>

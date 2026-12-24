@@ -9,6 +9,6 @@
     <path d="M3 28 60 5 25 36Z" fill="url(#{{ $uid }}-y)"/>
     <path d="M25 36 60 5 30 43Z" fill="url(#{{ $uid }}-p)"/>
     <path d="M30 43 60 5 37 59Z" fill="url(#{{ $uid }}-o)"/>
-    <path d="M25 36 30 43 21 51Z" fill="#141629"/>
+    <path d="M25 36 30 43 21 51Z" fill="#3b4180"/>
     </g>
 </svg>

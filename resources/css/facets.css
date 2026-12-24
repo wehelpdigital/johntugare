@@ -1,0 +1,123 @@
+/*
+ | Facets — the low-poly shard language of the site (from the paper plane and the facets wallpaper).
+ | Clusters (x-facets) assemble when they enter the viewport and drift with the pointer: app.js sets
+ | --fx/--fy (-1…1) on every [data-facets] element and each shard moves by its own --d depth.
+ | Scattered bits (x-facet-bits) float slowly in the page margins. All motion stops for reduced motion.
+ */
+
+@layer components {
+    .facets { display: block; overflow: visible; pointer-events: none; }
+
+    .facet {
+        transform-box: fill-box;
+        transform-origin: 50% 50%;
+        translate: calc(var(--fx, 0) * var(--d, 0) * 1px) calc(var(--fy, 0) * var(--d, 0) * 1px);
+        transition: translate 1.6s var(--ease-out-expo);
+    }
+
+    .facet-line { fill: none; stroke: #fff; stroke-opacity: 0.15; stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+
+    html.js .facets[data-inview] .facet { opacity: 0; }
+
+    html.js .facets[data-inview].is-visible .facet {
+        animation: facet-in 1.35s var(--ease-out-expo) both;
+        animation-delay: calc(var(--i, 0) * 75ms + var(--facet-delay, 0ms));
+    }
+
+    /* Scattered bits ------------------------------------------------------ */
+    .facet-bits { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+
+    .facet-bit {
+        position: absolute;
+        translate: calc(var(--fx, 0) * var(--d, 0) * 1px) calc(var(--fy, 0) * var(--d, 0) * 1px);
+        transition: translate 1.8s var(--ease-out-expo);
+    }
+
+    .facet-bit svg {
+        width: 100%;
+        height: auto;
+        overflow: visible;
+        transform: rotate(var(--r, 0deg));
+        animation: bit-float var(--float, 8s) ease-in-out infinite;
+    }
+
+    /* Hero and page-hero stacking: decoration below, content above. */
+    .facet-stage { position: relative; isolation: isolate; }
+    .facet-stage > .container-x { position: relative; z-index: 1; }
+
+    /* Pillar heroes: the big wedge sits in the section's top-right corner, behind the photo. */
+    /* Edge-anchored clusters overshoot their edges by 14px (clipped), so pointer drift never opens a gap. */
+    .hero-corner {
+        position: absolute;
+        top: -14px;
+        right: -14px;
+        z-index: 0;
+        width: clamp(150px, 33vw, 560px);
+    }
+
+    @media (max-width: 639px) {
+        .hero-corner { width: 150px; }
+        .hero-corner .facet-line { display: none; }
+    }
+
+    /* Inner-page heroes: the wedge is as tall as the hero below the header, so it is never clipped. */
+    .page-facets {
+        position: absolute;
+        top: calc(var(--header-h) - 4px);
+        right: -14px;
+        z-index: 0;
+        height: calc(100% - var(--header-h) + 4px);
+        width: auto;
+        aspect-ratio: 640 / 520;
+        max-width: min(40vw, 520px);
+    }
+
+    @media (max-width: 639px) { .page-facets { max-width: 32vw; opacity: 0.6; } }
+
+    /* CTA panel corners */
+    .cta-band > .facets { position: absolute; z-index: -1; pointer-events: none; }
+    .cta-band > .facets-tr { top: -14px; right: -14px; width: clamp(120px, 24%, 300px); }
+    .cta-band > .facets-bl { bottom: -14px; left: -14px; width: clamp(110px, 21%, 260px); }
+
+    @media (max-width: 639px) {
+        .cta-band > .facets { opacity: 0.6; }
+        .cta-band > .facets-tr { width: 96px; }
+        .cta-band > .facets-bl { width: 88px; }
+    }
+
+    /* Footer: a deeper navy band with a slanted (faceted) top edge and the wallpaper's dot grid. */
+    .site-footer {
+        position: relative;
+        background:
+            var(--dots-img) no-repeat right max(1rem, calc((100vw - 1180px) / 2 - 104px)) top 3rem,
+            var(--color-night-900);
+    }
+
+    .site-footer::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: calc(100% - 1px);
+        height: clamp(16px, 2.6vw, 36px);
+        background: var(--color-night-900);
+        clip-path: polygon(0 0, 100% 100%, 0 100%);
+        pointer-events: none;
+    }
+}
+
+@keyframes facet-in {
+    from { opacity: 0; transform: translate(var(--ox, 0), var(--oy, 0)) rotate(var(--or, 0deg)) scale(0.35); }
+    60% { opacity: 1; }
+    to { opacity: 1; transform: none; }
+}
+
+@keyframes bit-float {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(var(--r, 0deg)); }
+    50% { transform: translate3d(0, -10px, 0) rotate(calc(var(--r, 0deg) + 9deg)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .facet, .facet-bit { translate: none !important; transition: none !important; }
+    .facet-bit svg { animation: none !important; }
+}

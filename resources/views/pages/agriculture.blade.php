@@ -96,7 +96,7 @@
                             <p class="viz-lane-label text-accent">One rice season with Anee</p>
                             <div class="flex gap-1.5" aria-hidden="true">
                                 @foreach (['sun', 'sun', 'rain', 'rain', 'sun', 'wind', 'sun'] as $w)
-                                    <span class="grid size-7 place-items-center rounded-md bg-ink-950/[0.05] {{ $w === 'rain' ? 'text-sky-600' : ($w === 'wind' ? 'text-ink-600' : 'text-sun-700') }}"><x-icon :name="$w" class="size-4" /></span>
+                                    <span class="grid size-7 place-items-center rounded-md bg-ink-950/[0.05] {{ $w === 'rain' ? 'text-sky-400' : ($w === 'wind' ? 'text-ink-600' : 'text-sun-700') }}"><x-icon :name="$w" class="size-4" /></span>
                                 @endforeach
                             </div>
                         </div>

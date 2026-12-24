@@ -58,9 +58,9 @@
                         </div>
                     </div>
                 @endif
-                <div class="rounded-2xl bg-sun-500 p-5 text-ink-950" data-reveal="right" style="--d: 300ms">
+                <div class="rounded-2xl bg-sun-500 p-5 text-night-900" data-reveal="right" style="--d: 300ms">
                     <p class="text-lg font-extrabold leading-tight">Serving the Philippines &amp; Southeast Asia</p>
-                    <p class="mt-2 text-sm font-semibold text-ink-950/75">Based in Pangasinan · GMT+8 · English &amp; Filipino</p>
+                    <p class="mt-2 text-sm font-semibold text-night-900/75">Based in Pangasinan · GMT+8 · English &amp; Filipino</p>
                     <a href="{{ route('contact', ['service' => $service->title]) }}" class="btn btn-dark btn-sm mt-3">Start a project <x-icon name="arrow-right" /></a>
                 </div>
             </aside>

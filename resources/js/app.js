@@ -315,6 +315,31 @@ function initTilt() {
     });
 }
 
+/* ------------------------------------------------ facets (shards) */
+/* Shard clusters drift with the pointer: each [data-facets] element gets --fx/--fy in -1…1 and
+   every shard moves by its own depth (--d), so the clusters feel layered in space. */
+function initFacets() {
+    const fields = $$('[data-facets]');
+    if (!fields.length || reduceMotion || !finePointer) return;
+
+    let frame = null;
+    let x = 0;
+    let y = 0;
+    const apply = () => {
+        frame = null;
+        fields.forEach((field) => {
+            field.style.setProperty('--fx', x.toFixed(3));
+            field.style.setProperty('--fy', y.toFixed(3));
+        });
+    };
+
+    window.addEventListener('pointermove', (event) => {
+        x = (event.clientX / window.innerWidth) * 2 - 1;
+        y = (event.clientY / window.innerHeight) * 2 - 1;
+        if (!frame) frame = requestAnimationFrame(apply);
+    }, { passive: true });
+}
+
 /* -------------------------------------------- scroll-linked effects */
 function initScrollEffects() {
     const parallax = $$('[data-parallax]');
@@ -498,6 +523,7 @@ function boot() {
     initSpotlight();
     initMagnetic();
     initTilt();
+    initFacets();
     initScrollEffects();
     initRotators();
     initClocks();
